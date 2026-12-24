@@ -79,6 +79,7 @@ def collect_urdu_jsonl(
     tokenizer,
     target_tokens: int,
     min_chars: int = 150,
+    max_tokens: int = 8192,
     min_urdu_ratio: float = 0.60,
     drop_city_stubs: bool = True,
     source_label: str = "a1_urdu",
@@ -97,6 +98,7 @@ def collect_urdu_jsonl(
         "total_words": 0,
         "total_bytes_text": 0,
         "dropped_short": 0,
+        "dropped_too_long": 0,
         "dropped_low_urdu": 0,
         "dropped_city_stub": 0,
         "dropped_duplicate": 0,
@@ -108,6 +110,9 @@ def collect_urdu_jsonl(
             doc = normalize_urdu(raw_doc)
             if len(doc) < min_chars:
                 stats["dropped_short"] += 1
+                continue
+            if len(doc) > max_tokens * 6:
+                stats["dropped_too_long"] += 1
                 continue
             if drop_city_stubs and is_wiki_city_stub(doc):
                 stats["dropped_city_stub"] += 1
@@ -121,9 +126,12 @@ def collect_urdu_jsonl(
             if h in seen_hashes:
                 stats["dropped_duplicate"] += 1
                 continue
-            seen_hashes.add(h)
 
             n_tokens = len(tokenizer.encode(doc, add_special_tokens=False)) + 1  # +1 EOS
+            if n_tokens > max_tokens:
+                stats["dropped_too_long"] += 1
+                continue
+            seen_hashes.add(h)
             record = {
                 "text": doc,
                 "lang": "ur",
@@ -157,6 +165,7 @@ def collect_english_splits(
     dataset_config: str = EN_DATASET_CONFIG,
     split: str = EN_DATASET_SPLIT,
     min_chars: int = 200,
+    max_tokens: int = 8192,
 ) -> tuple[dict, dict]:
     """
     Stream FineWeb-Edu once and write strictly disjoint val_en.jsonl (first)
@@ -181,6 +190,7 @@ def collect_english_splits(
             "total_words": 0,
             "total_bytes_text": 0,
             "dropped_short": 0,
+            "dropped_too_long": 0,
             "dropped_duplicate": 0,
         }
 
@@ -197,15 +207,21 @@ def collect_english_splits(
             if len(doc) < min_chars:
                 (val_stats if mode == "val" else train_stats)["dropped_short"] += 1
                 continue
+            if len(doc) > max_tokens * 6:
+                (val_stats if mode == "val" else train_stats)["dropped_too_long"] += 1
+                continue
 
             raw_bytes = doc.encode("utf-8")
             h = hashlib.sha256(raw_bytes).hexdigest()
             if h in seen_hashes:
                 (val_stats if mode == "val" else train_stats)["dropped_duplicate"] += 1
                 continue
-            seen_hashes.add(h)
 
             n_tokens = len(tokenizer.encode(doc, add_special_tokens=False)) + 1  # +1 EOS
+            if n_tokens > max_tokens:
+                (val_stats if mode == "val" else train_stats)["dropped_too_long"] += 1
+                continue
+            seen_hashes.add(h)
             record = {
                 "text": doc,
                 "lang": "en",
@@ -320,6 +336,7 @@ def main() -> None:
     parser.add_argument("--test-ur-tokens", type=int, default=TEST_UR_TOKENS)
     parser.add_argument("--min-ur-chars", type=int, default=150)
     parser.add_argument("--min-en-chars", type=int, default=200)
+    parser.add_argument("--max-tokens", type=int, default=8192, help="Drop outlier docs exceeding this token count")
     parser.add_argument("--keep-city-stubs", action="store_true", help="Do not drop Urdu Wiki city stubs")
     parser.add_argument("--seed", type=int, default=SEED)
     args = parser.parse_args()
@@ -337,6 +354,7 @@ def main() -> None:
         tokenizer,
         target_tokens=args.val_ur_tokens,
         min_chars=args.min_ur_chars,
+        max_tokens=args.max_tokens,
         drop_city_stubs=drop_stubs,
         source_label="a1_urdu_val",
     )
@@ -346,6 +364,7 @@ def main() -> None:
         tokenizer,
         target_tokens=args.test_ur_tokens,
         min_chars=args.min_ur_chars,
+        max_tokens=args.max_tokens,
         drop_city_stubs=drop_stubs,
         source_label="a1_urdu_test",
     )
@@ -355,6 +374,7 @@ def main() -> None:
         tokenizer,
         target_tokens=args.ur_pool_tokens,
         min_chars=args.min_ur_chars,
+        max_tokens=args.max_tokens,
         drop_city_stubs=drop_stubs,
         source_label="a1_urdu_train",
     )
@@ -369,6 +389,7 @@ def main() -> None:
         dataset_name=args.en_dataset,
         dataset_config=args.en_config,
         min_chars=args.min_en_chars,
+        max_tokens=args.max_tokens,
     )
 
     # 3. Build Experiment 1 mixes & Main CPT mix
@@ -417,6 +438,7 @@ def main() -> None:
         "cleaning": {
             "min_ur_chars": args.min_ur_chars,
             "min_en_chars": args.min_en_chars,
+            "max_tokens": args.max_tokens,
             "drop_city_stubs": drop_stubs,
         },
         "pools_and_eval": {
