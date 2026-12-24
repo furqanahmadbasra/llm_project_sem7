@@ -234,13 +234,17 @@ def main() -> None:
     has_cuda = torch.cuda.is_available()
     use_bf16 = has_cuda and torch.cuda.is_bf16_supported()
     use_fp16 = has_cuda and not use_bf16
+    use_tf32 = has_cuda and torch.cuda.get_device_capability(0)[0] >= 8
+    if use_tf32:
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
     gpu_name = torch.cuda.get_device_name(0) if has_cuda else "CPU"
     gpu_vram_gb = round(torch.cuda.get_device_properties(0).total_memory / (1024**3), 2) if has_cuda else 0.0
 
     print("=" * 72)
     print(f"[CPT] Run Name   : {args.run_name}")
     print(f"[CPT] Base Model : {args.base_model}")
-    print(f"[CPT] Device     : {gpu_name} ({gpu_vram_gb} GB VRAM) | bf16={use_bf16} | fp16={use_fp16}")
+    print(f"[CPT] Device     : {gpu_name} ({gpu_vram_gb} GB VRAM) | bf16={use_bf16} | fp16={use_fp16} | tf32={use_tf32}")
     print(f"[CPT] LoRA       : r={args.lora_r}, alpha={args.lora_alpha}, dropout={args.lora_dropout}, 4bit={args.use_4bit}")
     print(f"[CPT] Batching   : bs={args.batch_size} x accum={args.grad_accum} = {args.batch_size * args.grad_accum} seqs "
           f"({args.batch_size * args.grad_accum * args.seq_len:,} tokens/step)")
@@ -307,9 +311,11 @@ def main() -> None:
         num_train_epochs=args.epochs,
         max_steps=args.max_steps,
         per_device_train_batch_size=args.batch_size,
-        per_device_eval_batch_size=args.batch_size,
+        per_device_eval_batch_size=min(args.batch_size, 4),
+        eval_accumulation_steps=4,
         gradient_accumulation_steps=args.grad_accum,
         learning_rate=args.lr,
+        optim="adamw_torch_fused" if has_cuda else "adamw_torch",
         lr_scheduler_type="cosine",
         warmup_ratio=0.05,
         weight_decay=0.01,
@@ -323,8 +329,10 @@ def main() -> None:
         save_total_limit=2,
         fp16=use_fp16,
         bf16=use_bf16,
+        tf32=use_tf32,
         gradient_checkpointing=args.gradient_checkpointing,
         dataloader_num_workers=2 if has_cuda else 0,
+        dataloader_pin_memory=has_cuda,
         seed=args.seed,
         data_seed=args.seed,
         report_to="none",
