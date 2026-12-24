@@ -1,0 +1,75 @@
+{
+  "created_at_utc": "2026-12-24T10:41:15.063955+00:00",
+  "tokenizer_model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "system_prompt": "You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.",
+  "max_tokens": 1024,
+  "min_urdu_ratio": 0.5,
+  "val_ratio": 0.05,
+  "seed": 42,
+  "sources": {
+    "urdu": {
+      "dataset_id": "large-traversaal/urdu-instruct",
+      "config": null,
+      "lang": "ur",
+      "raw_rows_available": 51686,
+      "target_samples": 15000,
+      "kept_samples": 15000,
+      "dropped_invalid_schema": 0,
+      "dropped_too_short": 73,
+      "dropped_low_urdu": 1187,
+      "dropped_duplicate": 0,
+      "dropped_too_long": 0,
+      "total_tokens": 2245265,
+      "categories": {
+        "reasoning": 2935,
+        "ethics": 2767,
+        "qa": 2653,
+        "translation": 2347,
+        "generation": 1820,
+        "classification": 1285,
+        "sentiment": 1193
+      },
+      "avg_tokens": 149.7,
+      "p50_tokens": 143,
+      "p95_tokens": 226,
+      "max_tokens_actual": 509
+    },
+    "english": {
+      "dataset_id": "yahma/alpaca-cleaned",
+      "config": null,
+      "lang": "en",
+      "raw_rows_available": 51760,
+      "target_samples": 15000,
+      "kept_samples": 15000,
+      "dropped_invalid_schema": 0,
+      "dropped_too_short": 52,
+      "dropped_low_urdu": 0,
+      "dropped_duplicate": 0,
+      "dropped_too_long": 0,
+      "total_tokens": 3066951,
+      "categories": {},
+      "avg_tokens": 204.5,
+      "p50_tokens": 171,
+      "p95_tokens": 439,
+      "max_tokens_actual": 939
+    }
+  },
+  "splits": {
+    "sft_train.jsonl": {
+      "rows": 28500,
+      "ur_rows": 14240,
+      "en_rows": 14260,
+      "total_tokens": 5048193,
+      "file_size_mb": 24.07,
+      "sha256": "8114e94f83191dffb97c6526b94e5d1bd9234f314171cab90d1f366fcf3d7d23"
+    },
+    "sft_val.jsonl": {
+      "rows": 1500,
+      "ur_rows": 760,
+      "en_rows": 740,
+      "total_tokens": 264023,
+      "file_size_mb": 1.26,
+      "sha256": "809ba9ed79f434db92b8f02e1df8397553624e0a6f16840f09f714075af89f68"
+    }
+  }
+}
