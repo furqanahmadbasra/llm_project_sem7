@@ -12,7 +12,7 @@ This document is the single source of truth for tracking project progress from s
 | :--- | :--- | :--- | :--- |
 | **Phase 0** | Project & Repository Setup | Deliverable 1 (Code Repository) | `[x]` Complete |
 | **Phase 1** | Urdu & English CPT Data Curation | Stage 1 (CPT Corpus) | `[x]` Complete |
-| **Phase 2** | Bilingual SFT Dataset Curation | Stage 1 (SFT Dataset) | `[~]` Template ready — pick Urdu HF dataset & run |
+| **Phase 2** | Bilingual SFT Dataset Curation | Stage 1 (SFT Dataset) | `[x]` Complete |
 | **Phase 3** | Continual Pre-Training (CPT) & Experiment 1 | Stage 2 (CPT) + Investigation Q1 | `[~]` Scripts & notebook ready |
 | **Phase 4** | Supervised Fine-Tuning (SFT) & Experiment 2 | Stage 3 (SFT) + Investigation Q2 | `[~]` Scripts & notebook ready |
 | **Phase 5** | Quantitative & Qualitative Evaluation | Stage 4 (PPL + LLM-as-a-Judge) | `[~]` Scripts & prompt template ready |
@@ -63,12 +63,12 @@ This document is the single source of truth for tracking project progress from s
   - *Stage 3 prerequisite:* Standardized chat format (ChatML) for turn-taking and language consistency (Urdu in → Urdu out, English in → English out).
 - **Tasks:**
   - `[x]` Implement starter ChatML conversion, normalization, deduplication, and train/val split script (`src/preprocess/prepare_sft_dataset.py`).
-  - `[ ]` Select and verify open-source **Urdu instruction dataset** on Hugging Face (license, quality, column schema) and confirm English counterpart (default: `yahma/alpaca-cleaned`).
-  - `[ ]` Run `prepare_sft_dataset.py` (in Colab via `01_prepare_cpt_data_colab.ipynb` or `03_sft_training_colab.ipynb`) to write:
-    - `qalam_data/sft/sft_train.jsonl`
-    - `qalam_data/sft/sft_val.jsonl`
-    - `qalam_data/sft/sft_manifest.json`
-  - `[ ]` Spot-check 20+ Urdu and 20+ English formatted ChatML samples for script cleanliness, language match, and answer quality.
+  - `[x]` Select and verify open-source **Urdu instruction dataset** (`large-traversaal/urdu-instruct`, `cc-by-sa-4.0`, 7 task categories) and English counterpart (`yahma/alpaca-cleaned`).
+  - `[x]` Run `prepare_sft_dataset.py` on Colab to write:
+    - `qalam_data/sft/sft_train.jsonl` (28,500 rows: 14,240 UR / 14,260 EN, 5,048,193 tokens, 24.07 MB)
+    - `qalam_data/sft/sft_val.jsonl` (1,500 rows: 760 UR / 740 EN, 264,023 tokens, 1.26 MB)
+    - `qalam_data/sft/sft_manifest.json` (also copied to `outputs/metrics/`)
+  - `[x]` Spot-check Urdu and English ChatML samples (note: minor `"Answer:"` prefix appears in some Urdu reasoning rows — worth tracking in error analysis).
 - **Exit Criteria:** Clean, balanced Urdu + English ChatML `sft_train.jsonl` and `sft_val.jsonl` saved on Google Drive with manifest stats recorded.
 
 ---
