@@ -1,6 +1,6 @@
 # Qalam-0.5B: Bilingual (Urdu–English) Compact Language Model
 
-Semester Group Project adapting **`Qwen/Qwen2.5-0.5B`** (base model) into a bilingual **Urdu–English** instruction-following assistant via:
+Adapting **`Qwen/Qwen2.5-0.5B`** (base model) into a bilingual **Urdu–English** instruction-following assistant via:
 1. **Stage 1 — Data Curation & Preprocessing:** Cleaned Urdu corpus (from Assignment 1) + **FineWeb-Edu** English replay buffer (`20–30%`), mixed by **exact Qwen2.5 token counts**, plus bilingual SFT instruction data.
 2. **Stage 2 — Continual Pre-Training (CPT):** Next-token prediction with LoRA/QLoRA on `Qwen/Qwen2.5-0.5B` and **Experiment 1** (Urdu/English ratio ablation).
 3. **Stage 3 — Supervised Fine-Tuning (SFT):** ChatML instruction tuning on bilingual Urdu–English data and **Experiment 2** (`CPT → SFT` vs. `Direct SFT`).
@@ -14,8 +14,10 @@ Semester Group Project adapting **`Qwen/Qwen2.5-0.5B`** (base model) into a bili
 Qalam-0.5B/
 ├── configs/
 │   └── project_config.py             # Shared IDs, Drive paths, token budgets, ratios, LoRA defaults
-├── docx/
-│   └── Semester Project.pdf          # Project brief
+├── docs/
+│   ├── PROJECT_PHASES.md             # End-to-end phases mapped to project objectives & checklist
+│   ├── TEAM_WORKFLOW.md              # Stage-by-stage workflow & exact file handoff contract
+│   └── Semester Project.pdf          # Project specification
 ├── src/
 │   ├── preprocess/
 │   │   ├── normalize.py              # Urdu Unicode + residual HTML/control-char cleaner
@@ -43,9 +45,6 @@ Qalam-0.5B/
 │   ├── metrics/                      # Audit JSONs, PPL, Judge scores
 │   └── plots/                        # Loss curves & comparison charts
 ├── report/                           # 4–6 page Technical Report & figures
-├── docs/
-│   ├── PROJECT_PHASES.md             # End-to-end phases mapped to project objectives & checklist
-│   └── TEAM_WORKFLOW.md              # Stage-by-stage workflow & exact file handoff contract
 ├── requirements-preprocess.txt       # Lightweight Stage 1 deps
 ├── requirements.txt                  # Full training/eval/demo deps
 └── .env.example                      # Safe env template (never commit .env!)

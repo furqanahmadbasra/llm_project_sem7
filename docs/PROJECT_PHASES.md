@@ -1,6 +1,6 @@
 # Qalam-0.5B — End-to-End Project Phases & Requirements Mapping
 
-This document is the single source of truth for tracking project progress from setup to final submission. Every phase maps directly to the objectives, scope, experimental questions, and deliverables listed in `docx/Semester Project.pdf`.
+This document is the single source of truth for tracking project progress from setup to final release. Every phase maps directly to the objectives, scope, experimental questions, and deliverables defined in `docs/Semester Project.pdf`.
 
 > **Legend:** `[x]` Complete · `[ ]` Pending · `[~]` In Progress / Template Ready
 
@@ -8,7 +8,7 @@ This document is the single source of truth for tracking project progress from s
 
 ## Quick Status Overview
 
-| Phase | Name | Maps to `Semester Project.pdf` | Status |
+| Phase | Name | Maps to Specification | Status |
 | :--- | :--- | :--- | :--- |
 | **Phase 0** | Project & Repository Setup | Deliverable 1 (Code Repository) | `[x]` Complete |
 | **Phase 1** | Urdu & English CPT Data Curation | Stage 1 (CPT Corpus) | `[~]` Scripts & notebook ready — run on Colab |
@@ -29,7 +29,7 @@ This document is the single source of truth for tracking project progress from s
   - *Deliverable 1 — Code Repository:* Clean, reproducible scripts/notebooks using Hugging Face `transformers`, `peft`, and `trl`.
 - **Tasks:**
   - `[x]` Initialize GitHub repository (`Qalam-0.5B`) and clean directory layout (`configs/`, `src/`, `notebooks/`, `data/eval/`, `app/`, `outputs/`, `report/`, `docs/`).
-  - `[x]` Remove empty placeholder folders (`llm_project/`) while preserving `docx/Semester Project.pdf`.
+  - `[x]` Remove empty placeholder folders (`llm_project/`) and organize documentation under `docs/`.
   - `[x]` Add `.gitignore` (blocking large datasets, model checkpoints, caches, `.env`), `.env.example`, `requirements-preprocess.txt`, and `requirements.txt`.
   - `[x]` Configure shared constants in `configs/project_config.py` (`Qwen/Qwen2.5-0.5B`, `Qwen/Qwen2.5-0.5B-Instruct`, HF namespace `adeelnustllm`, Drive paths, seeds, mix ratios).
   - `[x]` Document stage handoffs in `docs/TEAM_WORKFLOW.md` and phase mapping in `docs/PROJECT_PHASES.md`.

@@ -2,7 +2,7 @@
 
 This document defines the clean handoff between stages so contributors can work independently on GitHub and Google Drive without stepping on each other's files.
 
-For the complete end-to-end phase tracker mapped to every objective in `docx/Semester Project.pdf`, see [PROJECT_PHASES.md](./PROJECT_PHASES.md).
+For the complete end-to-end phase tracker mapped to every objective in `docs/Semester Project.pdf`, see [PROJECT_PHASES.md](./PROJECT_PHASES.md).
 
 ## Shared Storage Conventions
 - **GitHub Repo (`Qalam-0.5B`):** Code, notebooks, small eval prompt sets (`data/eval/`), plots, metrics JSONs, documentation, and the technical report.
