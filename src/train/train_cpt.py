@@ -30,19 +30,85 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import torch
-from datasets import load_dataset
+from datasets import disable_progress_bars, load_dataset
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 from transformers import (
     AutoModelForCausalLM,
     AutoTokenizer,
     BitsAndBytesConfig,
     DataCollatorForLanguageModeling,
+    PrinterCallback,
     Trainer,
     TrainerCallback,
     TrainingArguments,
 )
 
 from configs.project_config import BASE_MODEL_ID, DEFAULT_LORA_CONFIG, SEED
+
+
+class CleanProgressCallback(TrainerCallback):
+    """Print clean, human-readable step, epoch, loss, PPL, elapsed, and ETA lines."""
+
+    def __init__(self, total_epochs: float) -> None:
+        self.total_epochs = total_epochs
+        self.train_start: float | None = None
+        self.last_step = 0
+        self.last_time: float | None = None
+
+    def on_train_begin(self, args, state, control, **kwargs):
+        self.train_start = time.time()
+        self.last_time = self.train_start
+        self.last_step = state.global_step
+        print(
+            f"[TRAIN] Starting: total_steps={state.max_steps}, epochs={self.total_epochs}, "
+            f"log_every={args.logging_steps}, eval_every={args.eval_steps}, save_every={args.save_steps}",
+            flush=True,
+        )
+
+    def on_log(self, args, state, control, logs=None, **kwargs):
+        if not logs or self.train_start is None:
+            return
+        now = time.time()
+        step = state.global_step
+        max_steps = max(1, state.max_steps)
+        pct = 100.0 * step / max_steps
+        epoch = float(logs.get("epoch", state.epoch or 0.0))
+        elapsed_min = (now - self.train_start) / 60.0
+
+        if "loss" in logs:
+            delta_steps = max(1, step - self.last_step)
+            sec_per_step = (now - (self.last_time or self.train_start)) / delta_steps
+            eta_min = max(0.0, (max_steps - step) * sec_per_step / 60.0)
+            loss_v = float(logs["loss"])
+            lr_v = float(logs.get("learning_rate", 0.0))
+            print(
+                f"[STEP {step:>4}/{max_steps} | {pct:5.1f}% | Epoch {epoch:.2f}/{self.total_epochs:.1f}] "
+                f"train_loss={loss_v:.4f} | lr={lr_v:.2e} | {sec_per_step:.1f}s/step | "
+                f"elapsed={elapsed_min:.1f}m | ETA={eta_min:.1f}m",
+                flush=True,
+            )
+            self.last_step = step
+            self.last_time = now
+
+        for prefix, label in [("eval_ur", "val_ur"), ("eval_en", "val_en")]:
+            loss_key = f"{prefix}_loss"
+            if loss_key in logs:
+                v = float(logs[loss_key])
+                rt = float(logs.get(f"{prefix}_runtime", 0.0))
+                print(
+                    f"[EVAL {step:>4}/{max_steps} | {pct:5.1f}% | Epoch {epoch:.2f}/{self.total_epochs:.1f}] "
+                    f"{label}_loss={v:.4f} (PPL={safe_ppl(v)}) | eval_time={rt:.1f}s",
+                    flush=True,
+                )
+
+    def on_save(self, args, state, control, **kwargs):
+        max_steps = max(1, state.max_steps)
+        pct = 100.0 * state.global_step / max_steps
+        print(
+            f"[CHECKPOINT] Saved step {state.global_step}/{max_steps} ({pct:.1f}%) -> "
+            f"{args.output_dir}/checkpoint-{state.global_step}",
+            flush=True,
+        )
 
 
 class NaNLossGuardCallback(TrainerCallback):
@@ -257,6 +323,8 @@ def main() -> None:
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
 
+    disable_progress_bars()
+    print("[DATA] Loading and packing train/val_ur/val_en datasets...", flush=True)
     raw_ds = load_dataset(
         "json",
         data_files={
@@ -345,14 +413,16 @@ def main() -> None:
     )
 
     nan_guard = NaNLossGuardCallback()
+    progress_cb = CleanProgressCallback(total_epochs=args.epochs)
     trainer = Trainer(
         model=model,
         args=training_args,
         train_dataset=train_ds,
         eval_dataset={"ur": eval_ur, "en": eval_en},
         data_collator=DataCollatorForLanguageModeling(tokenizer=tokenizer, mlm=False),
-        callbacks=[nan_guard],
+        callbacks=[nan_guard, progress_cb],
     )
+    trainer.remove_callback(PrinterCallback)
 
     resume_arg = None
     if args.resume_from_checkpoint == "auto":
