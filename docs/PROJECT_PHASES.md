@@ -11,7 +11,7 @@ This document is the single source of truth for tracking project progress from s
 | Phase | Name | Maps to Specification | Status |
 | :--- | :--- | :--- | :--- |
 | **Phase 0** | Project & Repository Setup | Deliverable 1 (Code Repository) | `[x]` Complete |
-| **Phase 1** | Urdu & English CPT Data Curation | Stage 1 (CPT Corpus) | `[~]` Scripts & notebook ready — run on Colab |
+| **Phase 1** | Urdu & English CPT Data Curation | Stage 1 (CPT Corpus) | `[x]` Complete |
 | **Phase 2** | Bilingual SFT Dataset Curation | Stage 1 (SFT Dataset) | `[~]` Template ready — pick Urdu HF dataset & run |
 | **Phase 3** | Continual Pre-Training (CPT) & Experiment 1 | Stage 2 (CPT) + Investigation Q1 | `[~]` Scripts & notebook ready |
 | **Phase 4** | Supervised Fine-Tuning (SFT) & Experiment 2 | Stage 3 (SFT) + Investigation Q2 | `[~]` Scripts & notebook ready |
@@ -33,7 +33,7 @@ This document is the single source of truth for tracking project progress from s
   - `[x]` Add `.gitignore` (blocking large datasets, model checkpoints, caches, `.env`), `.env.example`, `requirements-preprocess.txt`, and `requirements.txt`.
   - `[x]` Configure shared constants in `configs/project_config.py` (`Qwen/Qwen2.5-0.5B`, `Qwen/Qwen2.5-0.5B-Instruct`, HF namespace `adeelnustllm`, Drive paths, seeds, mix ratios).
   - `[x]` Document stage handoffs in `docs/TEAM_WORKFLOW.md` and phase mapping in `docs/PROJECT_PHASES.md`.
-  - `[ ]` Commit and push scaffolded repository to GitHub `main`.
+  - `[x]` Commit and push scaffolded repository to GitHub `main`.
 - **Key Artifacts:** `README.md`, `configs/project_config.py`, `docs/TEAM_WORKFLOW.md`, `docs/PROJECT_PHASES.md`, `.gitignore`, `requirements*.txt`.
 
 ---
@@ -46,13 +46,13 @@ This document is the single source of truth for tracking project progress from s
   - `[x]` Implement extra hygiene pass in `src/preprocess/normalize.py` (HTML entity unescaping, residual HTML tag stripping, `\uFFFD` and control-char removal, Urdu Unicode unification preserving ZWNJ, ASCII digits, Wikipedia city-stub detection).
   - `[x]` Implement streaming audit (`src/preprocess/audit_urdu_corpus.py`) measuring noise rates and exact `Qwen/Qwen2.5-0.5B` tokens/word and tokens/MB.
   - `[x]` Implement exact token-budget mixing script (`src/preprocess/build_cpt_datasets.py`) streaming **`HuggingFaceFW/fineweb-edu`** (`sample-10BT`) with strictly disjoint English validation.
-  - `[ ]` Run `notebooks/01_prepare_cpt_data_colab.ipynb` on Google Colab to generate and verify:
+  - `[x]` Run `notebooks/01_prepare_cpt_data_colab.ipynb` on Google Colab to generate and verify:
     - `val_ur.jsonl` (500K tokens), `val_en.jsonl` (500K tokens), `test_ur.jsonl` (500K tokens)
     - `pool_ur_train.jsonl` (50M tokens), `pool_en_train.jsonl` (25M tokens)
     - `exp1_ur100_en0_15m.jsonl`, `exp1_ur75_en25_15m.jsonl`, `exp1_ur50_en50_15m.jsonl`
     - `cpt_main_ur75_en25_50m.jsonl` (75% UR / 25% EN — inside required 20–30% replay window)
     - `dataset_manifest.json` (stats, SHA-256 checksums, cleaning counts for the report)
-  - `[ ]` Save `urdu_corpus_audit.json` into `outputs/metrics/` and commit to GitHub.
+  - `[x]` Copy `urdu_corpus_audit.json` and `dataset_manifest.json` into `outputs/metrics/` (ready to push to GitHub).
 - **Exit Criteria:** `dataset_manifest.json` verified on Google Drive with zero train/val overlap and exact Urdu/English token percentages matching targets.
 
 ---
