@@ -232,9 +232,10 @@ def main() -> None:
     t0 = time.time()
 
     has_cuda = torch.cuda.is_available()
-    use_bf16 = has_cuda and torch.cuda.is_bf16_supported()
+    cc_major = torch.cuda.get_device_capability(0)[0] if has_cuda else 0
+    use_bf16 = has_cuda and cc_major >= 8 and torch.cuda.is_bf16_supported()
     use_fp16 = has_cuda and not use_bf16
-    use_tf32 = has_cuda and torch.cuda.get_device_capability(0)[0] >= 8
+    use_tf32 = has_cuda and cc_major >= 8
     if use_tf32:
         torch.backends.cuda.matmul.allow_tf32 = True
         torch.backends.cudnn.allow_tf32 = True
@@ -306,6 +307,10 @@ def main() -> None:
     trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
     total_params = sum(p.numel() for p in model.parameters())
 
+    eff_bs = args.batch_size * args.grad_accum
+    est_total_steps = args.max_steps if args.max_steps > 0 else max(1, math.ceil(len(train_ds) * args.epochs / eff_bs))
+    warmup_steps = max(1, int(est_total_steps * 0.05)) if est_total_steps >= 20 else 0
+
     training_args = TrainingArguments(
         output_dir=str(args.output_dir),
         num_train_epochs=args.epochs,
@@ -317,7 +322,7 @@ def main() -> None:
         learning_rate=args.lr,
         optim="adamw_torch_fused" if has_cuda else "adamw_torch",
         lr_scheduler_type="cosine",
-        warmup_ratio=0.05,
+        warmup_steps=warmup_steps,
         weight_decay=0.01,
         max_grad_norm=args.max_grad_norm,
         logging_steps=args.logging_steps,

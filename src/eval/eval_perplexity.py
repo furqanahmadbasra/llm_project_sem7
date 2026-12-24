@@ -163,7 +163,8 @@ def main() -> None:
     args = parser.parse_args()
 
     has_cuda = torch.cuda.is_available()
-    use_bf16 = has_cuda and torch.cuda.is_bf16_supported()
+    cc_major = torch.cuda.get_device_capability(0)[0] if has_cuda else 0
+    use_bf16 = has_cuda and cc_major >= 8 and torch.cuda.is_bf16_supported()
     dtype = torch.bfloat16 if use_bf16 else (torch.float16 if has_cuda else torch.float32)
 
     print(f"[PPL] Loading model: {args.model_path} (adapter={args.adapter_path}) | dtype={dtype}")
