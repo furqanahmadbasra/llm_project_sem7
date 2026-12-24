@@ -86,7 +86,10 @@ def compute_ppl(
     windows = 0
     prev_end_loc = 0
 
-    for begin_loc in tqdm(range(0, seq_len, stride), desc=f"PPL {jsonl_path.name}"):
+    total_windows = max(1, (seq_len + stride - 1) // stride)
+    next_pct = 10
+
+    for begin_loc in range(0, seq_len, stride):
         end_loc = min(begin_loc + max_length, seq_len)
         trg_len = end_loc - prev_end_loc
         if trg_len <= 0:
@@ -118,6 +121,12 @@ def compute_ppl(
             total_tokens += valid_tokens
 
         windows += 1
+        pct = int((windows * 100) / total_windows)
+        if pct >= next_pct:
+            elapsed = time.time() - t0
+            print(f"[PPL] {jsonl_path.name}: {pct:3d}% ({windows}/{total_windows}) | {elapsed:.1f}s", flush=True)
+            next_pct = ((pct // 10) + 1) * 10
+
         prev_end_loc = end_loc
         if end_loc == seq_len:
             break
@@ -161,7 +170,7 @@ def main() -> None:
     tokenizer = AutoTokenizer.from_pretrained(args.model_path, trust_remote_code=False)
     model = AutoModelForCausalLM.from_pretrained(
         args.model_path,
-        torch_dtype=dtype,
+        dtype=dtype,
         device_map="auto" if has_cuda else None,
     )
     if args.adapter_path:

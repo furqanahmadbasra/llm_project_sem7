@@ -283,7 +283,7 @@ def main() -> None:
     model = AutoModelForCausalLM.from_pretrained(
         args.base_model,
         quantization_config=quant_cfg,
-        torch_dtype=model_dtype,
+        dtype=model_dtype,
         device_map="auto" if has_cuda else None,
     )
     if args.use_4bit:
@@ -333,6 +333,7 @@ def main() -> None:
         gradient_checkpointing=args.gradient_checkpointing,
         dataloader_num_workers=2 if has_cuda else 0,
         dataloader_pin_memory=has_cuda,
+        disable_tqdm=True,
         seed=args.seed,
         data_seed=args.seed,
         report_to="none",
