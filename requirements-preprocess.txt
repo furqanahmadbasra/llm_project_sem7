@@ -1,0 +1,9 @@
+# Lightweight dependencies for Stage 1 (data audit, tokenization, streaming, mixing)
+transformers>=4.46.0
+datasets>=3.0.0
+huggingface_hub>=0.26.0
+tokenizers>=0.20.0
+tqdm>=4.66.0
+numpy>=1.26.0
+pandas>=2.2.0
+python-dotenv>=1.0.0

@@ -1,0 +1,158 @@
+# Qalam-0.5B — End-to-End Project Phases & Requirements Mapping
+
+This document is the single source of truth for tracking project progress from setup to final release. Every phase maps directly to the objectives, scope, experimental questions, and deliverables defined in `docs/Semester Project.pdf`.
+
+> **Legend:** `[x]` Complete · `[ ]` Pending · `[~]` In Progress / Template Ready
+
+---
+
+## Quick Status Overview
+
+| Phase | Name | Maps to Specification | Status |
+| :--- | :--- | :--- | :--- |
+| **Phase 0** | Project & Repository Setup | Deliverable 1 (Code Repository) | `[x]` Complete |
+| **Phase 1** | Urdu & English CPT Data Curation | Stage 1 (CPT Corpus) | `[~]` Scripts & notebook ready — run on Colab |
+| **Phase 2** | Bilingual SFT Dataset Curation | Stage 1 (SFT Dataset) | `[~]` Template ready — pick Urdu HF dataset & run |
+| **Phase 3** | Continual Pre-Training (CPT) & Experiment 1 | Stage 2 (CPT) + Investigation Q1 | `[~]` Scripts & notebook ready |
+| **Phase 4** | Supervised Fine-Tuning (SFT) & Experiment 2 | Stage 3 (SFT) + Investigation Q2 | `[~]` Scripts & notebook ready |
+| **Phase 5** | Quantitative & Qualitative Evaluation | Stage 4 (PPL + LLM-as-a-Judge) | `[~]` Scripts & prompt template ready |
+| **Phase 6** | Model Hosting (Hugging Face Hub) | Deliverable 2 (Model Weights) | `[ ]` Pending trained checkpoints |
+| **Phase 7** | Live Bilingual Chat Demo | Deliverable 4 (Live Demo) | `[~]` Gradio template ready |
+| **Phase 8** | Technical Report & Final Submission | Deliverable 3 (4–6 page Report) + All Deliverables | `[ ]` Pending final results |
+
+---
+
+## Phase-by-Phase Details & PDF Requirement Mapping
+
+### Phase 0 — Project & Repository Setup
+- **PDF Objective Mapped:**
+  - *Deliverable 1 — Code Repository:* Clean, reproducible scripts/notebooks using Hugging Face `transformers`, `peft`, and `trl`.
+- **Tasks:**
+  - `[x]` Initialize GitHub repository (`Qalam-0.5B`) and clean directory layout (`configs/`, `src/`, `notebooks/`, `data/eval/`, `app/`, `outputs/`, `report/`, `docs/`).
+  - `[x]` Remove empty placeholder folders (`llm_project/`) and organize documentation under `docs/`.
+  - `[x]` Add `.gitignore` (blocking large datasets, model checkpoints, caches, `.env`), `.env.example`, `requirements-preprocess.txt`, and `requirements.txt`.
+  - `[x]` Configure shared constants in `configs/project_config.py` (`Qwen/Qwen2.5-0.5B`, `Qwen/Qwen2.5-0.5B-Instruct`, HF namespace `adeelnustllm`, Drive paths, seeds, mix ratios).
+  - `[x]` Document stage handoffs in `docs/TEAM_WORKFLOW.md` and phase mapping in `docs/PROJECT_PHASES.md`.
+  - `[ ]` Commit and push scaffolded repository to GitHub `main`.
+- **Key Artifacts:** `README.md`, `configs/project_config.py`, `docs/TEAM_WORKFLOW.md`, `docs/PROJECT_PHASES.md`, `.gitignore`, `requirements*.txt`.
+
+---
+
+### Phase 1 — Urdu & English CPT Data Curation & Preprocessing
+- **PDF Objective Mapped:**
+  - *Stage 1 — CPT Corpus:* Clean, deduplicate, and normalize the collected Urdu raw text corpus from Assignment 1 (removing HTML tags, noisy characters, and malformed Unicode). Include a **20–30% English replay buffer** (e.g., subset of FineWeb or Wikipedia) to prevent catastrophic forgetting.
+- **Tasks:**
+  - `[x]` Reuse Assignment 1 cleaned splits on Google Drive (`data/processed/{train.txt, val.txt, test.txt}`) — do **not** use Assignment 1's custom `tokenizer.json` or `train.bin` because Qwen2.5 uses its own tokenizer.
+  - `[x]` Implement extra hygiene pass in `src/preprocess/normalize.py` (HTML entity unescaping, residual HTML tag stripping, `\uFFFD` and control-char removal, Urdu Unicode unification preserving ZWNJ, ASCII digits, Wikipedia city-stub detection).
+  - `[x]` Implement streaming audit (`src/preprocess/audit_urdu_corpus.py`) measuring noise rates and exact `Qwen/Qwen2.5-0.5B` tokens/word and tokens/MB.
+  - `[x]` Implement exact token-budget mixing script (`src/preprocess/build_cpt_datasets.py`) streaming **`HuggingFaceFW/fineweb-edu`** (`sample-10BT`) with strictly disjoint English validation.
+  - `[ ]` Run `notebooks/01_prepare_cpt_data_colab.ipynb` on Google Colab to generate and verify:
+    - `val_ur.jsonl` (500K tokens), `val_en.jsonl` (500K tokens), `test_ur.jsonl` (500K tokens)
+    - `pool_ur_train.jsonl` (50M tokens), `pool_en_train.jsonl` (25M tokens)
+    - `exp1_ur100_en0_15m.jsonl`, `exp1_ur75_en25_15m.jsonl`, `exp1_ur50_en50_15m.jsonl`
+    - `cpt_main_ur75_en25_50m.jsonl` (75% UR / 25% EN — inside required 20–30% replay window)
+    - `dataset_manifest.json` (stats, SHA-256 checksums, cleaning counts for the report)
+  - `[ ]` Save `urdu_corpus_audit.json` into `outputs/metrics/` and commit to GitHub.
+- **Exit Criteria:** `dataset_manifest.json` verified on Google Drive with zero train/val overlap and exact Urdu/English token percentages matching targets.
+
+---
+
+### Phase 2 — Bilingual SFT Dataset Curation
+- **PDF Objective Mapped:**
+  - *Stage 1 — SFT Dataset:* Curate a high-quality bilingual instruction-response dataset combining open-source Urdu instructions with English instruction data.
+  - *Stage 3 prerequisite:* Standardized chat format (ChatML) for turn-taking and language consistency (Urdu in → Urdu out, English in → English out).
+- **Tasks:**
+  - `[x]` Implement starter ChatML conversion, normalization, deduplication, and train/val split script (`src/preprocess/prepare_sft_dataset.py`).
+  - `[ ]` Select and verify open-source **Urdu instruction dataset** on Hugging Face (license, quality, column schema) and confirm English counterpart (default: `yahma/alpaca-cleaned`).
+  - `[ ]` Run `prepare_sft_dataset.py` (in Colab via `01_prepare_cpt_data_colab.ipynb` or `03_sft_training_colab.ipynb`) to write:
+    - `qalam_data/sft/sft_train.jsonl`
+    - `qalam_data/sft/sft_val.jsonl`
+    - `qalam_data/sft/sft_manifest.json`
+  - `[ ]` Spot-check 20+ Urdu and 20+ English formatted ChatML samples for script cleanliness, language match, and answer quality.
+- **Exit Criteria:** Clean, balanced Urdu + English ChatML `sft_train.jsonl` and `sft_val.jsonl` saved on Google Drive with manifest stats recorded.
+
+---
+
+### Phase 3 — Continual Pre-Training (CPT) & Experiment 1
+- **PDF Objective Mapped:**
+  - *Stage 2 — CPT:* Train `Qwen/Qwen2.5-0.5B` (base model) on the mixed Urdu–English corpus using next-token prediction with LoRA/QLoRA or full fine-tuning; monitor train/validation loss curves.
+  - *Required Experimental Investigation Q1:* **Does increasing the proportion of Urdu training data improve Urdu fluency at the expense of English performance?**
+- **Tasks:**
+  - `[x]` Create `src/train/train_cpt.py` and `notebooks/02_cpt_training_colab.ipynb` (sequence packing, LoRA/QLoRA, dual Urdu & English eval loss logging, CSV + PNG loss curves, optional merge).
+  - `[ ]` Measure baseline **`Qwen/Qwen2.5-0.5B`** PPL on `val_ur.jsonl` and `val_en.jsonl` before CPT.
+  - `[ ]` Run **Experiment 1** under identical hyperparameters (15M tokens each):
+    - `exp1_ur100_en0_15m.jsonl` (100% UR / 0% EN)
+    - `exp1_ur75_en25_15m.jsonl` (75% UR / 25% EN)
+    - `exp1_ur50_en50_15m.jsonl` (50% UR / 50% EN)
+  - `[ ]` Compare Urdu PPL vs. English PPL across all 3 runs and justify the chosen ratio for Main CPT.
+  - `[ ]` Train **Main CPT** (`cpt_main_ur75_en25_50m.jsonl` or winning ratio), save LoRA adapter + merged checkpoint on Google Drive, and archive loss curves/CSVs in `outputs/`.
+- **Exit Criteria:** Quantitative Experiment 1 comparison table + main CPT loss curves + merged CPT checkpoint saved.
+
+---
+
+### Phase 4 — Supervised Fine-Tuning (SFT) & Experiment 2
+- **PDF Objective Mapped:**
+  - *Stage 3 — SFT:* Fine-tune the CPT checkpoint using a standardized chat template (ChatML) for turn-taking, instruction following, and language consistency.
+  - *Required Experimental Investigation Q2:* **Does CPT followed by SFT outperform direct SFT of the original base model on bilingual instruction-following tasks?**
+- **Tasks:**
+  - `[x]` Create `src/train/train_sft.py` and `notebooks/03_sft_training_colab.ipynb` (ChatML formatting via `apply_chat_template`, LoRA, loss curve saving, merge & save).
+  - `[ ]` Train **`CPT → SFT`** starting from Phase 3's merged CPT checkpoint.
+  - `[ ]` Train **`Direct SFT`** starting from untouched `Qwen/Qwen2.5-0.5B` using the **exact same SFT dataset, template, and hyperparameters**.
+  - `[ ]` Save both LoRA adapters + merged checkpoints on Drive and archive loss curves/CSVs in `outputs/`.
+- **Exit Criteria:** Both `qalam_cpt_sft` and `qalam_direct_sft` checkpoints ready for head-to-head evaluation.
+
+---
+
+### Phase 5 — Evaluation, Benchmarking & Failure Analysis
+- **PDF Objective Mapped:**
+  - *Stage 4 — Evaluation & Ablation Analysis:* Benchmark the final model against **`Qwen2.5-0.5B`** (base) and **`Qwen2.5-0.5B-Instruct`** (plus `Direct SFT` for Q2).
+    1. **Perplexity (PPL)** on a held-out Urdu validation set before and after CPT (plus English PPL for forgetting analysis, and held-out `test_ur.jsonl` for final reporting).
+    2. **LLM-as-a-Judge** scoring on a curated set of **50+ bilingual prompts** covering **QA, summarization, and translation**.
+    *(Note: The PDF header says "across three dimensions" but lists these two numbered items; we also include qualitative failure-case analysis required in the Technical Report.)*
+  - *Report requirement:* Failure-case analysis (hallucinations, code-switching issues, forgetting).
+- **Tasks:**
+  - `[x]` Create `src/eval/eval_perplexity.py`, `src/eval/eval_llm_judge.py`, `notebooks/04_evaluation_colab.ipynb`, and `data/eval/bilingual_prompts_template.jsonl` (6 starter prompts).
+  - `[ ]` Expand prompt set to **50+ curated bilingual prompts** in `data/eval/bilingual_prompts.jsonl` (balanced across Urdu & English and across QA, summarization, translation).
+  - `[ ]` Run PPL evaluation on all relevant checkpoints (`Base`, `Instruct`, Exp 1 checkpoints, `Main CPT`, `Direct SFT`, `CPT → SFT`).
+  - `[ ]` Run LLM-as-a-Judge scoring on all 4 chat-comparison models (`Base`, `Instruct`, `Direct SFT`, `CPT → SFT`).
+  - `[ ]` Collect real failure-case examples (hallucinations, unwanted code-switching, English forgetting) with brief explanations.
+- **Exit Criteria:** Complete metrics JSONs + summary comparison tables + plots in `outputs/`.
+
+---
+
+### Phase 6 — Model Hosting on Hugging Face Hub
+- **PDF Objective Mapped:**
+  - *Deliverable 2 — Model Weights:* Hosted LoRA adapters or merged checkpoints on Hugging Face Hub.
+- **Tasks:**
+  - `[ ]` Create repos under **`adeelnustllm`** (e.g., `qalam-0.5b-cpt`, `qalam-0.5b-sft`, `qalam-0.5b-direct-sft`).
+  - `[ ]` Upload adapters and/or merged weights using Colab Secret `HF_TOKEN` (never hardcode or commit tokens).
+  - `[ ]` Add concise Hugging Face model cards (base model, data mix, chat template, usage snippet, limitations).
+  - `[ ]` Verify each uploaded model downloads and generates Urdu & English cleanly.
+- **Exit Criteria:** Public/accessible Hugging Face model URLs working and verified.
+
+---
+
+### Phase 7 — Live Bilingual Chat Demo
+- **PDF Objective Mapped:**
+  - *Deliverable 4 — Live Demo:* A simple Gradio or Streamlit interface demonstrating bilingual chat capabilities.
+- **Tasks:**
+  - `[x]` Create Gradio chat interface template (`app/demo.py`).
+  - `[ ]` Test `app/demo.py` against the hosted `adeelnustllm/qalam-0.5b-sft` model with Urdu, English, and translation prompts.
+  - `[ ]` Optionally deploy on Hugging Face Spaces (or run live with `--share` during presentation).
+- **Exit Criteria:** Working demo responding cleanly in Urdu and English.
+
+---
+
+### Phase 8 — Technical Report (4–6 Pages) & Final Submission
+- **PDF Objective Mapped:**
+  - *Deliverable 3 — Technical Report (4–6 pages):* Detailing dataset statistics, hyperparameter choices, loss curves, quantitative/qualitative evaluation results, and failure-case analysis.
+- **Required Report Sections:**
+  - `[ ]` Introduction, problem statement & pipeline overview
+  - `[ ]` Dataset statistics (A1 Urdu sources/cleaning + FineWeb-Edu replay + SFT dataset stats from manifests)
+  - `[ ]` Training setup & hyperparameter tables (CPT, Experiment 1, Main SFT, Direct SFT)
+  - `[ ]` Training & validation loss curves (from `outputs/plots/`)
+  - `[ ]` Experimental Investigation Q1 (Urdu/English ratio trade-off) with numbers & chart
+  - `[ ]` Experimental Investigation Q2 (`CPT → SFT` vs `Direct SFT`) with numbers & examples
+  - `[ ]` Final benchmark table vs `Qwen2.5-0.5B` & `Qwen2.5-0.5B-Instruct` (PPL + 50+ prompt LLM-as-a-Judge)
+  - `[ ]` Qualitative examples & failure-case analysis (hallucinations, code-switching, forgetting)
+  - `[ ]` Final submission check: GitHub repo + HF Hub links + PDF report (4–6 pages) + Live Demo

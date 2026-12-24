@@ -1,0 +1,6 @@
+{"id": "qa_ur_01", "category": "qa", "lang": "ur", "expected_lang": "ur", "prompt": "پاکستان کا دارالحکومت کون سا ہے اور اس کی کیا اہمیت ہے؟"}
+{"id": "qa_en_01", "category": "qa", "lang": "en", "expected_lang": "en", "prompt": "Why do we include an English replay buffer during continual pre-training on Urdu?"}
+{"id": "sum_ur_01", "category": "summarization", "lang": "ur", "expected_lang": "ur", "prompt": "مندرجہ ذیل پیراگراف کا ایک جملے میں خلاصہ کریں:\nمصنوعی ذہانت آج کل صحت، تعلیم اور زراعت سمیت ہر شعبے میں انقلاب برپا کر رہی ہے۔ پاکستان میں بھی محققین مقامی زبانوں کے لیے جدید ماڈلز تیار کر رہے ہیں۔"}
+{"id": "sum_en_01", "category": "summarization", "lang": "en", "expected_lang": "en", "prompt": "Summarize the following in one sentence:\nCompact open-weight language models under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation."}
+{"id": "tr_en_ur_01", "category": "translation", "lang": "en", "expected_lang": "ur", "prompt": "Translate the following sentence into natural Urdu:\nLearning a new language opens doors to new cultures and ideas."}
+{"id": "tr_ur_en_01", "category": "translation", "lang": "ur", "expected_lang": "en", "prompt": "مندرجہ ذیل جملے کا درست انگریزی ترجمہ کریں:\nمحنت کامیابی کی کنجی ہے۔"}
