@@ -1,0 +1,146 @@
+# Qalam-0.5B: Bilingual (Urdu–English) Compact Language Model
+
+Semester Group Project adapting **`Qwen/Qwen2.5-0.5B`** (base model) into a bilingual **Urdu–English** instruction-following assistant via:
+1. **Stage 1 — Data Curation & Preprocessing:** Cleaned Urdu corpus (from Assignment 1) + **FineWeb-Edu** English replay buffer (`20–30%`), mixed by **exact Qwen2.5 token counts**, plus bilingual SFT instruction data.
+2. **Stage 2 — Continual Pre-Training (CPT):** Next-token prediction with LoRA/QLoRA on `Qwen/Qwen2.5-0.5B` and **Experiment 1** (Urdu/English ratio ablation).
+3. **Stage 3 — Supervised Fine-Tuning (SFT):** ChatML instruction tuning on bilingual Urdu–English data and **Experiment 2** (`CPT → SFT` vs. `Direct SFT`).
+4. **Stage 4 — Evaluation, Demo & Report:** Perplexity (Urdu & English), LLM-as-a-Judge on 50+ bilingual prompts (QA, summarization, translation), failure analysis, Gradio demo, Hugging Face upload (`adeelnustllm`), and 4–6 page technical report.
+
+---
+
+## Repository Layout
+
+```text
+Qalam-0.5B/
+├── configs/
+│   └── project_config.py             # Shared IDs, Drive paths, token budgets, ratios, LoRA defaults
+├── docx/
+│   └── Semester Project.pdf          # Project brief
+├── src/
+│   ├── preprocess/
+│   │   ├── normalize.py              # Urdu Unicode + residual HTML/control-char cleaner
+│   │   ├── audit_urdu_corpus.py      # Deep audit + Qwen2.5 token stats for A1 Urdu corpus
+│   │   ├── build_cpt_datasets.py     # Streams FineWeb-Edu EN & builds exact token-mixed CPT JSONLs
+│   │   └── prepare_sft_dataset.py    # Starter bilingual Urdu+EN ChatML SFT dataset builder
+│   ├── train/
+│   │   ├── train_cpt.py              # Reusable LoRA/QLoRA CPT trainer + loss curve logger
+│   │   └── train_sft.py              # Reusable ChatML SFT trainer (CPT->SFT & Direct SFT)
+│   └── eval/
+│       ├── eval_perplexity.py        # Held-out Urdu & English PPL benchmark
+│       └── eval_llm_judge.py         # LLM-as-a-Judge over 50+ bilingual prompts
+├── notebooks/
+│   ├── 01_prepare_cpt_data_colab.ipynb
+│   ├── 02_cpt_training_colab.ipynb
+│   ├── 03_sft_training_colab.ipynb
+│   └── 04_evaluation_colab.ipynb
+├── data/
+│   └── eval/
+│       └── bilingual_prompts_template.jsonl
+├── app/
+│   └── demo.py                       # Gradio bilingual chat UI
+├── outputs/
+│   ├── logs/                         # Training logs
+│   ├── metrics/                      # Audit JSONs, PPL, Judge scores
+│   └── plots/                        # Loss curves & comparison charts
+├── report/                           # 4–6 page Technical Report & figures
+├── docs/
+│   ├── PROJECT_PHASES.md             # End-to-end phases mapped to project objectives & checklist
+│   └── TEAM_WORKFLOW.md              # Stage-by-stage workflow & exact file handoff contract
+├── requirements-preprocess.txt       # Lightweight Stage 1 deps
+├── requirements.txt                  # Full training/eval/demo deps
+└── .env.example                      # Safe env template (never commit .env!)
+```
+
+> **Important:** Raw/processed datasets, model weights, checkpoints, and `.env` secrets are **gitignored**. Store datasets on Google Drive (`G:\My Drive\LLM-Project\qalam_data\`) and model checkpoints on Hugging Face Hub under **`adeelnustllm`**.
+
+---
+
+## Quick Setup
+
+### Stage 1 (Local Preprocessing Only)
+```bash
+python -m venv .venv
+.venv\Scripts\activate      # Windows
+pip install -r requirements-preprocess.txt
+```
+
+### Full Training / Evaluation (Google Colab or Kaggle GPU)
+```bash
+pip install -r requirements.txt
+```
+
+Copy `.env.example` → `.env` for local runs (or use **Colab/Kaggle Secrets** for `HF_TOKEN` and `JUDGE_API_KEY`).
+
+---
+
+## End-to-End Pipeline Commands
+
+### Stage 1 — Data Audit & CPT Dataset Build
+```bash
+# 1. Audit Assignment 1 Urdu corpus with Qwen2.5 tokenizer
+python -m src.preprocess.audit_urdu_corpus \
+  --a1-dir "G:\My Drive\LLM-Project\data\processed" \
+  --out outputs/metrics/urdu_corpus_audit.json
+
+# 2. Build clean Urdu/EN pools, validation sets, Experiment 1 mixes, and main 75/25 CPT corpus
+python -m src.preprocess.build_cpt_datasets \
+  --a1-dir "G:\My Drive\LLM-Project\data\processed" \
+  --out-dir "G:\My Drive\LLM-Project\qalam_data\cpt"
+
+# 3. Prepare bilingual ChatML SFT dataset (starter template — customize HF dataset IDs as needed)
+python -m src.preprocess.prepare_sft_dataset \
+  --out-dir "G:\My Drive\LLM-Project\qalam_data\sft"
+```
+
+### Stage 2 — CPT & Experiment 1
+```bash
+python -m src.train.train_cpt \
+  --train-file "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/exp1_ur75_en25_15m.jsonl" \
+  --val-ur-file "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_ur.jsonl" \
+  --val-en-file "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_en.jsonl" \
+  --output-dir "/content/drive/MyDrive/LLM-Project/checkpoints/cpt_exp1_ur75" \
+  --run-name "exp1_ur75_en25"
+```
+
+### Stage 3 — SFT & Experiment 2
+```bash
+# CPT -> SFT
+python -m src.train.train_sft \
+  --base-model "/content/drive/MyDrive/LLM-Project/checkpoints/cpt_main_merged" \
+  --train-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_train.jsonl" \
+  --val-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_val.jsonl" \
+  --output-dir "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_cpt_sft" \
+  --run-name "cpt_plus_sft"
+
+# Direct SFT baseline (Experiment 2: no CPT)
+python -m src.train.train_sft \
+  --base-model "Qwen/Qwen2.5-0.5B" \
+  --train-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_train.jsonl" \
+  --val-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_val.jsonl" \
+  --output-dir "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_direct_sft" \
+  --run-name "direct_sft"
+```
+
+### Stage 4 — Evaluation, Hugging Face Upload & Demo
+```bash
+python -m src.eval.eval_perplexity \
+  --model-path "Qwen/Qwen2.5-0.5B" \
+  --ur-val "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_ur.jsonl" \
+  --en-val "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_en.jsonl" \
+  --out outputs/metrics/ppl_base.json
+
+python -m src.eval.eval_llm_judge \
+  --prompts data/eval/bilingual_prompts.jsonl \
+  --model-path "adeelnustllm/qalam-0.5b-sft" \
+  --out outputs/metrics/judge_cpt_sft.json
+
+python app/demo.py --model-path "adeelnustllm/qalam-0.5b-sft"
+```
+
+---
+
+## Project Deliverables
+1. **Code Repository:** `https://github.com/adeelHassan123/Qalam-0.5B`
+2. **Model Weights:** Hosted on Hugging Face Hub (`https://huggingface.co/adeelnustllm`)
+3. **Technical Report (4–6 pages):** Inside `report/`
+4. **Live Demo:** Gradio interface in `app/demo.py`

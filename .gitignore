@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & environment files
+.env
+*.pem
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets (store on Google Drive / Hugging Face, NOT GitHub)
+data/raw/
+data/processed/
+data/cpt/
+data/sft/
+*.jsonl.gz
+*.parquet
+*.bin
+*.arrow
+*.xz
+
+# Note: keep small evaluation prompts and manifests if desired
+!data/eval/
+!data/eval/*.jsonl
+
+# Model weights, adapters, and checkpoints (host on Hugging Face Hub)
+checkpoints/
+models/
+adapters/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+wandb/
+runs/
+
+# Hugging Face local cache
+.cache/
+huggingface/
