@@ -5,7 +5,7 @@
   "tokenizer_vocab_size": 151665,
   "splits": {
     "train": {
-      "file": "/content/drive/MyDrive/LLM-Project/data/processed/train.txt",
+      "file": "data/text_data/train.txt",
       "file_size_mb": 1912.47,
       "docs_scanned": 50000,
       "bytes_scanned": 137388673,
@@ -32,7 +32,7 @@
       "qwen_tokens_per_doc": 1024.2
     },
     "val": {
-      "file": "/content/drive/MyDrive/LLM-Project/data/processed/val.txt",
+      "file": "data/text_data/val.txt",
       "file_size_mb": 19.49,
       "docs_scanned": 7362,
       "bytes_scanned": 20184004,
@@ -59,7 +59,7 @@
       "qwen_tokens_per_doc": 1069.0
     },
     "test": {
-      "file": "/content/drive/MyDrive/LLM-Project/data/processed/test.txt",
+      "file": "data/text_data/test.txt",
       "file_size_mb": 19.26,
       "docs_scanned": 7363,
       "bytes_scanned": 19942103,

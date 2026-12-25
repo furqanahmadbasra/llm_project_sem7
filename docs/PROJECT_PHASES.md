@@ -30,7 +30,7 @@ This document is the single source of truth for tracking project progress from s
 - **Tasks:**
   - `[x]` Initialize GitHub repository (`Qalam-0.5B`) and clean directory layout (`configs/`, `src/`, `notebooks/`, `data/eval/`, `app/`, `outputs/`, `report/`, `docs/`).
   - `[x]` Remove empty placeholder folders (`llm_project/`) and organize documentation under `docs/`.
-  - `[x]` Add `.gitignore` (blocking large datasets, model checkpoints, caches, `.env`), `.env.example`, `requirements-preprocess.txt`, and `requirements.txt`.
+  - `[x]` Add `.gitignore` (blocking large datasets, model checkpoints, caches, `.env`), `.env.example`, `requirements-preprocess.txt`, and `requirements-cpu.txt` and `requirements-nvidia.txt`.
   - `[x]` Configure shared constants in `configs/project_config.py` (`Qwen/Qwen2.5-0.5B`, `Qwen/Qwen2.5-0.5B-Instruct`, HF namespace `adeelnustllm`, Drive paths, seeds, mix ratios).
   - `[x]` Document stage handoffs in `docs/TEAM_WORKFLOW.md` and phase mapping in `docs/PROJECT_PHASES.md`.
   - `[x]` Commit and push scaffolded repository to GitHub `main`.

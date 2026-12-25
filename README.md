@@ -13,7 +13,7 @@ Adapting **`Qwen/Qwen2.5-0.5B`** (base model) into a bilingual **Urdu–English*
 ```text
 Qalam-0.5B/
 ├── configs/
-│   └── project_config.py             # Shared IDs, Drive paths, token budgets, ratios, LoRA defaults
+│   └── project_config.py             # Shared IDs, relative paths, token budgets, ratios, LoRA defaults
 ├── docs/
 │   ├── PROJECT_PHASES.md             # End-to-end phases mapped to project objectives & checklist
 │   ├── TEAM_WORKFLOW.md              # Stage-by-stage workflow & exact file handoff contract
@@ -46,27 +46,38 @@ Qalam-0.5B/
 │   └── plots/                        # Loss curves & comparison charts
 ├── report/                           # 4–6 page Technical Report & figures
 ├── requirements-preprocess.txt       # Lightweight Stage 1 deps
-├── requirements.txt                  # Full training/eval/demo deps
+├── requirements-common.txt           # Shared dependencies for both hardware options
+├── requirements-cpu.txt              # CPU-only PyTorch
+├── requirements-nvidia.txt           # CUDA PyTorch and bitsandbytes
 └── .env.example                      # Safe env template (never commit .env!)
 ```
 
-> **Important:** Raw/processed datasets, model weights, checkpoints, and `.env` secrets are **gitignored**. Store datasets on Google Drive (`G:\My Drive\LLM-Project\qalam_data\`) and model checkpoints on Hugging Face Hub under **`adeelnustllm`**.
+> **Important:** Raw/processed datasets, model weights, checkpoints, and `.env` secrets are **gitignored**. By default, source data lives in `data/text_data/` and generated datasets in `qalam_data/`, relative to the repository. In Colab, the notebooks use paths relative to the mounted Drive folder. Model checkpoints can also be hosted on Hugging Face Hub under **`adeelnustllm`**.
 
 ---
 
 ## Quick Setup
 
-### Stage 1 (Local Preprocessing Only)
+Choose **one** file for a fresh Python 3.12 environment. Run the commands from the repository root.
+
+| Use case | Requirements file |
+| --- | --- |
+| Laptop or desktop without an NVIDIA GPU | `requirements-cpu.txt` |
+| NVIDIA GPU with a CUDA 12.8 compatible driver | `requirements-nvidia.txt` |
+| Stage 1 preprocessing only, on any machine | `requirements-preprocess.txt` |
+
+With uv, the CPU setup is
+
 ```bash
-python -m venv .venv
-.venv\Scripts\activate      # Windows
-pip install -r requirements-preprocess.txt
+uv venv --python 3.12
+uv pip install -r requirements-cpu.txt
 ```
 
-### Full Training / Evaluation (Google Colab or Kaggle GPU)
-```bash
-pip install -r requirements.txt
-```
+For NVIDIA or preprocessing, replace the filename in the install command. Activate the environment with `source .venv/bin/activate` on Linux or macOS, or `.venv\Scripts\Activate.ps1` in Windows PowerShell.
+
+If you use pip, create and activate a virtual environment first, then run `python -m pip install -r requirements-cpu.txt` or use the corresponding file above.
+
+The CPU setup skips bitsandbytes. Use the NVIDIA setup for 4-bit QLoRA. The Colab training and evaluation notebooks install the NVIDIA file automatically.
 
 Copy `.env.example` → `.env` for local runs (or use **Colab/Kaggle Secrets** for `HF_TOKEN` and `JUDGE_API_KEY`).
 
@@ -78,26 +89,27 @@ Copy `.env.example` → `.env` for local runs (or use **Colab/Kaggle Secrets** f
 ```bash
 # 1. Audit Assignment 1 Urdu corpus with Qwen2.5 tokenizer
 python -m src.preprocess.audit_urdu_corpus \
-  --a1-dir "G:\My Drive\LLM-Project\data\processed" \
+  --a1-dir "data/text_data" \
   --out outputs/metrics/urdu_corpus_audit.json
 
 # 2. Build clean Urdu/EN pools, validation sets, Experiment 1 mixes, and main 75/25 CPT corpus
 python -m src.preprocess.build_cpt_datasets \
-  --a1-dir "G:\My Drive\LLM-Project\data\processed" \
-  --out-dir "G:\My Drive\LLM-Project\qalam_data\cpt"
+  --a1-dir "data/text_data" \
+  --out-dir "qalam_data/cpt"
 
 # 3. Prepare bilingual ChatML SFT dataset (starter template — customize HF dataset IDs as needed)
 python -m src.preprocess.prepare_sft_dataset \
-  --out-dir "G:\My Drive\LLM-Project\qalam_data\sft"
+  --out-dir "qalam_data/sft"
 ```
 
 ### Stage 2 — CPT & Experiment 1
+Run these commands from the repository root in Colab; the paths beginning with `../drive` are relative to the mounted Drive.
 ```bash
 python -m src.train.train_cpt \
-  --train-file "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/exp1_ur75_en25_15m.jsonl" \
-  --val-ur-file "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_ur.jsonl" \
-  --val-en-file "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_en.jsonl" \
-  --output-dir "/content/drive/MyDrive/LLM-Project/checkpoints/cpt_exp1_ur75" \
+  --train-file "../drive/MyDrive/LLM-Project/qalam_data/cpt/exp1_ur75_en25_15m.jsonl" \
+  --val-ur-file "../drive/MyDrive/LLM-Project/qalam_data/cpt/val_ur.jsonl" \
+  --val-en-file "../drive/MyDrive/LLM-Project/qalam_data/cpt/val_en.jsonl" \
+  --output-dir "../drive/MyDrive/LLM-Project/checkpoints/cpt_exp1_ur75" \
   --run-name "exp1_ur75_en25"
 ```
 
@@ -105,18 +117,18 @@ python -m src.train.train_cpt \
 ```bash
 # CPT -> SFT
 python -m src.train.train_sft \
-  --base-model "/content/drive/MyDrive/LLM-Project/checkpoints/cpt_main_merged" \
-  --train-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_train.jsonl" \
-  --val-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_val.jsonl" \
-  --output-dir "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_cpt_sft" \
+  --base-model "../drive/MyDrive/LLM-Project/checkpoints/cpt_main_merged" \
+  --train-file "../drive/MyDrive/LLM-Project/qalam_data/sft/sft_train.jsonl" \
+  --val-file "../drive/MyDrive/LLM-Project/qalam_data/sft/sft_val.jsonl" \
+  --output-dir "../drive/MyDrive/LLM-Project/checkpoints/qalam_cpt_sft" \
   --run-name "cpt_plus_sft"
 
 # Direct SFT baseline (Experiment 2: no CPT)
 python -m src.train.train_sft \
   --base-model "Qwen/Qwen2.5-0.5B" \
-  --train-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_train.jsonl" \
-  --val-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_val.jsonl" \
-  --output-dir "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_direct_sft" \
+  --train-file "../drive/MyDrive/LLM-Project/qalam_data/sft/sft_train.jsonl" \
+  --val-file "../drive/MyDrive/LLM-Project/qalam_data/sft/sft_val.jsonl" \
+  --output-dir "../drive/MyDrive/LLM-Project/checkpoints/qalam_direct_sft" \
   --run-name "direct_sft"
 ```
 
@@ -124,8 +136,8 @@ python -m src.train.train_sft \
 ```bash
 python -m src.eval.eval_perplexity \
   --model-path "Qwen/Qwen2.5-0.5B" \
-  --ur-val "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_ur.jsonl" \
-  --en-val "/content/drive/MyDrive/LLM-Project/qalam_data/cpt/val_en.jsonl" \
+  --ur-val "../drive/MyDrive/LLM-Project/qalam_data/cpt/val_ur.jsonl" \
+  --en-val "../drive/MyDrive/LLM-Project/qalam_data/cpt/val_en.jsonl" \
   --out outputs/metrics/ppl_base.json
 
 python -m src.eval.eval_llm_judge \

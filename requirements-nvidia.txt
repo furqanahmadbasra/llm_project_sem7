@@ -1,0 +1,5 @@
+# NVIDIA GPUs with a CUDA 12.8 compatible driver
+--find-links https://download.pytorch.org/whl/cu128/torch/
+torch==2.9.1+cu128
+bitsandbytes>=0.44.0
+-r requirements-common.txt
