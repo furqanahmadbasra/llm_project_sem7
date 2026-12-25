@@ -13,7 +13,7 @@ This document is the single source of truth for tracking project progress from s
 | **Phase 0** | Project & Repository Setup | Deliverable 1 (Code Repository) | `[x]` Complete |
 | **Phase 1** | Urdu & English CPT Data Curation | Stage 1 (CPT Corpus) | `[x]` Complete |
 | **Phase 2** | Bilingual SFT Dataset Curation | Stage 1 (SFT Dataset) | `[x]` Complete |
-| **Phase 3** | Continual Pre-Training (CPT) & Experiment 1 | Stage 2 (CPT) + Investigation Q1 | `[~]` Scripts & notebook ready |
+| **Phase 3** | Continual Pre-Training (CPT) & Experiment 1 | Stage 2 (CPT) + Investigation Q1 | `[x]` Complete ([STAGE2.md](../STAGE2.md)) |
 | **Phase 4** | Supervised Fine-Tuning (SFT) & Experiment 2 | Stage 3 (SFT) + Investigation Q2 | `[~]` Scripts & notebook ready |
 | **Phase 5** | Quantitative & Qualitative Evaluation | Stage 4 (PPL + LLM-as-a-Judge) | `[~]` Scripts & prompt template ready |
 | **Phase 6** | Model Hosting (Hugging Face Hub) | Deliverable 2 (Model Weights) | `[ ]` Pending trained checkpoints |
@@ -78,15 +78,15 @@ This document is the single source of truth for tracking project progress from s
   - *Stage 2 — CPT:* Train `Qwen/Qwen2.5-0.5B` (base model) on the mixed Urdu–English corpus using next-token prediction with LoRA/QLoRA or full fine-tuning; monitor train/validation loss curves.
   - *Required Experimental Investigation Q1:* **Does increasing the proportion of Urdu training data improve Urdu fluency at the expense of English performance?**
 - **Tasks:**
-  - `[x]` Create `src/train/train_cpt.py` and `notebooks/02_cpt_training_colab.ipynb` (sequence packing, LoRA/QLoRA, dual Urdu & English eval loss logging, CSV + PNG loss curves, optional merge).
-  - `[ ]` Measure baseline **`Qwen/Qwen2.5-0.5B`** PPL on `val_ur.jsonl` and `val_en.jsonl` before CPT.
-  - `[ ]` Run **Experiment 1** under identical hyperparameters (15M tokens each):
-    - `exp1_ur100_en0_15m.jsonl` (100% UR / 0% EN)
-    - `exp1_ur75_en25_15m.jsonl` (75% UR / 25% EN)
-    - `exp1_ur50_en50_15m.jsonl` (50% UR / 50% EN)
-  - `[ ]` Compare Urdu PPL vs. English PPL across all 3 runs and justify the chosen ratio for Main CPT.
-  - `[ ]` Train **Main CPT** (`cpt_main_ur75_en25_50m.jsonl` or winning ratio), save LoRA adapter + merged checkpoint on Google Drive, and archive loss curves/CSVs in `outputs/`.
-- **Exit Criteria:** Quantitative Experiment 1 comparison table + main CPT loss curves + merged CPT checkpoint saved.
+  - `[x]` Create `src/train/train_cpt.py` and `notebooks/02_cpt_training_colab.ipynb` (sequence packing, LoRA, dual Urdu & English eval loss logging, NaN guard, auto-resume, multi-GPU auto-tuning, CSV + PNG loss curves, merge & save).
+  - `[x]` Measure baseline **`Qwen/Qwen2.5-0.5B`** (UR PPL `12.602`, EN PPL `13.453`, Test UR `12.202`) and **`Qwen/Qwen2.5-0.5B-Instruct`** (UR PPL `13.655`, EN PPL `14.513`) before CPT.
+  - `[x]` Run **Experiment 1** under identical hyperparameters (15M tokens, 458 steps each):
+    - `exp1_ur100_en0_15m.jsonl` (UR PPL `5.347`, EN PPL `14.627` — `+1.174` forgetting)
+    - `exp1_ur75_en25_15m.jsonl` (UR PPL `5.591`, EN PPL `13.461` — `+0.008`, best balance)
+    - `exp1_ur50_en50_15m.jsonl` (UR PPL `5.934`, EN PPL `13.342` — `−0.111`)
+  - `[x]` Compare Urdu PPL vs. English PPL across all 3 runs (`exp1_ratio_tradeoff_*.png`) and select `75/25` for Main CPT.
+  - `[x]` Train **Main CPT** (`cpt_main_ur75_en25_50m.jsonl`, 1,526 steps — UR Val PPL `4.412`, UR Test PPL `4.482`, EN Val PPL `13.702`), verify merged model load, promote to `checkpoints/cpt_main_ur75_en25/merged`, and archive complete `.zip` bundle on Drive.
+- **Exit Criteria:** Quantitative Experiment 1 comparison table + main CPT loss curves + verified merged CPT checkpoint saved (see `STAGE2.md`).
 
 ---
 

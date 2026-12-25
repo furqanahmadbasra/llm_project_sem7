@@ -1,10 +1,10 @@
 # Qalam-0.5B: Bilingual (Urdu–English) Compact Language Model
 
 Adapting **`Qwen/Qwen2.5-0.5B`** (base model) into a bilingual **Urdu–English** instruction-following assistant via:
-1. **Stage 1 — Data Curation & Preprocessing:** Cleaned Urdu corpus (from Assignment 1) + **FineWeb-Edu** English replay buffer (`20–30%`), mixed by **exact Qwen2.5 token counts**, plus bilingual SFT instruction data.
-2. **Stage 2 — Continual Pre-Training (CPT):** Next-token prediction with LoRA/QLoRA on `Qwen/Qwen2.5-0.5B` and **Experiment 1** (Urdu/English ratio ablation).
-3. **Stage 3 — Supervised Fine-Tuning (SFT):** ChatML instruction tuning on bilingual Urdu–English data and **Experiment 2** (`CPT → SFT` vs. `Direct SFT`).
-4. **Stage 4 — Evaluation, Demo & Report:** Perplexity (Urdu & English), LLM-as-a-Judge on 50+ bilingual prompts (QA, summarization, translation), failure analysis, Gradio demo, Hugging Face upload (`adeelnustllm`), and 4–6 page technical report.
+1. **Stage 1 — Data Curation & Preprocessing (`DONE`):** Cleaned Urdu corpus (from Assignment 1) + **FineWeb-Edu** English replay buffer (`20–30%`), mixed by **exact Qwen2.5 token counts**, plus bilingual SFT instruction data (`28,500` train / `1,500` val ChatML rows).
+2. **Stage 2 — Continual Pre-Training (CPT) & Experiment 1 (`DONE`):** Next-token prediction with LoRA (`r=32, alpha=64`) on `Qwen/Qwen2.5-0.5B`, controlled **Experiment 1** (`100/0`, `75/25`, `50/50` at 15M tokens), and **Main CPT** (`75/25` at 50M tokens — Urdu Val PPL dropped **`12.602 → 4.412`**, −65.0%, while English stayed at **`13.702`**). Full details, results, and Drive folder map in **[STAGE2.md](STAGE2.md)**.
+3. **Stage 3 — Supervised Fine-Tuning (SFT) (`NEXT`):** ChatML instruction tuning on bilingual Urdu–English data and **Experiment 2** (`CPT → SFT` vs. `Direct SFT`).
+4. **Stage 4 — Evaluation, Demo & Report (`PENDING`):** Perplexity (Urdu & English), LLM-as-a-Judge on 50+ bilingual prompts (QA, summarization, translation), failure analysis, Gradio demo, Hugging Face upload (`adeelnustllm`), and 4–6 page technical report.
 
 ---
 
@@ -34,7 +34,9 @@ Qalam-0.5B/
 │   ├── 01_prepare_cpt_data_colab.ipynb
 │   ├── 02_cpt_training_colab.ipynb
 │   ├── 03_sft_training_colab.ipynb
-│   └── 04_evaluation_colab.ipynb
+│   ├── 04_evaluation_colab.ipynb
+│   └── runned_stage2/                # Archived executed Stage 2 Colab outputs (for reference only)
+├── STAGE2.md                         # Complete Stage 2 CPT summary, results & Drive folder guide
 ├── data/
 │   └── eval/
 │       └── bilingual_prompts_template.jsonl
@@ -103,9 +105,9 @@ python -m src.train.train_cpt \
 
 ### Stage 3 — SFT & Experiment 2
 ```bash
-# CPT -> SFT
+# CPT -> SFT (uses the verified Main CPT merged model from Stage 2)
 python -m src.train.train_sft \
-  --base-model "/content/drive/MyDrive/LLM-Project/checkpoints/cpt_main_merged" \
+  --base-model "/content/drive/MyDrive/LLM-Project/checkpoints/cpt_main_ur75_en25/merged" \
   --train-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_train.jsonl" \
   --val-file "/content/drive/MyDrive/LLM-Project/qalam_data/sft/sft_val.jsonl" \
   --output-dir "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_cpt_sft" \
