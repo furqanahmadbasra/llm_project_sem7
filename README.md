@@ -3,8 +3,8 @@
 Adapting **`Qwen/Qwen2.5-0.5B`** (base model) into a bilingual **Urdu–English** instruction-following assistant via:
 1. **Stage 1 — Data Curation & Preprocessing (`DONE`):** Cleaned Urdu corpus (from Assignment 1) + **FineWeb-Edu** English replay buffer (`20–30%`), mixed by **exact Qwen2.5 token counts**, plus bilingual SFT instruction data (`28,500` train / `1,500` val ChatML rows).
 2. **Stage 2 — Continual Pre-Training (CPT) & Experiment 1 (`DONE`):** Next-token prediction with LoRA (`r=32, alpha=64`) on `Qwen/Qwen2.5-0.5B`, controlled **Experiment 1** (`100/0`, `75/25`, `50/50` at 15M tokens), and **Main CPT** (`75/25` at 50M tokens — Urdu Val PPL dropped **`12.602 → 4.412`**, −65.0%, while English stayed at **`13.702`**). Full details, results, and Drive folder map in **[STAGE2.md](STAGE2.md)**.
-3. **Stage 3 — Supervised Fine-Tuning (SFT) (`NEXT`):** ChatML instruction tuning on bilingual Urdu–English data and **Experiment 2** (`CPT → SFT` vs. `Direct SFT`).
-4. **Stage 4 — Evaluation, Demo & Report (`PENDING`):** Perplexity (Urdu & English), LLM-as-a-Judge on 50+ bilingual prompts (QA, summarization, translation), failure analysis, Gradio demo, Hugging Face upload (`adeelnustllm`), and 4–6 page technical report.
+3. **Stage 3 — Supervised Fine-Tuning (SFT) & Experiment 2 (`DONE`):** Controlled ChatML LoRA SFT (`28,500` train / `1,500` val rows, 2 epochs, `1,782` steps) comparing **`CPT → SFT` (`Qalam-0.5B`)** vs. **`Direct SFT` (No CPT)**. `CPT → SFT` beat `Direct SFT` by **−45.5% Urdu Val PPL** (`5.462` vs. `10.021`), beat official `Qwen2.5-0.5B-Instruct` (`13.655`) by **−60.0%**, and preserved English (`14.747` vs. `14.513`). Full details, results, and Drive folder map in **[STAGE3.md](STAGE3.md)**.
+4. **Stage 4 — Evaluation, HF Hub, Demo & Report (`NEXT`):** Perplexity summary (Urdu & English), LLM-as-a-Judge on 50+ bilingual prompts (QA, summarization, translation), failure analysis, Gradio demo, Hugging Face upload (`adeelnustllm`), and 4–6 page technical report.
 
 ---
 
@@ -35,8 +35,10 @@ Qalam-0.5B/
 │   ├── 02_cpt_training_colab.ipynb
 │   ├── 03_sft_training_colab.ipynb
 │   ├── 04_evaluation_colab.ipynb
-│   └── runned_stage2/                # Archived executed Stage 2 Colab outputs (for reference only)
+│   └── runned_stages_all/            # Archived executed Stage 2 & Stage 3 Colab outputs (for reference only)
+├── DRIVE.md                          # Complete Google Drive directory map (qalam_data, checkpoints, outputs)
 ├── STAGE2.md                         # Complete Stage 2 CPT summary, results & Drive folder guide
+├── STAGE3.md                         # Complete Stage 3 SFT summary, results & Drive folder guide
 ├── data/
 │   └── eval/
 │       └── bilingual_prompts_template.jsonl

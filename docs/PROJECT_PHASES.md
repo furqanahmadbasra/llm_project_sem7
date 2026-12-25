@@ -95,10 +95,10 @@ This document is the single source of truth for tracking project progress from s
   - *Stage 3 — SFT:* Fine-tune the CPT checkpoint using a standardized chat template (ChatML) for turn-taking, instruction following, and language consistency.
   - *Required Experimental Investigation Q2:* **Does CPT followed by SFT outperform direct SFT of the original base model on bilingual instruction-following tasks?**
 - **Tasks:**
-  - `[x]` Create `src/train/train_sft.py` and `notebooks/03_sft_training_colab.ipynb` (ChatML formatting via `apply_chat_template`, LoRA, loss curve saving, merge & save).
-  - `[ ]` Train **`CPT → SFT`** starting from Phase 3's merged CPT checkpoint.
-  - `[ ]` Train **`Direct SFT`** starting from untouched `Qwen/Qwen2.5-0.5B` using the **exact same SFT dataset, template, and hyperparameters**.
-  - `[ ]` Save both LoRA adapters + merged checkpoints on Drive and archive loss curves/CSVs in `outputs/`.
+  - `[x]` Create `src/train/train_sft.py` and `notebooks/03_sft_training_colab.ipynb` (ChatML formatting via `apply_chat_template`, LoRA, language-split val loss, NaN guard, auto-resume, loss curve saving, merge & save).
+  - `[x]` Train **`CPT → SFT`** starting from Phase 3's merged CPT checkpoint (`val_ur_loss=0.8904`, post-SFT UR Val PPL `5.462`, UR Test PPL `5.459`, EN Val PPL `14.747`).
+  - `[x]` Train **`Direct SFT`** starting from untouched `Qwen/Qwen2.5-0.5B` using the **exact same SFT dataset, template, and hyperparameters** (`val_ur_loss=0.9618`, post-SFT UR Val PPL `10.021`, UR Test PPL `9.630`, EN Val PPL `14.479`).
+  - `[x]` Save both LoRA adapters + merged checkpoints on Drive (`checkpoints/qalam_cpt_sft/merged`, `checkpoints/qalam_direct_sft/merged`) and archive loss curves/CSVs/zips (see `STAGE3.md`).
 - **Exit Criteria:** Both `qalam_cpt_sft` and `qalam_direct_sft` checkpoints ready for head-to-head evaluation.
 
 ---

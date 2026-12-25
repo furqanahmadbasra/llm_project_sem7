@@ -1,7 +1,7 @@
 # Stage 2: Continual Pre-Training (CPT) & Experiment 1 (`Qalam-0.5B`)
 
 **Status:** Complete & Verified (`RUN_ID = stage2_2026-12-24_21-44-00`)
-**Executed Notebooks (archived outputs):** [notebooks/runned_stage2/](notebooks/runned_stage2/)
+**Executed Notebooks (archived outputs):** [notebooks/runned_stages_all/](notebooks/runned_stages_all/)
 **Clean Reproducible Notebook:** [notebooks/02_cpt_training_colab.ipynb](notebooks/02_cpt_training_colab.ipynb)
 **Training & Eval Scripts:** [src/train/train_cpt.py](src/train/train_cpt.py), [src/eval/eval_perplexity.py](src/eval/eval_perplexity.py)
 
