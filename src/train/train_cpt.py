@@ -435,6 +435,15 @@ def main() -> None:
         resume_arg = args.resume_from_checkpoint
         print(f"[RESUME] Resuming from specified checkpoint: {resume_arg}")
 
+    # Guard against resuming an fp16 (T4) checkpoint on a bf16 (L4/A100/G4) GPU:
+    # fp16 checkpoints save scaler.pt, whereas bf16 runs have accelerator.scaler=None.
+    if resume_arg and not use_fp16:
+        scaler_file = Path(resume_arg) / "scaler.pt"
+        if scaler_file.exists():
+            scaler_backup = Path(resume_arg) / "scaler.pt.fp16_bak"
+            scaler_file.rename(scaler_backup)
+            print(f"[RESUME] Resuming fp16 checkpoint on bf16 GPU -> moved {scaler_file.name} to {scaler_backup.name}")
+
     train_result = trainer.train(resume_from_checkpoint=resume_arg)
 
     if nan_guard.nan_detected:
