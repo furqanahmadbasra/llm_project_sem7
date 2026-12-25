@@ -30,19 +30,85 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import torch
-from datasets import load_dataset
+from datasets import disable_progress_bars, load_dataset
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 from transformers import (
     AutoModelForCausalLM,
     AutoTokenizer,
     BitsAndBytesConfig,
     DataCollatorForLanguageModeling,
+    PrinterCallback,
     Trainer,
     TrainerCallback,
     TrainingArguments,
 )
 
 from configs.project_config import BASE_MODEL_ID, DEFAULT_LORA_CONFIG, SEED
+
+
+class CleanProgressCallback(TrainerCallback):
+    """Print clean, human-readable step, epoch, loss, PPL, elapsed, and ETA lines."""
+
+    def __init__(self, total_epochs: float) -> None:
+        self.total_epochs = total_epochs
+        self.train_start: float | None = None
+        self.last_step = 0
+        self.last_time: float | None = None
+
+    def on_train_begin(self, args, state, control, **kwargs):
+        self.train_start = time.time()
+        self.last_time = self.train_start
+        self.last_step = state.global_step
+        print(
+            f"[TRAIN] Starting: total_steps={state.max_steps}, epochs={self.total_epochs}, "
+            f"log_every={args.logging_steps}, eval_every={args.eval_steps}, save_every={args.save_steps}",
+            flush=True,
+        )
+
+    def on_log(self, args, state, control, logs=None, **kwargs):
+        if not logs or self.train_start is None:
+            return
+        now = time.time()
+        step = state.global_step
+        max_steps = max(1, state.max_steps)
+        pct = 100.0 * step / max_steps
+        epoch = float(logs.get("epoch", state.epoch or 0.0))
+        elapsed_min = (now - self.train_start) / 60.0
+
+        if "loss" in logs:
+            delta_steps = max(1, step - self.last_step)
+            sec_per_step = (now - (self.last_time or self.train_start)) / delta_steps
+            eta_min = max(0.0, (max_steps - step) * sec_per_step / 60.0)
+            loss_v = float(logs["loss"])
+            lr_v = float(logs.get("learning_rate", 0.0))
+            print(
+                f"[STEP {step:>4}/{max_steps} | {pct:5.1f}% | Epoch {epoch:.2f}/{self.total_epochs:.1f}] "
+                f"train_loss={loss_v:.4f} | lr={lr_v:.2e} | {sec_per_step:.1f}s/step | "
+                f"elapsed={elapsed_min:.1f}m | ETA={eta_min:.1f}m",
+                flush=True,
+            )
+            self.last_step = step
+            self.last_time = now
+
+        for prefix, label in [("eval_ur", "val_ur"), ("eval_en", "val_en")]:
+            loss_key = f"{prefix}_loss"
+            if loss_key in logs:
+                v = float(logs[loss_key])
+                rt = float(logs.get(f"{prefix}_runtime", 0.0))
+                print(
+                    f"[EVAL {step:>4}/{max_steps} | {pct:5.1f}% | Epoch {epoch:.2f}/{self.total_epochs:.1f}] "
+                    f"{label}_loss={v:.4f} (PPL={safe_ppl(v)}) | eval_time={rt:.1f}s",
+                    flush=True,
+                )
+
+    def on_save(self, args, state, control, **kwargs):
+        max_steps = max(1, state.max_steps)
+        pct = 100.0 * state.global_step / max_steps
+        print(
+            f"[CHECKPOINT] Saved step {state.global_step}/{max_steps} ({pct:.1f}%) -> "
+            f"{args.output_dir}/checkpoint-{state.global_step}",
+            flush=True,
+        )
 
 
 class NaNLossGuardCallback(TrainerCallback):
@@ -232,15 +298,20 @@ def main() -> None:
     t0 = time.time()
 
     has_cuda = torch.cuda.is_available()
-    use_bf16 = has_cuda and torch.cuda.is_bf16_supported()
+    cc_major = torch.cuda.get_device_capability(0)[0] if has_cuda else 0
+    use_bf16 = has_cuda and cc_major >= 8 and torch.cuda.is_bf16_supported()
     use_fp16 = has_cuda and not use_bf16
+    use_tf32 = has_cuda and cc_major >= 8
+    if use_tf32:
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
     gpu_name = torch.cuda.get_device_name(0) if has_cuda else "CPU"
     gpu_vram_gb = round(torch.cuda.get_device_properties(0).total_memory / (1024**3), 2) if has_cuda else 0.0
 
     print("=" * 72)
     print(f"[CPT] Run Name   : {args.run_name}")
     print(f"[CPT] Base Model : {args.base_model}")
-    print(f"[CPT] Device     : {gpu_name} ({gpu_vram_gb} GB VRAM) | bf16={use_bf16} | fp16={use_fp16}")
+    print(f"[CPT] Device     : {gpu_name} ({gpu_vram_gb} GB VRAM) | bf16={use_bf16} | fp16={use_fp16} | tf32={use_tf32}")
     print(f"[CPT] LoRA       : r={args.lora_r}, alpha={args.lora_alpha}, dropout={args.lora_dropout}, 4bit={args.use_4bit}")
     print(f"[CPT] Batching   : bs={args.batch_size} x accum={args.grad_accum} = {args.batch_size * args.grad_accum} seqs "
           f"({args.batch_size * args.grad_accum * args.seq_len:,} tokens/step)")
@@ -252,6 +323,8 @@ def main() -> None:
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
 
+    disable_progress_bars()
+    print("[DATA] Loading and packing train/val_ur/val_en datasets...", flush=True)
     raw_ds = load_dataset(
         "json",
         data_files={
@@ -279,7 +352,7 @@ def main() -> None:
     model = AutoModelForCausalLM.from_pretrained(
         args.base_model,
         quantization_config=quant_cfg,
-        torch_dtype=model_dtype,
+        dtype=model_dtype,
         device_map="auto" if has_cuda else None,
     )
     if args.use_4bit:
@@ -302,16 +375,22 @@ def main() -> None:
     trainable_params = sum(p.numel() for p in model.parameters() if p.requires_grad)
     total_params = sum(p.numel() for p in model.parameters())
 
+    eff_bs = args.batch_size * args.grad_accum
+    est_total_steps = args.max_steps if args.max_steps > 0 else max(1, math.ceil(len(train_ds) * args.epochs / eff_bs))
+    warmup_steps = max(1, int(est_total_steps * 0.05)) if est_total_steps >= 20 else 0
+
     training_args = TrainingArguments(
         output_dir=str(args.output_dir),
         num_train_epochs=args.epochs,
         max_steps=args.max_steps,
         per_device_train_batch_size=args.batch_size,
-        per_device_eval_batch_size=args.batch_size,
+        per_device_eval_batch_size=min(args.batch_size, 4),
+        eval_accumulation_steps=4,
         gradient_accumulation_steps=args.grad_accum,
         learning_rate=args.lr,
+        optim="adamw_torch_fused" if has_cuda else "adamw_torch",
         lr_scheduler_type="cosine",
-        warmup_ratio=0.05,
+        warmup_steps=warmup_steps,
         weight_decay=0.01,
         max_grad_norm=args.max_grad_norm,
         logging_steps=args.logging_steps,
@@ -323,22 +402,27 @@ def main() -> None:
         save_total_limit=2,
         fp16=use_fp16,
         bf16=use_bf16,
+        tf32=use_tf32,
         gradient_checkpointing=args.gradient_checkpointing,
         dataloader_num_workers=2 if has_cuda else 0,
+        dataloader_pin_memory=has_cuda,
+        disable_tqdm=True,
         seed=args.seed,
         data_seed=args.seed,
         report_to="none",
     )
 
     nan_guard = NaNLossGuardCallback()
+    progress_cb = CleanProgressCallback(total_epochs=args.epochs)
     trainer = Trainer(
         model=model,
         args=training_args,
         train_dataset=train_ds,
         eval_dataset={"ur": eval_ur, "en": eval_en},
         data_collator=DataCollatorForLanguageModeling(tokenizer=tokenizer, mlm=False),
-        callbacks=[nan_guard],
+        callbacks=[nan_guard, progress_cb],
     )
+    trainer.remove_callback(PrinterCallback)
 
     resume_arg = None
     if args.resume_from_checkpoint == "auto":
@@ -350,6 +434,15 @@ def main() -> None:
     elif args.resume_from_checkpoint not in ("none", "", "false", "False"):
         resume_arg = args.resume_from_checkpoint
         print(f"[RESUME] Resuming from specified checkpoint: {resume_arg}")
+
+    # Guard against resuming an fp16 (T4) checkpoint on a bf16 (L4/A100/G4) GPU:
+    # fp16 checkpoints save scaler.pt, whereas bf16 runs have accelerator.scaler=None.
+    if resume_arg and not use_fp16:
+        scaler_file = Path(resume_arg) / "scaler.pt"
+        if scaler_file.exists():
+            scaler_backup = Path(resume_arg) / "scaler.pt.fp16_bak"
+            scaler_file.rename(scaler_backup)
+            print(f"[RESUME] Resuming fp16 checkpoint on bf16 GPU -> moved {scaler_file.name} to {scaler_backup.name}")
 
     train_result = trainer.train(resume_from_checkpoint=resume_arg)
 
