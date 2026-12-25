@@ -1,0 +1,5 @@
+# Require the CPU build even when pip also searches PyPI.
+--find-links https://download.pytorch.org/whl/cpu/torch/
+torch==2.9.1+cpu ; sys_platform != "darwin"
+torch==2.9.1 ; sys_platform == "darwin"
+-r requirements-common.txt

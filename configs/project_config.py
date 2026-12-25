@@ -1,9 +1,11 @@
 """
 Shared configuration for Qalam-0.5B (Bilingual Urdu-English Qwen2.5-0.5B).
-Edit paths here (or pass CLI overrides) depending on local Windows vs Google Colab.
+Paths default to locations relative to the repository; pass CLI overrides as needed.
 """
 
 from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 # ---------------------------------------------------------------------------
 # Hugging Face Model IDs
@@ -25,12 +27,9 @@ SEED = 42
 # ---------------------------------------------------------------------------
 # Stage 1: Data Sources & Paths
 # ---------------------------------------------------------------------------
-# Default Google Drive locations (Windows mount vs Colab mount)
-LOCAL_A1_PROCESSED_DIR = Path(r"G:\My Drive\LLM-Project\data\processed")
-LOCAL_QALAM_DATA_DIR = Path(r"G:\My Drive\LLM-Project\qalam_data")
-
-COLAB_A1_PROCESSED_DIR = Path("/content/drive/MyDrive/LLM-Project/data/processed")
-COLAB_QALAM_DATA_DIR = Path("/content/drive/MyDrive/LLM-Project/qalam_data")
+# Defaults are rooted at the repository so commands work from any working directory.
+LOCAL_A1_PROCESSED_DIR = PROJECT_ROOT / "data" / "text_data"
+LOCAL_QALAM_DATA_DIR = PROJECT_ROOT / "qalam_data"
 
 # English replay buffer (clean, educational/reasoning-rich web text)
 EN_DATASET_NAME = "HuggingFaceFW/fineweb-edu"

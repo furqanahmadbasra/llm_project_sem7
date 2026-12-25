@@ -43,8 +43,10 @@ desktop.ini
 # Large datasets (store on Google Drive / Hugging Face, NOT GitHub)
 data/raw/
 data/processed/
+data/text_data/
 data/cpt/
 data/sft/
+qalam_data/
 *.jsonl.gz
 *.parquet
 *.bin
