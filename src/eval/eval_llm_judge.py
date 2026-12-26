@@ -102,27 +102,52 @@ def generate(model_path, prompts, limit):
         }
 
 
-def judge(client, model, row):
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"
+
+
+def _parse_grade(raw_text: str | None) -> dict:
+    raw = (raw_text or "").strip()
+    if raw.startswith("```"):
+        raw = raw.strip("`")
+        if raw.startswith("json"):
+            raw = raw[4:].strip()
+    grade = json.loads(raw or "null")
+    if (not isinstance(grade, dict)
+            or not all(type(grade.get(k)) is int and 1 <= grade[k] <= 5 for k in CRITERIA)
+            or not isinstance(grade.get("notes"), str) or not grade["notes"].strip()):
+        raise ValueError("Invalid judge scores or notes")
+    return grade
+
+
+def judge(client, model, row, provider="gemini"):
     evidence = {k: row.get(k) for k in
                 ("category", "expected_lang", "expected_script", "prompt", "reference", "response")}
-    for attempt in range(5):
+    payload = json.dumps(evidence, ensure_ascii=False)
+    for attempt in range(6):
         try:
+            if provider == "groq":
+                resp = client.chat.completions.create(
+                    model=model,
+                    temperature=0,
+                    response_format={"type": "json_object"},
+                    messages=[
+                        {"role": "system", "content": RUBRIC},
+                        {"role": "user", "content": payload},
+                    ],
+                )
+                return _parse_grade(resp.choices[0].message.content)
             result = client.models.generate_content(
-                model=model, contents=json.dumps(evidence, ensure_ascii=False),
+                model=model, contents=payload,
                 config={"system_instruction": RUBRIC, "temperature": 0,
                         "response_mime_type": "application/json"},
             )
-            grade = json.loads(result.text or "null")
-            if (not isinstance(grade, dict)
-                    or not all(type(grade.get(k)) is int and 1 <= grade[k] <= 5 for k in CRITERIA)
-                    or not isinstance(grade.get("notes"), str) or not grade["notes"].strip()):
-                raise ValueError("Invalid judge scores or notes")
-            return grade
+            return _parse_grade(result.text)
         except Exception as exc:
-            transient = getattr(exc, "code", None) in (408, 429, 500, 502, 503, 504)
-            if attempt == 4 or not (transient or isinstance(exc, (TimeoutError, ValueError))):
+            status = getattr(exc, "status_code", None) or getattr(exc, "code", None)
+            transient = status in (408, 429, 500, 502, 503, 504)
+            if attempt == 5 or not (transient or isinstance(exc, (TimeoutError, ValueError))):
                 raise
-            time.sleep(2 ** (attempt + 1))
+            time.sleep(min(60, 2 ** (attempt + 1)))
 
 
 def main():
@@ -132,6 +157,8 @@ def main():
     parser.add_argument("--model-path", required=True)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--judge-model", default=os.getenv("JUDGE_MODEL"))
+    parser.add_argument("--judge-provider", default=os.getenv("JUDGE_PROVIDER", "auto"),
+                        choices=("auto", "groq", "gemini"))
     parser.add_argument("--max-new-tokens", type=int, default=256)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--skip-judge", action="store_true", help="Generate only. No API calls.")
@@ -142,6 +169,9 @@ def main():
     key = os.getenv("JUDGE_API_KEY")
     if not args.skip_judge and not (key and args.judge_model):
         parser.error("Set JUDGE_API_KEY and JUDGE_MODEL or pass --skip-judge")
+    provider = args.judge_provider
+    if provider == "auto":
+        provider = "groq" if (key or "").startswith("gsk_") else "gemini"
     prompts = read_prompts(args.prompts)
     spec = {"model_path": args.model_path, "max_new_tokens": args.max_new_tokens,
             "system_prompt": SYSTEM_PROMPT_BILINGUAL, "prompts": prompts}
@@ -160,18 +190,27 @@ def main():
             rows.append(row)
             save(args.out, run)
     if not args.skip_judge:
-        from google import genai
-
-        grading = {"model": args.judge_model, "rubric": RUBRIC}
+        grading = {"provider": provider, "model": args.judge_model, "rubric": RUBRIC}
         if run.get("grading", grading) != grading:
             parser.error("Existing grades use another judge or rubric")
         run["grading"] = grading
         pending = [r for r in rows if r["judge"] is None]
         if pending:
-            with genai.Client(api_key=key) as client:
-                for row in tqdm(pending, desc="Grade"):
-                    row["judge"] = judge(client, args.judge_model, row)
+            if provider == "groq":
+                from openai import OpenAI
+
+                client = OpenAI(api_key=key, base_url=GROQ_BASE_URL)
+                for row in tqdm(pending, desc="Grade (Groq)"):
+                    row["judge"] = judge(client, args.judge_model, row, provider="groq")
                     save(args.out, run)
+                    time.sleep(0.5)
+            else:
+                from google import genai
+
+                with genai.Client(api_key=key) as client:
+                    for row in tqdm(pending, desc="Grade (Gemini)"):
+                        row["judge"] = judge(client, args.judge_model, row, provider="gemini")
+                        save(args.out, run)
     print(f"{args.out}: {len(rows)} answers, {sum(r['judge'] is not None for r in rows)} graded")
 
 
