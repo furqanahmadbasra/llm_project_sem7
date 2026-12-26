@@ -31,12 +31,12 @@ def _header_html() -> str:
         <div class="qalam-mark" lang="ur" dir="rtl" aria-label="Qalam calligraphy mark">قلم</div>
         <div class="qalam-title-group">
           <h1>Qalam-0.5B</h1>
-          <p>Bilingual Urdu–English assistant adapted from Qwen2.5-0.5B via CPT and SFT</p>
+          <p>Urdu–English research demo</p>
         </div>
       </div>
       <nav class="qalam-links" aria-label="Published models">
-        <a class="qalam-link qalam-link-primary" href="{sft_url}" target="_blank" rel="noopener">Qalam SFT (HF)</a>
-        <a class="qalam-link" href="{CPT_MODEL_URL}" target="_blank" rel="noopener">Qalam CPT</a>
+        <a class="qalam-link" href="{sft_url}" target="_blank" rel="noopener">Qalam SFT</a>
+        <a class="qalam-link" href="{CPT_MODEL_URL}" target="_blank" rel="noopener">CPT checkpoint</a>
         <a class="qalam-link" href="{direct_url}" target="_blank" rel="noopener">Direct SFT</a>
       </nav>
     </header>
@@ -59,12 +59,12 @@ def build_app(
     with gr.Blocks(
         title="Qalam-0.5B — Bilingual Urdu–English Assistant",
         theme=build_theme(),
-        css=load_css(),
-        js="() => { document.body.classList.remove('dark'); document.documentElement.classList.remove('dark'); }",
+        head=f"<style>{load_css()}</style>",
+        fill_width=True,
     ) as demo:
-        gr.HTML(_header_html())
+        gr.HTML(_header_html(), container=False, elem_classes=["qalam-brand-row"])
 
-        with gr.Tabs():
+        with gr.Tabs(elem_classes=["qalam-tabs"]):
             with gr.Tab("Chat"):
                 build_chat_tab(manager)
             with gr.Tab("Compare models"):

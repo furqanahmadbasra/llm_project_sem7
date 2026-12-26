@@ -93,21 +93,21 @@ STARTER_PROMPTS: list[tuple[str, str]] = [
 
 COMPARE_PRESETS: list[tuple[str, str]] = [
     (
-        "Urdu summary (Instruct often breaks into English)",
+        "Urdu summary",
         "درج ذیل عبارت کا ایک جملے میں خلاصہ کریں۔\n"
         "کتب خانہ پہلے پانچ بجے بند ہوتا تھا۔ پیر سے امتحانات کے دوران پیر تا جمعہ یہ رات آٹھ بجے تک کھلا رہے گا۔ "
         "ہفتے اور اتوار کے اوقات نہیں بدلیں گے۔",
     ),
     (
-        "Urdu to English translation (CPT vocabulary test)",
+        "Urdu to English",
         "انگریزی میں ترجمہ کریں۔ صبح کی پہلی ریل گاڑی وقت پر پہنچی۔",
     ),
     (
-        "English to Urdu translation (Instruct often switches to Persian)",
+        "English to Urdu",
         "Translate into Urdu: Learning a new language opens doors to new cultures and ideas.",
     ),
     (
-        "English retention check (Zero catastrophic forgetting)",
+        "English summary",
         "Summarize the passage in one sentence: The library used to close at five. "
         "Starting Monday it will stay open until eight on weekdays during exams. Weekend hours will stay the same.",
     ),

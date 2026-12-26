@@ -14,47 +14,46 @@ def build_compare_tab(manager: ModelManager) -> None:
     right_default = MODEL_REGISTRY["instruct"].label
 
     gr.Markdown(
-        "Run the exact same Urdu or English prompt through two models with identical decoding settings "
-        "to inspect fluency, translation fidelity, and language consistency live."
+        "## Compare models\nRun the same Urdu or English prompt through two models.",
+        elem_classes=["qalam-heading"],
     )
 
-    with gr.Row():
-        left_model = gr.Dropdown(choices=model_labels, value=left_default, label="Model A", scale=2)
-        right_model = gr.Dropdown(choices=model_labels, value=right_default, label="Model B", scale=2)
-        max_tokens = gr.Slider(minimum=32, maximum=512, value=256, step=32, label="Max output tokens", scale=1)
+    with gr.Column(min_width=0, elem_classes=["qalam-panel", "qalam-compare-form"]):
+        with gr.Row(elem_classes=["qalam-compare-controls"]):
+            left_model = gr.Dropdown(choices=model_labels, value=left_default, label="Model A", min_width=0)
+            right_model = gr.Dropdown(choices=model_labels, value=right_default, label="Model B", min_width=0)
+            max_tokens = gr.Slider(minimum=32, maximum=512, value=256, step=32, label="Max output tokens", min_width=0)
 
-    prompt_input = gr.Textbox(
-        label="Shared prompt",
-        placeholder="Paste an Urdu or English prompt to compare both models...",
-        lines=3,
-        elem_classes=["qalam-input"],
-    )
+        prompt_input = gr.Textbox(
+            label="Shared prompt",
+            placeholder="Write a prompt in Urdu or English",
+            lines=3,
+            elem_classes=["qalam-input"],
+        )
+        with gr.Row(elem_classes=["qalam-actions"]):
+            compare_btn = gr.Button("Compare", variant="primary", min_width=0)
+            clear_btn = gr.Button("Clear", variant="secondary", min_width=0)
+            with gr.Row(elem_classes=["qalam-starters"]):
+                preset_buttons = [
+                    (gr.Button(title, size="sm", min_width=0, elem_classes=["qalam-starter-btn"]), text)
+                    for title, text in COMPARE_PRESETS
+                ]
 
-    with gr.Row():
-        compare_btn = gr.Button("Compare side by side", variant="primary")
-        clear_btn = gr.Button("Clear", variant="secondary")
-
-    with gr.Row(elem_classes=["qalam-starters"]):
-        preset_buttons = [
-            (gr.Button(title, size="sm", elem_classes=["qalam-starter-btn"]), text)
-            for title, text in COMPARE_PRESETS
-        ]
-
-    with gr.Row(equal_height=True):
-        with gr.Column():
+    with gr.Row(equal_height=True, elem_classes=["qalam-compare-results"]):
+        with gr.Column(min_width=0, elem_classes=["qalam-panel", "qalam-result"]):
+            gr.Markdown("### Model A response", elem_classes=["qalam-panel-title"])
             left_out = gr.Textbox(
-                label="Model A response",
-                lines=9,
-                interactive=False,
+                label="Model A response", show_label=False, container=False, lines=8, max_lines=8,
+                interactive=False, placeholder="Model A’s reply will appear here.",
                 elem_classes=["qalam-compare-out"],
             )
             left_status = gr.Markdown("Waiting for prompt.", elem_classes=["qalam-telemetry"])
 
-        with gr.Column():
+        with gr.Column(min_width=0, elem_classes=["qalam-panel", "qalam-result"]):
+            gr.Markdown("### Model B response", elem_classes=["qalam-panel-title"])
             right_out = gr.Textbox(
-                label="Model B response",
-                lines=9,
-                interactive=False,
+                label="Model B response", show_label=False, container=False, lines=8, max_lines=8,
+                interactive=False, placeholder="Model B’s reply will appear here.",
                 elem_classes=["qalam-compare-out"],
             )
             right_status = gr.Markdown("Waiting for prompt.", elem_classes=["qalam-telemetry"])

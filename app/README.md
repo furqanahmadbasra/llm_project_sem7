@@ -9,8 +9,8 @@ app/
 ├── demo.py                  # Main entrypoint (python -m app.demo)
 ├── config.py                # Model registry, curated bilingual prompts & chart path
 ├── inference.py             # Lazy-cached ModelManager + TextIteratorStreamer generator
-├── theme.py                 # Restrained mineral-paper & emerald-ink Gradio theme
-├── styles.css               # Design tokens, RTL Urdu typography (Noto Nastaliq + Naskh), responsive rules
+├── theme.py                 # Bridges Gradio components to the shared theme tokens
+├── styles.css               # Charcoal and lavender tokens, Urdu typography, responsive layouts
 └── tabs/
     ├── chat_tab.py          # Tab 1: Streaming Urdu/English chat + controls + live telemetry
     ├── compare_tab.py       # Tab 2: Live side-by-side comparison on identical prompts

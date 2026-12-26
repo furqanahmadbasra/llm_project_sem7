@@ -12,85 +12,69 @@ def build_chat_tab(manager: ModelManager) -> None:
     model_labels = [spec.label for spec in MODEL_REGISTRY.values()]
     default_label = MODEL_REGISTRY["qalam_sft"].label
 
-    with gr.Row(equal_height=False):
-        # Main conversation column
-        with gr.Column(scale=7):
+    gr.Markdown("## Chat\nAsk, summarize, or translate in Urdu and English.", elem_classes=["qalam-heading"])
+
+    with gr.Row(equal_height=True, elem_classes=["qalam-chat-layout"]):
+        with gr.Column(min_width=0, elem_classes=["qalam-panel", "qalam-conversation"]):
             chatbot = gr.Chatbot(
                 label="Conversation",
                 type="messages",
-                height=470,
+                height="clamp(320px, 56dvh, 576px)",
+                show_label=False,
+                container=False,
                 elem_classes=["qalam-chat-box"],
                 placeholder=(
-                    "Ask a question, paste an Urdu or English paragraph to summarize, "
-                    "or request a translation. Pick any starter prompt below to try it immediately."
+                    '<div class="qalam-empty">'
+                    '<span class="qalam-empty-mark" lang="ur" dir="rtl" aria-hidden="true">قلم</span>'
+                    '<h3>Start a conversation</h3>'
+                    '<p>Write in Urdu or English, or choose a prompt below.</p></div>'
                 ),
                 show_copy_button=True,
             )
 
-            with gr.Row():
-                prompt_box = gr.Textbox(
-                    placeholder="Write in Urdu or English... (Press Enter to send)",
-                    show_label=False,
-                    lines=2,
-                    max_lines=6,
-                    scale=6,
-                    elem_classes=["qalam-input"],
-                    autofocus=True,
-                )
-                send_btn = gr.Button("Send", variant="primary", scale=1, min_width=96)
+            with gr.Column(min_width=0, elem_classes=["qalam-composer"]):
+                with gr.Row(elem_classes=["qalam-composer-row"]):
+                    prompt_box = gr.Textbox(
+                        label="Message",
+                        placeholder="Write a message",
+                        show_label=False,
+                        container=False,
+                        lines=1,
+                        max_lines=6,
+                        min_width=0,
+                        elem_classes=["qalam-input"],
+                    )
+                    send_btn = gr.Button("Send", variant="primary", min_width=0)
 
-            with gr.Row():
-                gr.Markdown("**Try a prompt:**", elem_classes=["qalam-section-title"])
-            with gr.Row(elem_classes=["qalam-starters"]):
-                starter_buttons = [
-                    (gr.Button(title, size="sm", elem_classes=["qalam-starter-btn"]), text)
-                    for title, text in STARTER_PROMPTS
-                ]
+                with gr.Row(elem_classes=["qalam-starters"]):
+                    starter_buttons = [
+                        (gr.Button(title, size="sm", min_width=0, elem_classes=["qalam-starter-btn"]), text)
+                        for title, text in STARTER_PROMPTS
+                    ]
 
-        # Right-hand controls & telemetry rail
-        with gr.Column(scale=3, elem_classes=["qalam-rail"]):
-            gr.Markdown("### Model and decoding")
+        with gr.Column(min_width=0, elem_classes=["qalam-panel", "qalam-rail"]):
+            gr.Markdown("### Model", elem_classes=["qalam-panel-title"])
             model_select = gr.Dropdown(
                 choices=model_labels,
                 value=default_label,
                 label="Active model",
                 interactive=True,
+                min_width=0,
             )
-            max_tokens = gr.Slider(
-                minimum=32,
-                maximum=512,
-                value=256,
-                step=32,
-                label="Max output tokens",
-            )
-            temperature = gr.Slider(
-                minimum=0.0,
-                maximum=1.0,
-                value=0.0,
-                step=0.05,
-                label="Temperature (0 = deterministic greedy)",
-            )
-            top_p = gr.Slider(
-                minimum=0.5,
-                maximum=1.0,
-                value=0.9,
-                step=0.05,
-                label="Top-p nucleus (when temperature > 0)",
-            )
-            with gr.Accordion("System prompt", open=False):
-                sys_prompt = gr.Textbox(
-                    value=DEFAULT_SYSTEM_PROMPT,
-                    lines=3,
-                    show_label=False,
+            with gr.Accordion("Advanced settings", open=False, elem_classes=["qalam-advanced"]):
+                max_tokens = gr.Slider(minimum=32, maximum=512, value=256, step=32, label="Max output tokens")
+                temperature = gr.Slider(
+                    minimum=0.0, maximum=1.0, value=0.0, step=0.05,
+                    label="Temperature", info="0 gives deterministic replies.",
                 )
+                top_p = gr.Slider(
+                    minimum=0.5, maximum=1.0, value=0.9, step=0.05,
+                    label="Top-p", info="Applies above zero temperature.",
+                )
+                sys_prompt = gr.Textbox(label="System prompt", value=DEFAULT_SYSTEM_PROMPT, lines=3)
 
             clear_btn = gr.Button("Clear conversation", variant="secondary")
-
-            gr.Markdown("### Run status")
-            telemetry = gr.Markdown(
-                value="Ready. Default model loads from Hugging Face on first message.",
-                elem_classes=["qalam-telemetry"],
-            )
+            telemetry = gr.Markdown(value="Ready to chat", elem_classes=["qalam-telemetry"])
 
     def respond(user_text: str, history: list[dict], model_name: str, sys_text: str, max_tok: int, temp: float, p_val: float):
         clean = (user_text or "").strip()
