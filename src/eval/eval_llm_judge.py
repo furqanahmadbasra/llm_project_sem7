@@ -105,6 +105,33 @@ def generate(model_path, prompts, limit):
 GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 
 
+def _collect_api_keys() -> list[str]:
+    """Collect deduplicated API keys from JUDGE_API_KEYS, JUDGE_API_KEY_1..3, and JUDGE_API_KEY."""
+    raw_keys: list[str] = []
+    bundle = os.getenv("JUDGE_API_KEYS", "").strip()
+    if bundle:
+        if bundle.startswith("["):
+            try:
+                parsed = json.loads(bundle)
+                if isinstance(parsed, list):
+                    raw_keys.extend(str(k).strip() for k in parsed)
+            except json.JSONDecodeError:
+                pass
+        if not raw_keys:
+            for part in bundle.replace("\n", ",").split(","):
+                if part.strip():
+                    raw_keys.append(part.strip())
+    for env_name in ("JUDGE_API_KEY_1", "JUDGE_API_KEY_2", "JUDGE_API_KEY_3", "JUDGE_API_KEY"):
+        val = os.getenv(env_name, "").strip()
+        if val:
+            raw_keys.append(val)
+    keys: list[str] = []
+    for k in raw_keys:
+        if k and k not in keys:
+            keys.append(k)
+    return keys
+
+
 def _parse_grade(raw_text: str | None) -> dict:
     raw = (raw_text or "").strip()
     if raw.startswith("```"):
@@ -119,35 +146,130 @@ def _parse_grade(raw_text: str | None) -> dict:
     return grade
 
 
+def _call_judge_once(client, model, payload, provider="gemini"):
+    if provider == "groq":
+        resp = client.chat.completions.create(
+            model=model,
+            temperature=0,
+            response_format={"type": "json_object"},
+            messages=[
+                {"role": "system", "content": RUBRIC},
+                {"role": "user", "content": payload},
+            ],
+        )
+        return _parse_grade(resp.choices[0].message.content)
+    result = client.models.generate_content(
+        model=model, contents=payload,
+        config={"system_instruction": RUBRIC, "temperature": 0,
+                "response_mime_type": "application/json"},
+    )
+    return _parse_grade(result.text)
+
+
 def judge(client, model, row, provider="gemini"):
     evidence = {k: row.get(k) for k in
                 ("category", "expected_lang", "expected_script", "prompt", "reference", "response")}
     payload = json.dumps(evidence, ensure_ascii=False)
     for attempt in range(6):
         try:
-            if provider == "groq":
-                resp = client.chat.completions.create(
-                    model=model,
-                    temperature=0,
-                    response_format={"type": "json_object"},
-                    messages=[
-                        {"role": "system", "content": RUBRIC},
-                        {"role": "user", "content": payload},
-                    ],
-                )
-                return _parse_grade(resp.choices[0].message.content)
-            result = client.models.generate_content(
-                model=model, contents=payload,
-                config={"system_instruction": RUBRIC, "temperature": 0,
-                        "response_mime_type": "application/json"},
-            )
-            return _parse_grade(result.text)
+            return _call_judge_once(client, model, payload, provider=provider)
         except Exception as exc:
             status = getattr(exc, "status_code", None) or getattr(exc, "code", None)
             transient = status in (408, 429, 500, 502, 503, 504)
             if attempt == 5 or not (transient or isinstance(exc, (TimeoutError, ValueError))):
                 raise
             time.sleep(min(60, 2 ** (attempt + 1)))
+
+
+class RotatingJudgeClient:
+    """Auto-rotates across multiple API keys on 429/quota/auth failures without losing progress."""
+
+    def __init__(self, keys: list[str], provider: str):
+        if not keys:
+            raise ValueError("At least one judge API key is required.")
+        self.keys = keys
+        self.provider = provider
+        self.idx = 0
+        self.client = self._build(self.keys[self.idx])
+
+    def _build(self, key: str):
+        if self.provider == "groq":
+            from openai import OpenAI
+
+            return OpenAI(api_key=key, base_url=GROQ_BASE_URL)
+        from google import genai
+
+        return genai.Client(api_key=key)
+
+    def close(self):
+        if self.client is not None and hasattr(self.client, "close"):
+            try:
+                self.client.close()
+            except Exception:
+                pass
+        self.client = None
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_exc):
+        self.close()
+
+    def _rotate(self, reason: str):
+        old_num = self.idx + 1
+        self.close()
+        self.idx = (self.idx + 1) % len(self.keys)
+        new_num = self.idx + 1
+        self.client = self._build(self.keys[self.idx])
+        print(f"\n[KEY-ROTATE] Key #{old_num} hit {reason} -> switched to Key #{new_num}/{len(self.keys)}",
+              flush=True)
+
+    def grade(self, model: str, row: dict) -> dict:
+        evidence = {k: row.get(k) for k in
+                    ("category", "expected_lang", "expected_script", "prompt", "reference", "response")}
+        payload = json.dumps(evidence, ensure_ascii=False)
+        n_keys = len(self.keys)
+        last_exc = None
+
+        for round_idx in range(3):
+            for _ in range(n_keys):
+                for attempt in range(2):
+                    try:
+                        return _call_judge_once(self.client, model, payload, provider=self.provider)
+                    except Exception as exc:
+                        last_exc = exc
+                        status = getattr(exc, "status_code", None) or getattr(exc, "code", None)
+                        msg = str(exc).lower()
+                        is_quota_or_auth = (
+                            status in (401, 402, 403, 429)
+                            or "rate limit" in msg
+                            or "tokens per day" in msg
+                            or "requests per day" in msg
+                            or "quota" in msg
+                        )
+                        is_transient = (
+                            status in (408, 500, 502, 503, 504)
+                            or isinstance(exc, (TimeoutError, ValueError))
+                        )
+                        if not (is_quota_or_auth or is_transient):
+                            raise
+                        # Rotate immediately on daily limit or auth error, or after 1 retry on RPM/transient
+                        daily_or_auth = (
+                            status in (401, 402, 403)
+                            or "per day" in msg
+                            or "tpd" in msg
+                            or "rpd" in msg
+                        )
+                        if n_keys > 1 and (daily_or_auth or attempt == 1):
+                            self._rotate(f"status={status or type(exc).__name__}")
+                            break
+                        time.sleep(min(20, 2 ** (attempt + 1)))
+            if round_idx < 2:
+                wait_s = 15 * (round_idx + 1)
+                print(f"\n[BACKOFF] All {n_keys} key(s) busy; waiting {wait_s}s before retry round {round_idx + 2}/3...",
+                      flush=True)
+                time.sleep(wait_s)
+        raise last_exc
 
 
 def main():
@@ -166,12 +288,12 @@ def main():
     args = parser.parse_args()
     if args.max_new_tokens < 1 or args.out.resolve() == args.prompts.resolve():
         parser.error("Use a positive generation limit and a separate output file")
-    key = os.getenv("JUDGE_API_KEY")
-    if not args.skip_judge and not (key and args.judge_model):
-        parser.error("Set JUDGE_API_KEY and JUDGE_MODEL or pass --skip-judge")
+    keys = _collect_api_keys()
+    if not args.skip_judge and not (keys and args.judge_model):
+        parser.error("Set JUDGE_API_KEY (or JUDGE_API_KEY_1..3) and JUDGE_MODEL or pass --skip-judge")
     provider = args.judge_provider
     if provider == "auto":
-        provider = "groq" if (key or "").startswith("gsk_") else "gemini"
+        provider = "groq" if (keys[0] if keys else "").startswith("gsk_") else "gemini"
     prompts = read_prompts(args.prompts)
     spec = {"model_path": args.model_path, "max_new_tokens": args.max_new_tokens,
             "system_prompt": SYSTEM_PROMPT_BILINGUAL, "prompts": prompts}
@@ -196,21 +318,13 @@ def main():
         run["grading"] = grading
         pending = [r for r in rows if r["judge"] is None]
         if pending:
-            if provider == "groq":
-                from openai import OpenAI
-
-                client = OpenAI(api_key=key, base_url=GROQ_BASE_URL)
-                for row in tqdm(pending, desc="Grade (Groq)"):
-                    row["judge"] = judge(client, args.judge_model, row, provider="groq")
+            print(f"[JUDGE] Provider={provider} | Model={args.judge_model} | Active keys={len(keys)}", flush=True)
+            with RotatingJudgeClient(keys, provider=provider) as rclient:
+                for row in tqdm(pending, desc=f"Grade ({provider})"):
+                    row["judge"] = rclient.grade(args.judge_model, row)
                     save(args.out, run)
-                    time.sleep(0.5)
-            else:
-                from google import genai
-
-                with genai.Client(api_key=key) as client:
-                    for row in tqdm(pending, desc="Grade (Gemini)"):
-                        row["judge"] = judge(client, args.judge_model, row, provider="gemini")
-                        save(args.out, run)
+                    if provider == "groq":
+                        time.sleep(0.5)
     print(f"{args.out}: {len(rows)} answers, {sum(r['judge'] is not None for r in rows)} graded")
 
 
