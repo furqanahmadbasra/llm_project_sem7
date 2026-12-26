@@ -1,0 +1,13 @@
+model,difficulty,mean,count
+base,easy,1.9133333333333333,75
+base,hard,1.9733333333333334,75
+base,medium,1.9866666666666666,150
+cpt_sft,easy,2.6166666666666667,75
+cpt_sft,hard,2.5033333333333334,75
+cpt_sft,medium,2.4683333333333333,150
+direct_sft,easy,2.5966666666666667,75
+direct_sft,hard,2.39,75
+direct_sft,medium,2.453333333333333,150
+instruct,easy,2.9033333333333333,75
+instruct,hard,2.59,75
+instruct,medium,2.7,150

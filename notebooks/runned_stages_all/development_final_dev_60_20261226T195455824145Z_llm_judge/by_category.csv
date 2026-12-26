@@ -1,0 +1,13 @@
+model,category,mean,count
+base,qa,2.5125,20
+base,summarization,1.85,20
+base,translation,1.1,20
+cpt_sft,qa,3.375,20
+cpt_sft,summarization,3.7375,20
+cpt_sft,translation,3.075,20
+direct_sft,qa,3.55,20
+direct_sft,summarization,4.1125,20
+direct_sft,translation,2.925,20
+instruct,qa,3.1875,20
+instruct,summarization,2.9375,20
+instruct,translation,2.1625,20

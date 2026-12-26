@@ -1,0 +1,9 @@
+model,input_group,mean,count
+base,en_unspecified,2.375,30
+base,ur_unspecified,1.2666666666666666,30
+cpt_sft,en_unspecified,3.8333333333333335,30
+cpt_sft,ur_unspecified,2.9583333333333335,30
+direct_sft,en_unspecified,3.8833333333333333,30
+direct_sft,ur_unspecified,3.175,30
+instruct,en_unspecified,3.558333333333333,30
+instruct,ur_unspecified,1.9666666666666666,30

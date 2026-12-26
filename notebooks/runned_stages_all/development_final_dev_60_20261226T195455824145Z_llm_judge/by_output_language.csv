@@ -1,0 +1,9 @@
+model,output_language,mean,count
+base,en,2.308333333333333,30
+base,ur,1.3333333333333333,30
+cpt_sft,en,4.116666666666666,30
+cpt_sft,ur,2.675,30
+direct_sft,en,4.15,30
+direct_sft,ur,2.908333333333333,30
+instruct,en,4.083333333333333,30
+instruct,ur,1.4416666666666667,30

@@ -1,0 +1,5 @@
+model,difficulty,mean,count
+base,unrated,1.8208333333333333,60
+cpt_sft,unrated,3.3958333333333335,60
+direct_sft,unrated,3.529166666666667,60
+instruct,unrated,2.7625,60

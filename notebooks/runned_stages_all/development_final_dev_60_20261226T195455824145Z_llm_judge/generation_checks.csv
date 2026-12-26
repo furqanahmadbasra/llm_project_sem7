@@ -1,0 +1,5 @@
+model,answers,graded,truncated,known_endings,empty
+base,60,60,48,0,0
+instruct,60,60,10,0,0
+direct_sft,60,60,0,0,0
+cpt_sft,60,60,1,0,0

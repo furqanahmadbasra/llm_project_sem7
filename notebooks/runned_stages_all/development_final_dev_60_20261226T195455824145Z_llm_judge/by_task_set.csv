@@ -1,0 +1,5 @@
+model,task_set,mean,count
+base,development,1.8208333333333333,60
+cpt_sft,development,3.3958333333333335,60
+direct_sft,development,3.529166666666667,60
+instruct,development,2.7625,60

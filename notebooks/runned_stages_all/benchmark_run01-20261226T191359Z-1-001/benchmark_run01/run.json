@@ -1,0 +1,29 @@
+{
+  "mode": "benchmark",
+  "models": {
+    "base": "Qwen/Qwen2.5-0.5B",
+    "instruct": "Qwen/Qwen2.5-0.5B-Instruct",
+    "direct_sft": "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_direct_sft/merged",
+    "cpt_sft": "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_cpt_sft/merged"
+  },
+  "prompt_sha256": "8df1468cd3702cdaac8f19870e7036e8f89483d86c24ae77efd1009ef7bd7887",
+  "limit": 256,
+  "code": {
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/chat_output.py": "c8fbc987318483387207253a79b16827cd438c575ef3da538e9fe6aa9daf4e8c",
+    "configs/project_config.py": "9706c1e1ad5d74a2d15fba97f2fd80302e1fa399560f1d75ddf2cc73f0487202",
+    "configs/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/eval/audit_benchmark.py": "defa8c023296a0076b13f7a10c0e81916ddaaf2b3c2807cd8009e0a7db5deca7",
+    "src/eval/eval_llm_judge.py": "0325dfdc9523379a0027d31666f414b3a45a3747fa54f8617315caaa25c78681",
+    "src/eval/build_benchmark.py": "a6d1605c455ecfbd93ee6a6954db475679ee30ba96ff4c3f7e2f66752c70ea15"
+  },
+  "started": "2026-12-26T07:21:32.145048+00:00",
+  "gpu": "Tesla T4",
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "google-genai": "2.34.0",
+    "huggingface-hub": "1.33.0"
+  }
+}

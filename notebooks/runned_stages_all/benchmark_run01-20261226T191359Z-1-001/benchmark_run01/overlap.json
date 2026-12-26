@@ -1,0 +1,11 @@
+{
+  "benchmark_sha256": "8df1468cd3702cdaac8f19870e7036e8f89483d86c24ae77efd1009ef7bd7887",
+  "window": 12,
+  "missing": [],
+  "matches": {
+    "development": [],
+    "cpt/cpt_main_ur75_en25_50m.jsonl": [],
+    "sft/sft_train.jsonl": []
+  },
+  "passed": true
+}

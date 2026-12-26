@@ -1,0 +1,13 @@
+model,input_group,mean,count
+base,en_Latn,2.545,150
+base,ur_Arab,1.4416666666666667,120
+base,ur_Latn,1.1583333333333334,30
+cpt_sft,en_Latn,2.9316666666666666,150
+cpt_sft,ur_Arab,2.245833333333333,120
+cpt_sft,ur_Latn,1.5,30
+direct_sft,en_Latn,2.8666666666666667,150
+direct_sft,ur_Arab,2.25625,120
+direct_sft,ur_Latn,1.375,30
+instruct,en_Latn,3.6666666666666665,150
+instruct,ur_Arab,1.84375,120
+instruct,ur_Latn,1.525,30

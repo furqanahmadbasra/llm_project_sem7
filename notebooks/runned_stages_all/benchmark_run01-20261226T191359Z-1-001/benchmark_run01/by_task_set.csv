@@ -1,0 +1,9 @@
+model,task_set,mean,count
+base,extended,2.101785714285714,140
+base,primary,1.8453125,160
+cpt_sft,extended,2.45,140
+cpt_sft,primary,2.5703125,160
+direct_sft,extended,2.5142857142857142,140
+direct_sft,primary,2.4375,160
+instruct,extended,2.6964285714285716,140
+instruct,primary,2.746875,160
