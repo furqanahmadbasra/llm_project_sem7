@@ -29,7 +29,7 @@ from pathlib import Path
 import torch
 from datasets import disable_progress_bars, load_dataset
 from peft import LoraConfig
-from transformers import AutoModelForCausalLM, AutoTokenizer, PrinterCallback
+from transformers import AutoModelForCausalLM, AutoTokenizer, PrinterCallback, Trainer
 from trl import SFTConfig, SFTTrainer
 
 from configs.project_config import DEFAULT_LORA_CONFIG, INSTRUCT_BASELINE_ID, SEED
@@ -59,6 +59,19 @@ def count_near_duplicate_rows(weight: torch.Tensor, token_id: int, threshold: fl
         wn = w / norms
         cos = wn @ wn[token_id]
         return int((cos > threshold).sum().item())
+
+
+class SafeSFTTrainer(SFTTrainer):
+    """Avoid TRL fused_lm_head bypassing PEFT TrainableTokensWrapper on tied lm_head."""
+
+    def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None):
+        return Trainer.compute_loss(
+            self,
+            model,
+            inputs,
+            return_outputs=return_outputs,
+            num_items_in_batch=num_items_in_batch,
+        )
 
 
 def main() -> None:
@@ -235,12 +248,7 @@ def main() -> None:
     if args.train_chat_tokens and chat_boundary_ids:
         if "trainable_token_indices" in lora_sig:
             lora_kwargs["trainable_token_indices"] = chat_boundary_ids
-            if "ensure_weight_tying" in lora_sig and getattr(model.config, "tie_word_embeddings", False):
-                lora_kwargs["ensure_weight_tying"] = True
-            token_train_mode = (
-                f"trainable_token_indices(ids={chat_boundary_ids}, "
-                f"ensure_weight_tying={lora_kwargs.get('ensure_weight_tying', False)})"
-            )
+            token_train_mode = f"trainable_token_indices(ids={chat_boundary_ids})"
         else:
             # Fallback for older PEFT versions without trainable_token_indices
             model.config.tie_word_embeddings = False
@@ -253,6 +261,12 @@ def main() -> None:
     eff_bs = args.batch_size * args.grad_accum
     est_total_steps = args.max_steps if args.max_steps > 0 else max(1, math.ceil(len(train_ds) * args.epochs / eff_bs))
     warmup_steps = max(1, int(est_total_steps * 0.05)) if est_total_steps >= 20 else 0
+
+    sft_sig = inspect.signature(SFTConfig.__init__).parameters
+    extra_sft_kwargs = {}
+    for fused_key in ("use_fused_lm_head", "fused_lm_head"):
+        if fused_key in sft_sig:
+            extra_sft_kwargs[fused_key] = False
 
     sft_cfg = SFTConfig(
         output_dir=str(args.output_dir),
@@ -288,11 +302,13 @@ def main() -> None:
         seed=args.seed,
         data_seed=args.seed,
         report_to="none",
+        **extra_sft_kwargs,
     )
 
     nan_guard = NaNLossGuardCallback()
     progress_cb = CleanProgressCallback(total_epochs=args.epochs)
-    trainer = SFTTrainer(
+    trainer_cls = SafeSFTTrainer if args.train_chat_tokens else SFTTrainer
+    trainer = trainer_cls(
         model=model,
         args=sft_cfg,
         train_dataset=train_ds,
