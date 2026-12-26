@@ -2,7 +2,7 @@
 Simple Gradio bilingual (Urdu-English) chat demo for Qalam-0.5B (Deliverable 4).
 
 Usage:
-    python app/demo.py --model-path adeelnustllm/qalam-0.5b-sft
+    python -m app.demo --model-path adeelnustllm/qalam-0.5b-sft
 """
 
 from __future__ import annotations
@@ -13,6 +13,7 @@ import gradio as gr
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
+from src.chat_output import ChatEndProcessor
 from configs.project_config import HF_SFT_REPO, SYSTEM_PROMPT_BILINGUAL
 
 
@@ -20,7 +21,7 @@ def load_model(model_path: str):
     tokenizer = AutoTokenizer.from_pretrained(model_path, trust_remote_code=False)
     model = AutoModelForCausalLM.from_pretrained(
         model_path,
-        torch_dtype=torch.bfloat16 if (torch.cuda.is_available() and torch.cuda.is_bf16_supported()) else torch.float32,
+        dtype=torch.bfloat16 if (torch.cuda.is_available() and torch.cuda.is_bf16_supported()) else torch.float32,
         device_map="auto" if torch.cuda.is_available() else None,
     )
     model.eval()
@@ -31,9 +32,23 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Launch Qalam-0.5B Gradio demo.")
     parser.add_argument("--model-path", type=str, default=HF_SFT_REPO)
     parser.add_argument("--share", action="store_true")
+    parser.add_argument("--raw-endings", action="store_true",
+                        help="Disable the Qalam demo's end-of-turn heuristic")
     args = parser.parse_args()
 
     tokenizer, model = load_model(args.model_path)
+
+    processors = []
+    vocab = tokenizer.get_vocab()
+    end = vocab.get("<|im_end|>")
+    start = vocab.get("<|im_start|>")
+    if not args.raw_endings and end is not None and start is not None:
+        # Both merged checkpoints inherited nearly identical boundary embeddings.
+        # Leave models with distinct ChatML embeddings (e.g. Instruct) alone.
+        weight = model.get_output_embeddings().weight.detach()
+        similarity = torch.nn.functional.cosine_similarity(weight[start].float(), weight[end].float(), dim=0)
+        if similarity.item() > 0.9999:
+            processors.append(ChatEndProcessor(end))
 
     def chat(message: str, history: list[tuple[str, str]]) -> str:
         messages = [{"role": "system", "content": SYSTEM_PROMPT_BILINGUAL}]
@@ -48,6 +63,7 @@ def main() -> None:
             out = model.generate(
                 **inputs,
                 max_new_tokens=256,
+                logits_processor=processors,
                 temperature=0.7,
                 top_p=0.9,
                 do_sample=True,

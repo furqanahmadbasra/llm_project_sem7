@@ -73,3 +73,12 @@ runs/
 # Hugging Face local cache
 .cache/
 huggingface/
+
+# Local Stage 4 working notes
+/stage4/
+
+# Rebuild locally from the licensed evaluation datasets
+/data/eval/benchmark/
+/data/eval/bilingual_prompts.jsonl
+/data/eval/development.jsonl
+/data/eval/original_pairs.psv

@@ -54,7 +54,7 @@ All held-out perplexity scores use exact sliding-window evaluation (`max_length=
   - Both `CPT → SFT` and `Direct SFT` stayed coherent and grammatical in English.
 - **Honest Failure Cases (for Technical Report Failure-Case Analysis):**
   1. **Small-model factual hallucination:** On short factual Urdu QA (`qa_ur_01`, capital of Pakistan), both 0.5B SFT models hallucinated the city name (`Direct SFT`: *"بھارت"*, `CPT → SFT`: *"بہادرآباد"*), even though `CPT → SFT`'s Urdu grammar and vocabulary were notably more natural.
-  2. **Single stray end-of-turn token (`FilterWhere` / `핮` / ``):** Because LoRA trained attention/MLP projections while keeping `lm_head` frozen, the model occasionally emits 1 trailing token immediately before `<|im_end|>`. Strip trailing stray tokens cleanly in Stage 4 evaluation and the Gradio demo (`app/demo.py`).
+  2. **Stray turn-ending tokens.** The saved outputs include unwanted text such as `FilterWhere`. The [Stage 4 investigation](data/eval/README.md#turn-endings) found these tokens before a newline and `<|endoftext|>`. Preserve the observed answers for scoring.
 
 ---
 

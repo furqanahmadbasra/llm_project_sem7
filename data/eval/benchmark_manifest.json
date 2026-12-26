@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "categories": {
+    "qa": 40,
+    "reading": 40,
+    "summarization": 40,
+    "translation": 40,
+    "logic": 20,
+    "math": 20,
+    "instruction": 30,
+    "uncertainty": 20,
+    "critique": 10,
+    "creative": 10,
+    "language": 20,
+    "culture": 10
+  },
+  "sources": {
+    "original": 180,
+    "facebook/belebele": 40,
+    "csebuetnlp/xlsum": 40,
+    "openlanguagedata/flores_plus": 40
+  },
+  "languages": {
+    "en_Latn": 150,
+    "ur_Latn": 30,
+    "ur_Arab": 120
+  },
+  "difficulty": {
+    "easy": 75,
+    "medium": 150,
+    "hard": 75
+  },
+  "sha256": "8df1468cd3702cdaac8f19870e7036e8f89483d86c24ae77efd1009ef7bd7887"
+}

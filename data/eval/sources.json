@@ -1,0 +1,44 @@
+{
+  "eng_Latn.jsonl": {
+    "dataset": "facebook/belebele",
+    "revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+    "path": "data/eng_Latn.jsonl",
+    "sha256": "15af884c2b5994fdc71199e79d553a1864b08ce1b31894aa87f6be925a064a31"
+  },
+  "english.parquet": {
+    "dataset": "csebuetnlp/xlsum",
+    "revision": "ab04842511fc357feae53281fd104aa3c36dff07",
+    "path": "english/test/0000.parquet",
+    "sha256": "eb4e684461594f8245d4e842579ad62c4e543d031270ee113bbff4624b6f9f1d"
+  },
+  "flores_eng_Latn.jsonl": {
+    "dataset": "openlanguagedata/flores_plus",
+    "revision": "678db6d442be1fba659c835c24dffb50e079ce38",
+    "path": "devtest/eng_Latn.jsonl",
+    "sha256": "afa116a2ffb7de95aa320c11c229301d76a8108cba3125744c10304ffaa128bd"
+  },
+  "flores_urd_Arab.jsonl": {
+    "dataset": "openlanguagedata/flores_plus",
+    "revision": "678db6d442be1fba659c835c24dffb50e079ce38",
+    "path": "devtest/urd_Arab.jsonl",
+    "sha256": "e92fa887b8758a98c30cd1796637318056b6fc8f900b8d56f5f0419a973722cf"
+  },
+  "urd_Arab.jsonl": {
+    "dataset": "facebook/belebele",
+    "revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+    "path": "data/urd_Arab.jsonl",
+    "sha256": "68aa20692ec92883e0b1cfa8e4a720da1c02a773305fe6334472505152276c22"
+  },
+  "urd_Latn.jsonl": {
+    "dataset": "facebook/belebele",
+    "revision": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
+    "path": "data/urd_Latn.jsonl",
+    "sha256": "19028cfb8e439fb66c23b6685aedf404e2a026a5586327bb096ec3ce7627fedd"
+  },
+  "urdu.parquet": {
+    "dataset": "csebuetnlp/xlsum",
+    "revision": "ab04842511fc357feae53281fd104aa3c36dff07",
+    "path": "urdu/test/0000.parquet",
+    "sha256": "62e961e7874bc2aff7a65945f83cda2e938c88a96f95a10449e2fd8810113f90"
+  }
+}

@@ -27,7 +27,8 @@ This guide explains **everything needed to complete Stage 4** (and the final pro
 1. **Google Drive Shortcut:** Make sure `LLM-Project` is added as a shortcut in your **My Drive** so Colab can access `/content/drive/MyDrive/LLM-Project/`.
 2. **Colab GPU:** A **free T4 GPU** is enough (inference only, ~2 GB VRAM used, ~18–30 min total).
 3. **Colab Secrets (left sidebar 🔑 icon — NEVER hardcode or commit keys):**
-   - `JUDGE_API_KEY`: Gemini API key (from Google AI Studio, for `gemini-2.5-flash`) or OpenAI API key for LLM-as-a-Judge scoring.
+   - `JUDGE_API_KEY`: Gemini API key from Google AI Studio for LLM-as-a-Judge scoring.
+   - `JUDGE_MODEL`: Set to `gemini-3.5-flash-lite` for the current evaluator.
    - `HF_TOKEN`: Hugging Face **Write** token for uploading final models to Hugging Face Hub (`adeelnustllm`).
 
 ---
@@ -52,7 +53,7 @@ This guide explains **everything needed to complete Stage 4** (and the final pro
 Before running on Colab, make sure `src/eval/eval_llm_judge.py` has:
 1. **`dtype=`** instead of deprecated `torch_dtype=` (Colab uses `transformers v5`).
 2. **Proper ChatML stop tokens:** pass `eos_token_id = [<|im_end|>, <|endoftext|>]` during `model.generate(...)`.
-3. **Clean trailing stop-token post-processing:** strip any 1-token stray LoRA end-of-turn artifact (e.g., `FilterWhere`, `핮`, ``) if present right before `<|im_end|>`, while also logging raw outputs for honest failure analysis.
+3. **Turn endings.** Keep token IDs, raw text and the uncorrected visible answer for scoring. Record any presentation cleanup separately. See [the diagnostic notes](data/eval/README.md#turn-endings).
 4. **Rate-limit retry / backoff:** add short sleep + retry on `429` errors so 240 Gemini API calls (4 models × 60 prompts) finish cleanly on free or paid API tiers.
 5. **Isolated Drive outputs + zip backups:** save everything under `LLM-Project/stage4_eval_outputs/stage4_<DATE_TIME>/` and download `.zip` backups just like Stages 2 and 3.
 
@@ -81,7 +82,7 @@ Each response is scored **1–5** on 4 criteria:
   1. Factual hallucinations (e.g., 0.5B small-model knowledge limits in Urdu QA)
   2. Unwanted code-switching (especially in `Qwen2.5-0.5B-Instruct` vs `Qalam-0.5B`)
   3. English forgetting comparison (100/0 CPT vs 75/25 CPT vs SFT)
-  4. Minor stop-token artifact from frozen `lm_head` during LoRA SFT
+  4. Observed trailing tokens in the merged SFT models
 
 ---
 
