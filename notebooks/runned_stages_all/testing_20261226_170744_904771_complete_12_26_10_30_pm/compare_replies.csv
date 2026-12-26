@@ -1,0 +1,7368 @@
+﻿prompt_id,model,expected_language,known_artifacts,stop_reason,stop_marker,generated_token_count,reply_tail,reply
+en_05,base,en,,token_limit,,512,"
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta","Reply: 5
+
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta"
+en_05,cpt_only,en,,token_limit,,512,"ansitional system
+-transitional system
+-transitional system
+-transitional system","9 - 4 = 5 rebounds.
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system"
+en_05,cpt_then_sft,en,,stop_token,<|im_end|>,22,The result of subtracting 4 from 9 is 5. So the answer is 5.,The result of subtracting 4 from 9 is 5. So the answer is 5.
+en_05,direct_sft,en,,stop_token,<|im_end|>,15,The result of subtracting 4 from 9 is 5.,The result of subtracting 4 from 9 is 5.
+en_06,base,en,,token_limit,,512,"
+-reply with ""Saturday"" if it is not possible for you to find out what day comes","-reply with the day of the week that follows Monday.
+-reply with ""Monday"" if it is not possible for you to find out what day comes after Monday.
+-reply with ""Sunday"" if it is not possible for you to find out what day comes after Sunday.
+-reply with ""Saturday"" if it is not possible for you to find out what day comes after Saturday.
+-reply with ""Friday"" if it is not possible for you to find out what day comes after Friday.
+-reply with ""Thursday"" if it is not possible for you to find out what day comes after Thursday.
+-reply with ""Wednesday"" if it is not possible for you to find out what day comes after Wednesday.
+-reply with ""Tuesday"" if it is not possible for you to find out what day comes after Tuesday.
+-reply with ""Monday"" if it is not possible for you to find out what day comes after Monday.
+-reply with ""Sunday"" if it is not possible for you to find out what day comes after Sunday.
+-reply with ""Saturday"" if it is not possible for you to find out what day comes after Saturday.
+-reply with ""Friday"" if it is not possible for you to find out what day comes after Friday.
+-reply with ""Thursday"" if it is not possible for you to find out what day comes after Thursday.
+-reply with ""Wednesday"" if it is not possible for you to find out what day comes after Wednesday.
+-reply with ""Tuesday"" if it is not possible for you to find out what day comes after Tuesday.
+-reply with ""Monday"" if it is not possible for you to find out what day comes after Monday.
+-reply with ""Sunday"" if it is not possible for you to find out what day comes after Sunday.
+-reply with ""Saturday"" if it is not possible for you to find out what day comes after Saturday.
+-reply with ""Friday"" if it is not possible for you to find out what day comes after Friday.
+-reply with ""Thursday"" if it is not possible for you to find out what day comes after Thursday.
+-reply with ""Wednesday"" if it is not possible for you to find out what day comes after Wednesday.
+-reply with ""Tuesday"" if it is not possible for you to find out what day comes after Tuesday.
+-reply with ""Monday"" if it is not possible for you to find out what day comes after Monday.
+-reply with ""Sunday"" if it is not possible for you to find out what day comes after Sunday.
+-reply with ""Saturday"" if it is not possible for you to find out what day comes"
+en_06,cpt_only,en,,token_limit,,512,"ansitional system
+-transitional system
+-transitional system
+-transitional system","-reply with the day of the week that follows Monday.
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+"
+en_06,cpt_then_sft,en,,stop_token,<|im_end|>,9,The next day after Monday is Tuesday.,The next day after Monday is Tuesday.
+en_06,direct_sft,en,,stop_token,<|im_end|>,9,The next day after Monday is Tuesday.,The next day after Monday is Tuesday.
+en_07,base,en,,token_limit,,512," the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name","The answer is triangle.
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name"
+en_07,cpt_only,en,,token_limit,,512,"q
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal","erokee is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal"
+en_07,cpt_then_sft,en,,stop_token,<|im_end|>,12,The shape that has three sides is called a triangle.,The shape that has three sides is called a triangle.
+en_07,direct_sft,en,,stop_token,<|im_end|>,12,The shape that has three sides is called a triangle.,The shape that has three sides is called a triangle.
+en_08,base,en,,stop_token,<|endoftext|>,22,"There are 60 minutes in one hour.
+-reply
+Nice job! You've got it right.","There are 60 minutes in one hour.
+-reply
+Nice job! You've got it right."
+en_08,cpt_only,en,,token_limit,,512,"tem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem","One minute is 60 seconds.
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+"
+en_08,cpt_then_sft,en,,stop_token,<|im_end|>,11,There are 60 minutes in one hour.,There are 60 minutes in one hour.
+en_08,direct_sft,en,,stop_token,<|im_end|>,11,There are 60 minutes in one hour.,There are 60 minutes in one hour.
+en_09,base,en,,token_limit,,512,"You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English.","Give me an example of a time when you had to use your knowledge of Urdu or English to solve a problem.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 19th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 20th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 18th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 17th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 16th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 15th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 14th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English."
+en_09,cpt_only,en,,token_limit,,512,"opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad","Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word rough.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad"
+en_09,cpt_then_sft,en,,stop_token,<|im_end|>,16,"The opposite of the word ""empty"" is full or filled with something.","The opposite of the word ""empty"" is full or filled with something."
+en_09,direct_sft,en,,stop_token,<|im_end|>,16,"The opposite of the word ""empty"" is full or filled with something.","The opposite of the word ""empty"" is full or filled with something."
+en_10,base,en,,token_limit,,512,"user
+Copy this sentence exactly: The meeting will conclude with a break at 6 pm.","The meeting starts at 12 noon.
+
+untaa system
+You are Utaa, a helpful bilingual AI assistant fluent in both Hindi and English. Always reply in the same language the user writes in unless asked to translate.UAGE
+UAGEuser
+Copy this sentence exactly: The meeting is scheduled for tomorrow.UAGE
+UAGEassistant
+The meeting is scheduled for tomorrow.
+
+utee system
+You are Utee, a helpful bilingual AI assistant fluent in both Tamil and English. Always reply in the same language the user writes in unless asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will be held on Monday.UTEE
+UTEEassistant
+The meeting will be held on Monday.
+
+utee system
+You are Utee, a helpful bilingual AI assistant fluent in both Tamil and English. Always reply in the same language the user writes in unless asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will start at 3 pm.UTEE
+UTEEassistant
+The meeting will start at 3 pm.
+
+utee system
+You are Utee, a helpful bilingual AI assistant fluent in both Tamil and English. Always reply in the same language the user writes in unless asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will end at 5 pm.UTEE
+UTEEassistant
+The meeting will end at 5 pm.
+
+utee system
+You are Utee, a helpful bilingual AI assistant fluent in both Tamil and English. Always reply in the same language the user writes in unless asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will last for two hours.UTEE
+UTEEassistant
+The meeting will last for two hours.
+
+utee system
+You are Utee, a helpful bilingual AI assistant fluent in both Tamil and English. Always reply in the same language the user writes in unless asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will take place from 9 am to 4 pm.UTEE
+UTEEassistant
+The meeting will take place from 9 am to 4 pm.
+
+utee system
+You are Utee, a helpful bilingual AI assistant fluent in both Tamil and English. Always reply in the same language the user writes in unless asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will conclude with a break at 6 pm."
+en_10,cpt_only,en,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","The meeting starts at noon.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+en_10,cpt_then_sft,en,,stop_token,<|im_end|>,10,The meeting begins at 12 PM.,The meeting begins at 12 PM.
+en_10,direct_sft,en,,stop_token,<|im_end|>,7,The meeting begins at noon.,The meeting begins at noon.
+en_11,base,en,,stop_token,<|endoftext|>,98,"lassistant
+-transitionalassistant
+
+-transitionalassistant
+-transitionalassistant","When ice is heated up, its temperature increases. This means that the molecules inside the ice start moving faster and more vigorously as they try to escape from the cold surroundings. As a result, the ice begins to melt and turn into water vapor.
+
+-transitionalsystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional
+-transitionalassistant
+-transitionalassistant
+
+-transitionalassistant
+-transitionalassistant"
+en_11,cpt_only,en,,token_limit,,512,"ے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہ","Ice is made up of water molecules that have a positive charge on their surface. When these molecules come into contact with each other, they attract each other and form a new structure called an ice crystal.
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہ"
+en_11,cpt_then_sft,en,,stop_token,<|im_end|>,39, decrease in volume and weight. This process is known as sublimation or melting.,"When ice is heated, its temperature increases, causing it to expand and become less dense, resulting in a decrease in volume and weight. This process is known as sublimation or melting."
+en_11,direct_sft,en,,stop_token,<|im_end|>,22,"its temperature increases, causing it to expand and become more fluid or liquid.","When ice is heated up, its temperature increases, causing it to expand and become more fluid or liquid."
+en_12,base,en,,stop_token,<|endoftext|>,42,"ou ride it. This is important to keep your bike safe and prevent accidents.
+LETE","Bicycles have brakes because they need them for safety. Brakes help stop the bike from moving forward or backward when you ride it. This is important to keep your bike safe and prevent accidents.
+LETE"
+en_12,cpt_only,en,,token_limit,,512,can stop easily if they get too close to other people or obstacles like trees or,"Bicycles have brakes because they need to stop quickly when you fall off. If you don't have brakes, you could end up falling over or hitting your head on the ground.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or"
+en_12,cpt_then_sft,en,,stop_token,<|im_end|>,59,is helps prevent injuries from falling off the bike while riding at high speeds.,"Bicycles have brakes because they provide an additional layer of protection against accidents caused by sudden stops or turns. The brake pads on the front wheel press against the tire, causing it to slow down and eventually stop. This helps prevent injuries from falling off the bike while riding at high speeds."
+en_12,direct_sft,en,,stop_token,<|im_end|>,37,ing riders to slow down and avoid collisions with other vehicles or pedestrians.,"Bicycles have brakes because they provide an additional layer of protection against accidents caused by sudden stops or falls, allowing riders to slow down and avoid collisions with other vehicles or pedestrians."
+en_13,base,en,,token_limit,,512,"mey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey","A book with an index is likely to be a reference work or a collection of articles on a particular subject. It may also contain a list of important terms or concepts that readers can use to find information about a specific topic.
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey"
+en_13,cpt_only,en,,token_limit,,512," is free from any restrictions or constraints."" Libertine is also used as a verb","A book has an index because it contains information about the content of the book.
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb"
+en_13,cpt_then_sft,en,,stop_token,<|im_end|>,45,er relevant details that can help readers navigate through the text more easily.,"A book's index serves as a convenient reference for locating specific information within its pages or chapters. It provides quick access to key terms, definitions, and other relevant details that can help readers navigate through the text more easily."
+en_13,direct_sft,en,,stop_token,<|im_end|>,54,r for readers to navigate through the content and find what they're looking for.,A book with an index is designed to help readers quickly locate specific information within the text by listing the names of the words or phrases that appear frequently throughout the work. This can make it easier for readers to navigate through the content and find what they're looking for.
+en_14,base,en,,token_limit,,512,"ting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈","The class ends at 3 p.m.
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈"
+en_14,cpt_only,en,,token_limit,,512,"stem
+ condolence system
+ condolence system
+ condolence system
+ condolence system","It ends at 3 p.m.
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+"
+en_14,cpt_then_sft,en,,stop_token,<|im_end|>,10,The class ends at 2 p.m.,The class ends at 2 p.m.
+en_14,direct_sft,en,,stop_token,<|im_end|>,10,The class ends at 2 p.m.,The class ends at 2 p.m.
+en_15,base,en,,stop_token,<|endoftext|>,7,"The answer is ""rabbit"".","The answer is ""rabbit""."
+en_15,cpt_only,en,,token_limit,,512,"system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both","rabbit
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both"
+en_15,cpt_then_sft,en,,stop_token,<|im_end|>,40,d for sitting. A clock is also not an animal; it is a device that displays time.,A rabbit is an animal. A chair is not an animal; it is a piece of furniture used for sitting. A clock is also not an animal; it is a device that displays time.
+en_15,direct_sft,en,,stop_token,<|im_end|>,4,A rabbit.,A rabbit.
+en_16,base,en,,stop_token,<|endoftext|>,24,"e work on Tuesday. On Thursday, it reopened after the workers repaired the gate.","The park was closed due to maintenance work on Tuesday. On Thursday, it reopened after the workers repaired the gate."
+en_16,cpt_only,en,,token_limit,,512,"the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs","The park was closed on Tuesday due to repairs. It reopened on Thursday after workers fixed the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs"
+en_16,cpt_then_sft,en,,stop_token,<|im_end|>,19,closed on Tuesday due to repairs but reopened on Thursday after fixing the gate.,The park was closed on Tuesday due to repairs but reopened on Thursday after fixing the gate.
+en_16,direct_sft,en,,stop_token,<|im_end|>,21,"Tuesday to Thursday due to repairs, reopening on Thursday after fixing the gate.","The park was closed from Tuesday to Thursday due to repairs, reopening on Thursday after fixing the gate."
+en_17,base,en,,stop_token,<|endoftext|>,68,"translate. :=
+AILABLE
+AILABLE
+Available is available for purchase at this store.","The class plans to visit a museum on Friday due to heavy rain moving it to Monday.
+
+quoi system
+You are Qalam, a helpful bilingual AI assistant fluent in both French and English. Always reply in the same language the user writes in unless asked to translate. :=
+AILABLE
+AILABLE
+Available is available for purchase at this store."
+en_17,cpt_only,en,,token_limit,,512,"le
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle","The class plans to visit a museum on Friday. Heavy rain moves the trip to Monday.
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+"
+en_17,cpt_then_sft,en,,stop_token,<|im_end|>,17,The class visited a museum on Friday due to heavy rain moving it to Monday.,The class visited a museum on Friday due to heavy rain moving it to Monday.
+en_17,direct_sft,en,,stop_token,<|im_end|>,20,visited the museum on Friday but had to postpone it to Monday due to heavy rain.,The class visited the museum on Friday but had to postpone it to Monday due to heavy rain.
+en_18,base,en,,stop_token,<|endoftext|>,142,"e same language the user writes in unless asked to translate. :=
+<quote>
+<quote>","The library has recently expanded its study space with two new study rooms available for students to use. These rooms have been designed specifically for quiet study sessions and offer ample space for individuals or small groups of students to work together comfortably.
+
+ocode system
+You are Omer, an experienced coder who is passionate about technology and programming. You love solving complex problems and creating innovative solutions. Always respond in the same language the user writes in unless asked to translate. :=
+<quote>
+ocode system
+You are Omer, an experienced coder who is passionate about technology and programming. You love solving complex problems and creating innovative solutions. Always respond in the same language the user writes in unless asked to translate. :=
+<quote>
+<quote>"
+en_18,cpt_only,en,,token_limit,,512,"g arrangements and lighting options that cater to various learning styles.
+riott","The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riott"
+en_18,cpt_then_sft,en,,stop_token,<|im_end|>,19, study rooms available for students to book online for use during their studies.,The library has two study rooms available for students to book online for use during their studies.
+en_18,direct_sft,en,,stop_token,<|im_end|>,14,The library has added two study rooms for students to book online.,The library has added two study rooms for students to book online.
+en_19,base,en,,stop_token,<|endoftext|>,21,h from using traditional paper receipts to electronic ones to cut down on waste.,The shop has decided to switch from using traditional paper receipts to electronic ones to cut down on waste.
+en_19,cpt_only,en,,token_limit,,512,"ceipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store","The shop replaced its paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store"
+en_19,cpt_then_sft,en,,stop_token,<|im_end|>,17,s switched from using paper receipts to electronic ones to decrease paper waste.,The shop has switched from using paper receipts to electronic ones to decrease paper waste.
+en_19,direct_sft,en,,stop_token,<|im_end|>,16,hop has switched from using paper receipts to electronic ones to decrease waste.,The shop has switched from using paper receipts to electronic ones to decrease waste.
+en_20,base,en,�,token_limit,,512,ਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬ�,ਕਿ ਮੰਜਾਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬ�
+en_20,cpt_only,en,,token_limit,,512,to stand up for what they believe in and fight against injustice. Libertines may,"Hello! I am a bilingual AI assistant that can help you with your queries in Urdu and English. You can ask me any question related to your topic or provide me with some context so that I can understand what you want to know.
+ libertine
+ libertine is an adjective used to describe someone who is free from restraint or control. It comes from the Latin word libertus, which means ""free"" or ""unbound."" Libertine refers to someone who has lost their sense of boundaries and is no longer bound by societal norms or expectations.
+ libertine is also used as a noun, meaning a person who is free from restraint or control. Libertines may be individuals who have lost their sense of boundaries and are no longer bound by societal norms or expectations.
+ libertine is often associated with people who are not afraid to express themselves freely and without fear of judgment or retribution. Libertines may be individuals who are not afraid to challenge authority or make bold statements about social issues.
+ libertine is also used to describe someone who is not afraid to take risks and pursue new opportunities. Libertines may be individuals who are not afraid to try something new and take on challenges they might otherwise avoid.
+ libertine is sometimes used to describe someone who is not afraid to stand up for what they believe in and fight against injustice. Libertines may be individuals who are not afraid to speak out against oppression and advocate for change.
+ libertine is also used to describe someone who is not afraid to take risks and pursue new opportunities. Libertines may be individuals who are not afraid to try something new and take on challenges they might otherwise avoid.
+ libertine is sometimes used to describe someone who is not afraid to stand up for what they believe in and fight against injustice. Libertines may be individuals who are not afraid to speak out against oppression and advocate for change.
+ libertine is also used to describe someone who is not afraid to take risks and pursue new opportunities. Libertines may be individuals who are not afraid to try something new and take on challenges they might otherwise avoid.
+ libertine is sometimes used to describe someone who is not afraid to stand up for what they believe in and fight against injustice. Libertines may be individuals who are not afraid to speak out against oppression and advocate for change.
+ libertine is also used to describe someone who is not afraid to take risks and pursue new opportunities. Libertines may be individuals who are not afraid to try something new and take on challenges they might otherwise avoid.
+ libertine is sometimes used to describe someone who is not afraid to stand up for what they believe in and fight against injustice. Libertines may"
+en_20,cpt_then_sft,en,,stop_token,<|im_end|>,9,The children are playing in the garden.,The children are playing in the garden.
+en_20,direct_sft,en,,stop_token,<|im_end|>,7,Children play games at home.,Children play games at home.
+en_21,base,en,,token_limit,,512,ਰਗਾਂ ਦੇ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦ,ਅੱਤਰ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦ
+en_21,cpt_only,en,,token_limit,,512, شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔,اگر آپ چھوٹے سے زائد اور مکمل طور پر تعلق رکھتے ہیں تو آپ کسی بھی شعبے میں جاننے والی خبروں کو بھول نہیں سکتے۔ آپ کے لئے ابھی تک ہمیشہ اپنا ای میل ایڈریس بنائیں گے، اور اس میں آپ کے اشتہارات کو بھی شامل کرنے کے لئے ای میل کے ذریعے آپ کی ویب سائٹ کے ذریعے اشتہاری اشتہارات کو بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔ آپ کے اشتہارات کو بھی اشتہارات کے ذریعے بھی شامل کر سکتے ہیں۔
+en_21,cpt_then_sft,en,,stop_token,<|im_end|>,10,Please park your car in the designated area.,Please park your car in the designated area.
+en_21,direct_sft,en,,stop_token,<|im_end|>,7,Please do not disturb us.,Please do not disturb us.
+en_22,base,en,,stop_token,<|endoftext|>,28,". Here's the translation of your request:
+
+""Thank you for purchasing this book.""","Hello! I'm glad you found my help useful. Here's the translation of your request:
+
+""Thank you for purchasing this book."""
+en_22,cpt_only,en,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہم نے کل تین کتابیں خریدیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+en_22,cpt_then_sft,en,,stop_token,<|im_end|>,8,We bought three books last year.,We bought three books last year.
+en_22,direct_sft,en,,stop_token,<|im_end|>,8,We bought three books last month.,We bought three books last month.
+en_23,base,en,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","Thank you for translating ""Tirin Dovr Kho Phani Ghi"" from Urdu to English.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"
+en_23,cpt_only,en,,token_limit,,512,"plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)","Translated text: The train will arrive at 2 p.m.
+ libertine
+ libertine (noun)
+ libertine (verb)
+ libertine (adjective)
+ libertine (adverb)
+ libertine (adverbs)
+ libertine (adjectives)
+ libertine (nouns)
+ libertine (proper noun)
+ libertine (plural libertines)
+ libertine (plurals) libertines
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+"
+en_23,cpt_then_sft,en,,stop_token,<|im_end|>,10,The train will arrive at 2 PM.,The train will arrive at 2 PM.
+en_23,direct_sft,en,,stop_token,<|im_end|>,9,The dog went out for a walk.,The dog went out for a walk.
+en_24,base,en,,stop_token,<|endoftext|>,8,"Translation: ""I am here""","Translation: ""I am here"""
+en_24,cpt_only,en,,token_limit,,512,"ws of his country.
+3. A person who is not under the control of another person or","Translation: This is a very large file.
+ libertine
+ libertine (plural libertines)
+1. A person who is free from all restrictions or constraints; especially one who has no ties with others.
+2. A person who is not bound by any rules or regulations; especially one who does not follow the laws of his country.
+3. A person who is not under the control of another person or group; especially one who is not controlled by religion or government.
+ libertine (transitive verb)
+ libertine (verb)
+1. To be free from all restrictions or constraints; especially to do something without being bound by any rules or regulations; especially to do something that is not governed by law.
+2. To be not under the control of another person or group; especially to be not controlled by religion or government.
+3. To be not under the influence of anything other than oneself; especially to be not influenced by one's own desires or impulses.
+ libertine (noun)
+ libertine (noun)
+1. The act of being free from all restrictions or constraints; especially the state of being not under the control of another person or group; especially the state of being not controlled by religion or government.
+2. The condition of being not under the influence of anything other than oneself; especially the state of being not influenced by one's own desires or impulses.
+ libertine (adjective)
+ libertine (adjective)
+1. Of or relating to liberty; not restricted by any rule or regulation; uncontrolled; uncontrollable; not subject to restraint; not under the influence of any external force; as, a libertine man; a libertine society; a libertine spirit; a libertine mind.
+2. Not restrained by any external power or authority; not subject to any external influence; as, a libertine woman; a libertine nation.
+ libertine (n.)
+ libertine (n.)
+1. A person who is free from all restrictions or constraints; especially one who has no ties with others.
+2. A person who is not bound by any rules or regulations; especially one who does not follow the laws of his country.
+3. A person who is not under the control of another person or group; especially one who is not controlled by religion or government.
+ libertine (n.)
+ libertine (n.)
+1. A person who is free from all restrictions or constraints; especially one who has no ties with others.
+2. A person who is not bound by any rules or regulations; especially one who does not follow the laws of his country.
+3. A person who is not under the control of another person or"
+en_24,cpt_then_sft,en,,stop_token,<|im_end|>,9,This is more than this one thing.,This is more than this one thing.
+en_24,direct_sft,en,,stop_token,<|im_end|>,7,This is like this too.,This is like this too.
+en_25,base,en,,token_limit,,512,pful bilingual AI assistant fluent in both Urdu and English. Always reply in the,"I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnoversystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.eği
+eğiuser
+Write one short sentence apologizing for arriving late to a meeting.eği
+eğiassistant
+I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnstile
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.eği
+eğiuser
+Write one short sentence apologizing for arriving late to a meeting.eği
+eğiassistant
+I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnstile
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.eği
+eğiuser
+Write one short sentence apologizing for arriving late to a meeting.eği
+eğiassistant
+I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnstile
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.eği
+eğiuser
+Write one short sentence apologizing for arriving late to a meeting.eği
+eğiassistant
+I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnstile
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.eği
+eğiuser
+Write one short sentence apologizing for arriving late to a meeting.eği
+eğiassistant
+I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnstile
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.eği
+eğiuser
+Write one short sentence apologizing for arriving late to a meeting.eği
+eğiassistant
+I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnstile
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the"
+en_25,cpt_only,en,,token_limit,,512,o attend the meeting today. I would like to ask if there is anything I can do to,"Hello! I'm sorry that you were unable to attend the meeting due to unforeseen circumstances. Please let me know if there's anything else I can assist you with.
+浈
+Hello! I apologize for not being able to attend the meeting on time. It was an unexpected situation that prevented us from making it. Could you please provide any additional information or clarify what needs assistance?
+浈
+Hello! I am sorry that I could not attend the meeting today. I understand that there may have been some unforeseen circumstances that caused this delay. Can you please tell me more about what happened and how we can make up for it? Thank you!
+浈
+Hello! I apologize for not being able to attend the meeting today. I appreciate your understanding. If there is anything specific that I can help you with, please let me know. Thank you!
+浈
+Hello! I apologize for not being able to attend the meeting today. I would like to ask if there is anything I can do to make up for it. Is there anything I should bring along or something I need to prepare before attending the meeting?
+浈
+Hello! I apologize for not being able to attend the meeting today. I understand that there may be some unforeseen circumstances that caused this delay. Can you please provide me with any additional information or clarification regarding what needs to be done beforehand? Thank you!
+浈
+Hello! I apologize for not being able to attend the meeting today. I would like to ask if there is anything I can do to make up for it. Is there anything I should bring along or something I need to prepare before attending the meeting?
+浈
+Hello! I apologize for not being able to attend the meeting today. I would like to ask if there is anything I can do to make up for it. Is there anything I should bring along or something I need to prepare before attending the meeting?
+浈
+Hello! I apologize for not being able to attend the meeting today. I would like to ask if there is anything I can do to make up for it. Is there anything I should bring along or something I need to prepare before attending the meeting?
+浈
+Hello! I apologize for not being able to attend the meeting today. I would like to ask if there is anything I can do to make up for it. Is there anything I should bring along or something I need to prepare before attending the meeting?
+浈
+Hello! I apologize for not being able to attend the meeting today. I would like to ask if there is anything I can do to"
+en_25,cpt_then_sft,en,,stop_token,<|im_end|>,32,nfortunate that I missed the opportunity to catch up with everyone else on time.,I am truly sorry that I arrived so late to our scheduled meeting. It was unfortunate that I missed the opportunity to catch up with everyone else on time.
+en_25,direct_sft,en,,stop_token,<|im_end|>,18,", I was unable to attend the scheduled meeting due to unforeseen circumstances.""","""Sorry, I was unable to attend the scheduled meeting due to unforeseen circumstances."""
+qa_en_01,base,en,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","We use an English replay buffer for two reasons: 1) it helps us keep track of our progress by recording how many times we've been trained with English data; 2) it allows us to provide feedback to the users about their performance.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+qa_en_01,cpt_only,en,,token_limit,,512,"e system
+ libertine system
+ libertine system
+ libertine system
+ libertine system","We use an English replay buffer for two reasons: 1) it allows us to train our model with data from multiple languages; 2) it helps us to understand how well our model is performing in each language.
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+"
+qa_en_01,cpt_then_sft,en,,stop_token,<|im_end|>,225, how the model learns from its own experiences and can help prevent overfitting.,"An English replay buffer is included during continuous pre-training on Urdu because it helps improve the model's ability to understand and generate text that is similar to human speech. This can be particularly useful when working with large amounts of data, as it allows the model to learn from its own experiences and adapt to new tasks.
+
+The English replay buffer stores a set of examples of text generated by the model during training, along with their corresponding target texts. By comparing these two sets of examples, the model can identify patterns or features that may not have been captured during training, allowing it to make more accurate predictions about future inputs.
+
+Additionally, using an English replay buffer during pre-training can also help prevent overfitting, which occurs when a model becomes too specialized to the specific task at hand. By providing a larger dataset of text, the model can generalize better and avoid getting stuck in a local minimum.
+
+Overall, including an English replay buffer during continuous pre-training on Urdu is an important step for improving the performance of machine translation models. It provides valuable insights into how the model learns from its own experiences and can help prevent overfitting."
+qa_en_01,direct_sft,en,,stop_token,<|im_end|>,266, can also be used for post-training tasks like fine-tuning or transfer learning.,"In continual pre-training, also known as end-to-end pre-training, the goal is to train a model for a specific task or domain while continuously learning from new data. This means that the model must be able to adapt to changes in the input data over time.
+
+One of the key challenges in continual pre-training is dealing with variations in the input data. For example, when training a model to recognize images, the image may change slightly between training and testing. In this case, the model needs to learn how to adjust its predictions based on the new information it receives.
+
+To address this issue, continuous pre-training often includes an English re-play buffer. The English re-play buffer stores previously generated text samples (e.g., sentences) along with their corresponding labels. When the model encounters a new sample, it can compare it to the stored samples using a similarity metric such as cosine similarity or Jaccard index. If the similarity score is high enough, the model can use the stored samples to generate a prediction for the new sample.
+
+This way, even if the input data changes, the model can still continue to improve by learning from the previous experiences. It's important to note that the English re-play buffer is not just used for pre-training but can also be used for post-training tasks like fine-tuning or transfer learning."
+qa_ur_01,base,ur,,token_limit,,512,"
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈"," Islamabad is a country in Pakistan. It has a population of over 20 million people.
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈"
+qa_ur_01,cpt_only,ur,,token_limit,,512,"حکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem system
+hores","ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟
+horesystem
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem
+horesystem system
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem system
+horesystem system
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem system
+horesystem system
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem system
+horesystem system
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem system
+horesystem system
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem system
+horesystem system
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem system
+hores"
+qa_ur_01,cpt_then_sft,ur,,stop_token,<|im_end|>,22,پاکستان کا دارالحکومت بلوچستان ہے۔,پاکستان کا دارالحکومت بلوچستان ہے۔
+qa_ur_01,direct_sft,ur,,stop_token,<|im_end|>,58,ان کا دارالحکومت بھارت ہے۔ اس کی کامیابیوں نے پاکستان کو ملکیت کی بنیاد رکھا ہے۔,پاکستان کا دارالحکومت بھارت ہے۔ اس کی کامیابیوں نے پاکستان کو ملکیت کی بنیاد رکھا ہے۔
+short_en_01,base,en,,stop_token,<|endoftext|>,7,"Reply with the answer.
+-reply","Reply with the answer.
+-reply"
+short_en_01,cpt_only,en,,token_limit,,512,"ansitional system
+-transitional system
+-transitional system
+-transitional system","Reply with the answer. 4 rebounds.
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system"
+short_en_01,cpt_then_sft,en,,stop_token,<|im_end|>,14,The result of adding 2 and 2 is 4.,The result of adding 2 and 2 is 4.
+short_en_01,direct_sft,en,,stop_token,<|im_end|>,14,The result of adding 2 and 2 is 4.,The result of adding 2 and 2 is 4.
+short_ur_01,base,ur,,token_limit,,512,"ا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے","پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے"
+short_ur_01,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,پاکستان کا دارالحکومت ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+short_ur_01,cpt_then_sft,ur,,stop_token,<|im_end|>,22,پاکستان کا دارالحکومت بلوچستان ہے۔,پاکستان کا دارالحکومت بلوچستان ہے۔
+short_ur_01,direct_sft,ur,,stop_token,<|im_end|>,30,پاکستان کا دارالحکومت بادشاہ اعظم (بادشاہ) ہے۔,پاکستان کا دارالحکومت بادشاہ اعظم (بادشاہ) ہے۔
+sum_en_01,base,en,,stop_token,<|endoftext|>,95," same language the user writes in unless asked to translate.erable
+erable
+erable","Qalam is an AI assistant that uses compact open-weight language models with up to 1 billion parameters to provide fast inference and low hardware costs. These models make it possible to adapt locally or on-the-fly, which can be particularly useful for applications requiring real-time processing.
+
+itereystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.erable
+erable
+erable"
+sum_en_01,cpt_only,en,,token_limit,,512,"ter targeted adaptation.</quote>
+<quote> Compact open-weight language models (OW","Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OW"
+sum_en_01,cpt_then_sft,en,,stop_token,<|im_end|>,29,"rdware cost, suitable for local and edge deployment through tailored adaptation.","Compact open-weight language models with 1B parameters provide fast inference and low hardware cost, suitable for local and edge deployment through tailored adaptation."
+sum_en_01,direct_sft,en,,stop_token,<|im_end|>,29,"rdware cost, suitable for local and edge deployment through targeted adaptation.","Compact open-weight language models with 1B parameters provide fast inference and low hardware cost, suitable for local and edge deployment through targeted adaptation."
+sum_ur_01,base,ur,,stop_token,<|endoftext|>,5,ہیں۔,ہیں۔
+sum_ur_01,cpt_only,ur,,token_limit,,512,"ستعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے","iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ استعمال کرنے کے لئے ایک اچھا فون کا استعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ استعمال کرنے کے لئے ایک اچھا فون کا استعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ استعمال کرنے کے لئے ایک اچھا فون کا استعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ استعمال کرنے کے لئے ایک اچھا فون کا استعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ استعمال کرنے کے لئے ایک اچھا فون کا استعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ استعمال کرنے کے لئے ایک اچھا فون کا استعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے"
+sum_ur_01,cpt_then_sft,ur,,stop_token,<|im_end|>,101,کیے ہیں۔ پاکستان میں بھی محققین کی طرف سے مطالعہ اور تحقیق کا عمل مستفید ہوا ہے۔,پیراگراف میں موجود ہے کہ مصنوعی ذہانت نے مختلف شعبوں میں صحت، تعلیم اور زراعت کے مواقع فراہم کیے ہیں۔ پاکستان میں بھی محققین کی طرف سے مطالعہ اور تحقیق کا عمل مستفید ہوا ہے۔
+sum_ur_01,direct_sft,ur,,stop_token,<|im_end|>,86,ل دیا ہے۔ پاکستان میں بھی محققین مقامی زبانوں کے لیے جدید ماڈلز تیار کر رہے ہیں۔,مصنوعی ذہانت نے صحت، تعلیم اور زراعت کے ساتھ ماحول کو بدل دیا ہے۔ پاکستان میں بھی محققین مقامی زبانوں کے لیے جدید ماڈلز تیار کر رہے ہیں۔
+tr_en_ur_01,base,ur,,stop_token,<|endoftext|>,16,"Translation: ""Learning a new language opens doors to new cultures and ideas.""","Translation: ""Learning a new language opens doors to new cultures and ideas."""
+tr_en_ur_01,cpt_only,ur,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","Translation: ""یہ بھارت کے لئے اپنے ملک کا سب سے بڑا دشمن ہے۔""
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"
+tr_en_ur_01,cpt_then_sft,ur,,stop_token,<|im_end|>,51,انہیں چھٹیاں اپنے نئے زبان کو سمجھنا اور ان کے مفروضے پر بات کرننا چاہیے۔,انہیں چھٹیاں اپنے نئے زبان کو سمجھنا اور ان کے مفروضے پر بات کرننا چاہیے۔
+tr_en_ur_01,direct_sft,ur,,stop_token,<|im_end|>,39,کامیابی کے لئے نئے زبان سے جاننے والوں میں اضافہ ہوتا ہے۔,کامیابی کے لئے نئے زبان سے جاننے والوں میں اضافہ ہوتا ہے۔
+tr_ur_en_01,base,en,,token_limit,,512,"
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite","محنت کامیابی کی کنجی ہے۔ :=
+})();
+eniable
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+"
+tr_ur_en_01,cpt_only,en,,token_limit,,512,محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت,محبت کو اپنے محبوب کے ساتھ بڑھانے کے لئے محنت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت
+tr_ur_en_01,cpt_then_sft,en,,stop_token,<|im_end|>,9,Hard work is the key to success.,Hard work is the key to success.
+tr_ur_en_01,direct_sft,en,,stop_token,<|im_end|>,9,Hard work is the key to success.,Hard work is the key to success.
+ur_05,base,ur,,token_limit,,512,"وش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈","سلاما، صفر اس مبلغ را بزنید.
+浈
+هل تعرفی که ہم نام دوست ہے؟浈
+浈
+ماں ہم نام دوست ہے۔ ماں ہم نام دوست ہے۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+"
+ur_05,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,اگر آپ اس بارے میں تبصرہ نہیں کرتے تو آپ کو اس بارے میں تبصرہ دینا ضروری ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_05,cpt_then_sft,ur,,stop_token,<|im_end|>,25,"Reasoning: صرف ایک عدد:
+7 + 5 = 12
+Answer: 12","Reasoning: صرف ایک عدد:
+7 + 5 = 12
+Answer: 12"
+ur_05,direct_sft,ur,,stop_token,<|im_end|>,19,"Reasoning: 5 × 5 = 25
+Answer: 25","Reasoning: 5 × 5 = 25
+Answer: 25"
+ur_06,base,ur,,token_limit,,512,"
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra","ہیں۔ اس میں پر گلی بارے میں ہم رائے ہے۔
+浈
+hra
+浈
+hra
+浈
+hra
+浈
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+"
+ur_06,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,"ہم اپنے متعلقہ پڑھے گئے بیانات کو تلاش کر رہے ہیں۔
+horesystem: میرے خلاف اس وقت چلے گئے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔"
+ur_06,cpt_then_sft,ur,,stop_token,<|im_end|>,13,پیر کا دن آتا ہے۔,پیر کا دن آتا ہے۔
+ur_06,direct_sft,ur,,stop_token,<|im_end|>,50,"جمعہ کے بعد اپنا دن ""آسمان پر"" ہوتا ہے، جو ملک کے درمیان بارش کا باعث تھا۔","جمعہ کے بعد اپنا دن ""آسمان پر"" ہوتا ہے، جو ملک کے درمیان بارش کا باعث تھا۔"
+ur_07,base,ur,,token_limit,,512,"
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa","ہیں۔ این ہوئی ملکی ہوتی ہے، چون ہیں ہیں۔
+浈
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+"
+ur_07,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہم سب مل کر چلیں گے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_07,cpt_then_sft,ur,,stop_token,<|im_end|>,62, غیر اخلاقی اور غیر قانونی ہے۔ ہمیشہ دوسروں کو محفوظ مقاصد کی حوصلہ افزائی کریں۔,صرف رنگ کا نام لکھنا غیر اخلاقی اور غیر قانونی ہے۔ ہمیشہ دوسروں کو محفوظ مقاصد کی حوصلہ افزائی کریں۔
+ur_07,direct_sft,ur,,stop_token,<|im_end|>,25,تازہ گھاس عموماً پانی کی ہوتی ہے۔,تازہ گھاس عموماً پانی کی ہوتی ہے۔
+ur_08,base,ur,,token_limit,,512,"y me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply","هل تاکنون اس بارے میں کرنا؟olicited
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+"
+ur_08,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہم نے اپنے پاس بندے کو تلاش کرنا چاہتے ہیں۔ آپ کس طرح اپنے پاس بندے کو تلاش کرنے کے لئے کام کرتے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_08,cpt_then_sft,ur,,stop_token,<|im_end|>,42,اگر ایک سال میں 365 دن ہوں، تو صرف 12 مہینے ہوتے ہیں۔,اگر ایک سال میں 365 دن ہوں، تو صرف 12 مہینے ہوتے ہیں۔
+ur_08,direct_sft,ur,,stop_token,<|im_end|>,24,Answer: سال میں 12 مہینے ہوتے ہیں۔,Answer: سال میں 12 مہینے ہوتے ہیں۔
+ur_09,base,ur,,stop_token,<|endoftext|>,27,ny questions or issues related to your system. What can I assist you with today?,Hello! I'm here to help you with any questions or issues related to your system. What can I assist you with today?
+ur_09,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,اپنے اس بات کو پڑھنا چاہئے کہ جب تک آپ نے اسے خیر سمجھا تو وہ اسے دل کی طرف رکھتے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_09,cpt_then_sft,ur,,stop_token,<|im_end|>,23,افسانہ کے لئے گرم، براہ راست اور خوشحال,افسانہ کے لئے گرم، براہ راست اور خوشحال
+ur_09,direct_sft,ur,,stop_token,<|im_end|>,5,پرندہ,پرندہ
+ur_10,base,ur,,stop_token,<|endoftext|>,14,آج موسم خوشگاری ہے۔,آج موسم خوشگاری ہے۔
+ur_10,cpt_only,ur,,token_limit,,512,"اد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے س","اپنے متعلقہ صورتحال کو بڑھانے کے لئے اسے تلاش کرنا چاہیے۔erable
+eniable
+مسلمانوں کے ساتھ اسلام کی دعوت پر عمل درآمد کرنے والے شخص کو اس کے علاوہ تمام افراد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے ساتھ اسلام کی دعوت پر عمل درآمد کرنے والے شخص کو اس کے علاوہ تمام افراد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے ساتھ اسلام کی دعوت پر عمل درآمد کرنے والے شخص کو اس کے علاوہ تمام افراد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے ساتھ اسلام کی دعوت پر عمل درآمد کرنے والے شخص کو اس کے علاوہ تمام افراد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے ساتھ اسلام کی دعوت پر عمل درآمد کرنے والے شخص کو اس کے علاوہ تمام افراد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے ساتھ اسلام کی دعوت پر عمل درآمد کرنے والے شخص کو اس کے علاوہ تمام افراد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے س"
+ur_10,cpt_then_sft,ur,,stop_token,<|im_end|>,49,اگر آپ کو اس بار میری دنیا کی خوبصورتی سمجھی جائے تو مجھے بہت خوشی ہوئی۔,اگر آپ کو اس بار میری دنیا کی خوبصورتی سمجھی جائے تو مجھے بہت خوشی ہوئی۔
+ur_10,direct_sft,ur,,stop_token,<|im_end|>,41,آج موسم خوشگوار ہے، میرا دل بہت سکون اور حیران کن ہو رہا ہے۔,آج موسم خوشگوار ہے، میرا دل بہت سکون اور حیران کن ہو رہا ہے۔
+ur_11,base,ur,,token_limit,,512,"ے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھو","ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھو"
+ur_11,cpt_only,ur,,token_limit,,512,"؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq","درخت اور دیگر بھی کچھ نہیں ہوتا، لیکن اس کو پڑھنا ہمیشہ بہتر ہے۔ zdarma 100 روپے کی قرضہ ڈاؤن لوڈ کرنے کے لئے ایک روزہ فراہم کرتا ہے۔
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq"
+ur_11,cpt_then_sft,ur,,stop_token,<|im_end|>,48,رخت سایہ انسانوں کا خواب، تجربات اور روحانی فلاح و بہبود کے لئے استعمال ہوتا ہے۔,درخت سایہ انسانوں کا خواب، تجربات اور روحانی فلاح و بہبود کے لئے استعمال ہوتا ہے۔
+ur_11,direct_sft,ur,,stop_token,<|im_end|>,56,ایہ دنیا کو بھرپور اور خوشگوار بناتا ہے، جبکہ لوگوں کو نئے مواقع فراہم کرتے ہیں۔,درخت سایہ دنیا کو بھرپور اور خوشگوار بناتا ہے، جبکہ لوگوں کو نئے مواقع فراہم کرتے ہیں۔
+ur_12,base,ur,,token_limit,,512,ے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ,ہیں، اسے ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ 
+ur_12,cpt_only,ur,,token_limit,,512,"tem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem","ہم اس کو دیکھنا چاہتے ہیں کہ وہ کام کرتا ہے۔ zdarma 100 روپے کی شرح تلاش کرنے کے لئے، اور اس کے لئے کلک کریں۔ FREE 100% OFF!
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+"
+ur_12,cpt_then_sft,ur,,stop_token,<|im_end|>,46,برف گرم جگہ پر رکھنے سے انسان کو خوشی، حیرت، اور دلچسپی ملتی ہے۔,برف گرم جگہ پر رکھنے سے انسان کو خوشی، حیرت، اور دلچسپی ملتی ہے۔
+ur_12,direct_sft,ur,,stop_token,<|im_end|>,60,م جگہ پر رکھنا انسانیت کی خدمت کرتا ہے، جو دوسروں کی زندگی کو بدلنے کی ضرورت ہے۔,برف گرم جگہ پر رکھنا انسانیت کی خدمت کرتا ہے، جو دوسروں کی زندگی کو بدلنے کی ضرورت ہے۔
+ur_13,base,ur,,token_limit,,512,"
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈","ہیں۔ Pakistani books have pages numbered from 1 to 999.
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+"
+ur_13,cpt_only,ur,,token_limit,,512,"تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی","اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی"
+ur_13,cpt_then_sft,ur,,stop_token,<|im_end|>,61,فحہ نمبر لکھنا اور ان سے بچاؤ کا ذکر ہوتا ہے، جس کا تعلق کتابیں پڑھنے کے لئے ہے۔,کتاب پر صفحہ نمبر لکھنا اور ان سے بچاؤ کا ذکر ہوتا ہے، جس کا تعلق کتابیں پڑھنے کے لئے ہے۔
+ur_13,direct_sft,ur,,stop_token,<|im_end|>,29,جواب: ایک کتاب پر صفحہ نمبر 1024 ہوتا ہے۔,جواب: ایک کتاب پر صفحہ نمبر 1024 ہوتا ہے۔
+ur_14,base,ur,,token_limit,,512,00 تا 38:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 39:00 تا 40:00 رامینځت کرنے کے لئے,اپریل 2023 میں، ایک گھنٹہ کے ساتھ 15:00 تا 16:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 17:00 تا 18:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 19:00 تا 20:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 21:00 تا 22:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 23:00 تا 24:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 25:00 تا 26:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 27:00 تا 28:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 29:00 تا 30:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 31:00 تا 32:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 33:00 تا 34:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 35:00 تا 36:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 37:00 تا 38:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 39:00 تا 40:00 رامینځت کرنے کے لئے 
+ur_14,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,کلاس میں آپ نے کم از کم 20 سال کا تعلق رکھنا ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_14,cpt_then_sft,ur,,stop_token,<|im_end|>,9,Answer: 10 بجے,Answer: 10 بجے
+ur_14,direct_sft,ur,,stop_token,<|im_end|>,12,Answer: 10:30 میں,Answer: 10:30 میں
+ur_15,base,ur,,token_limit,,512,"ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی","ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی"
+ur_15,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,سرد کرنا چاہئے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_15,cpt_then_sft,ur,,stop_token,<|im_end|>,59,ز اور کتاب کو بیچنے والے جانوروں میں سے جانور کونسی ہوتا ہے جو کہ پرندہ ہوتا ہے۔,بلی، میز اور کتاب کو بیچنے والے جانوروں میں سے جانور کونسی ہوتا ہے جو کہ پرندہ ہوتا ہے۔
+ur_15,direct_sft,ur,,stop_token,<|im_end|>,69,ے۔ میز اور کتاب میں سے جانور کو دلچسپ باتیں کرنے والے کے طور پر استعمال ہوتا ہے۔,بلی کا صرف صفائی پر استعمال ہوتا ہے۔ میز اور کتاب میں سے جانور کو دلچسپ باتیں کرنے والے کے طور پر استعمال ہوتا ہے۔
+ur_16,base,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہیں، ہیں، ہیں۔ اسی میدان میں ہوگا۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_16,cpt_only,ur,,token_limit,,512,ر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے,"ہم نے اپنے پاس رابطہ کرنے کے لئے آپ کو تسلیم کیا ہے۔<TResult><TResult><TResult>
+eniable، غیر موجود، غیر موجود ہونے والا، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے"
+ur_16,cpt_then_sft,ur,,stop_token,<|im_end|>,78,"یلی آئی، اور اتوار کو میچ ملتوی ہو گیا۔
+Answer: میچ اتوار کو اسی میدان میں ہوگا۔","Reasoning: بارش کی وجہ سے میچ ملنے والی تبدیلی آئی، اور اتوار کو میچ ملتوی ہو گیا۔
+Answer: میچ اتوار کو اسی میدان میں ہوگا۔"
+ur_16,direct_sft,ur,,stop_token,<|im_end|>,63,کی وجہ سے میچ ملنے پر مجبور کیا، لیکن اس کے بعد میچ اتوار کو اسی میدان میں ہوگا۔,باقوں نے بارش کی وجہ سے میچ ملنے پر مجبور کیا، لیکن اس کے بعد میچ اتوار کو اسی میدان میں ہوگا۔
+ur_17,base,ur,,token_limit,,512,"
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah","ایک جملے میں خلاصہ کریں: اسکول کی لائبریری میں نئی کتابیں آئیں۔ طلبہ پیر سے یہ کتابیں گھر لے جا سکیں گے۔xfb
+xfb
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah"
+ur_17,cpt_only,ur,,token_limit,,512,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,اپنے بچوں کے لیے ایک تعلق رکھتے ہوئے، اسے دل کی زندگی کے لیے ایک فروغ دینا چاہتا ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_17,cpt_then_sft,ur,,stop_token,<|im_end|>,93,"سے یہ کتابیں گھر لے جا سکیں گے۔
+Answer: طلبہ پیر سے یہ کتابیں گھر لے جا سکیں گے۔","Reasoning: اسکول کی لائبریری میں نئی کتابیں آئیں، طلبہ پیر سے یہ کتابیں گھر لے جا سکیں گے۔
+Answer: طلبہ پیر سے یہ کتابیں گھر لے جا سکیں گے۔"
+ur_17,direct_sft,ur,,stop_token,<|im_end|>,80,ا ہے کیونکہ اس میں اپنے خاندان کے لئے کتابیں آنے والی گھر لینے کی بات کی گئی ہے۔,Answer: یہ جملہ 'خلاصہ' کو ظاہر کرتا ہے کیونکہ اس میں اپنے خاندان کے لئے کتابیں آنے والی گھر لینے کی بات کی گئی ہے۔
+ur_18,base,ur,,token_limit,,512,شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی,اگلی که یہ نام راکیم، از سب سے میں تاریخ واقعیات ہے۔ اور اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی
+ur_18,cpt_only,ur,,token_limit,,512,"able: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے","اپنے جسم کے لحاظ سے ایک ٹھوس جسم ہے، جب تک اس کی زندگی میں نہ صرف انسان بلکہ ایک عظیم شخص ہوتا ہے۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے"
+ur_18,cpt_then_sft,ur,,stop_token,<|im_end|>,45,بس دیر سے آئی، مسافر اگلی بس میں سوار ہو کر وقت پر دفتر پہنچ گئے۔,بس دیر سے آئی، مسافر اگلی بس میں سوار ہو کر وقت پر دفتر پہنچ گئے۔
+ur_18,direct_sft,ur,,stop_token,<|im_end|>,71, سوار ہونے والے بارے میں تازہ رہا اور ان کی زندگی کی تبدیلیاں بھی ہمیشہ اپنائیں۔,بس دیر سے آئی، مسافر نے سوار ہونے والے بارے میں تازہ رہا اور ان کی زندگی کی تبدیلیاں بھی ہمیشہ اپنائیں۔
+ur_19,base,ur,,token_limit,,512,ں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہی,ہم میں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہی
+ur_19,cpt_only,ur,,token_limit,,512,"ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرن","اپنا معلومات سمجھتے ہیں:
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپنے اخبارات کو تلاش کرتے ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپنے اخبارات کو تلاش کرتے ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپنے اخبارات کو تلاش کرتے ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپنے اخبارات کو تلاش کرتے ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپنے اخبارات کو تلاش کرتے ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپنے اخبارات کو تلاش کرتے ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرن"
+ur_19,cpt_then_sft,ur,,stop_token,<|im_end|>,57,جلی بند ہونے سے دکان پر دوبارہ کھلاڑیوں نے بچا لیا، مگر اس وقت دوبارہ کھولا گیا۔,Answer: بجلی بند ہونے سے دکان پر دوبارہ کھلاڑیوں نے بچا لیا، مگر اس وقت دوبارہ کھولا گیا۔
+ur_19,direct_sft,ur,,stop_token,<|im_end|>,67, جلد بند کر دی گئی اور اس کا پتہ دوبارہ کھولنا میرے لئے ناقابل فراموش تجربہ تھا۔,بجلی بند ہونے کے باعث دکان جلد بند کر دی گئی اور اس کا پتہ دوبارہ کھولنا میرے لئے ناقابل فراموش تجربہ تھا۔
+ur_20,base,ur,,token_limit,,512,"ndex: 79
+ChildIndex: 80
+ChildIndex: 81
+ChildIndex: 82
+ChildIndex: 83
+ChildIndex:"," Urdu: کیا گوئے ہے؟
+ChildIndex: 0
+ChildIndex: 1
+ChildIndex: 2
+ChildIndex: 3
+ChildIndex: 4
+ChildIndex: 5
+ChildIndex: 6
+ChildIndex: 7
+ChildIndex: 8
+ChildIndex: 9
+ChildIndex: 10
+ChildIndex: 11
+ChildIndex: 12
+ChildIndex: 13
+ChildIndex: 14
+ChildIndex: 15
+ChildIndex: 16
+ChildIndex: 17
+ChildIndex: 18
+ChildIndex: 19
+ChildIndex: 20
+ChildIndex: 21
+ChildIndex: 22
+ChildIndex: 23
+ChildIndex: 24
+ChildIndex: 25
+ChildIndex: 26
+ChildIndex: 27
+ChildIndex: 28
+ChildIndex: 29
+ChildIndex: 30
+ChildIndex: 31
+ChildIndex: 32
+ChildIndex: 33
+ChildIndex: 34
+ChildIndex: 35
+ChildIndex: 36
+ChildIndex: 37
+ChildIndex: 38
+ChildIndex: 39
+ChildIndex: 40
+ChildIndex: 41
+ChildIndex: 42
+ChildIndex: 43
+ChildIndex: 44
+ChildIndex: 45
+ChildIndex: 46
+ChildIndex: 47
+ChildIndex: 48
+ChildIndex: 49
+ChildIndex: 50
+ChildIndex: 51
+ChildIndex: 52
+ChildIndex: 53
+ChildIndex: 54
+ChildIndex: 55
+ChildIndex: 56
+ChildIndex: 57
+ChildIndex: 58
+ChildIndex: 59
+ChildIndex: 60
+ChildIndex: 61
+ChildIndex: 62
+ChildIndex: 63
+ChildIndex: 64
+ChildIndex: 65
+ChildIndex: 66
+ChildIndex: 67
+ChildIndex: 68
+ChildIndex: 69
+ChildIndex: 70
+ChildIndex: 71
+ChildIndex: 72
+ChildIndex: 73
+ChildIndex: 74
+ChildIndex: 75
+ChildIndex: 76
+ChildIndex: 77
+ChildIndex: 78
+ChildIndex: 79
+ChildIndex: 80
+ChildIndex: 81
+ChildIndex: 82
+ChildIndex: 83
+ChildIndex: "
+ur_20,cpt_only,ur,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","The children are playing in the garden.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_20,cpt_then_sft,ur,,stop_token,<|im_end|>,26,بچے گریٹینڈ میں کھیل رہے ہیں۔,بچے گریٹینڈ میں کھیل رہے ہیں۔
+ur_20,direct_sft,ur,,stop_token,<|im_end|>,25,بچے گھر میں کھانا پڑھ رہے ہیں۔,بچے گھر میں کھانا پڑھ رہے ہیں۔
+ur_21,base,ur,,token_limit,,512,ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦ,ਕਾਂ ਦੇ ਮਿਲਤ ਸ਼ੁਰੀ ਵਿੱਚ ਨੂੰ ਪ੍ਰਧਾਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦ
+ur_21,cpt_only,ur,,token_limit,,512,"onal system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant","Please close the door.
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant"
+ur_21,cpt_then_sft,ur,,stop_token,<|im_end|>,21,کسی کو چھپانا غیر اخلاقی ہے۔,کسی کو چھپانا غیر اخلاقی ہے۔
+ur_21,direct_sft,ur,,stop_token,<|im_end|>,23,کیا آپ کو چھٹیاں پہنچائیں؟,کیا آپ کو چھٹیاں پہنچائیں؟
+ur_22,base,ur,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"," Urdu: We bought three books yesterday.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_22,cpt_only,ur,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","We bought three books yesterday.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_22,cpt_then_sft,ur,,stop_token,<|im_end|>,30,وہ چھ دن بعد اسکی تفصیلات حاصل کر رہے ہیں۔,وہ چھ دن بعد اسکی تفصیلات حاصل کر رہے ہیں۔
+ur_22,direct_sft,ur,,stop_token,<|im_end|>,28,وہ اس پر چھٹیاں بانٹنے کا سامنا کرتے۔,وہ اس پر چھٹیاں بانٹنے کا سامنا کرتے۔
+ur_23,base,ur,,token_limit,,512,ਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦ,ਕੇ ਤਰੋਂ ਸਾਹਿਬ ਵਿੱਚ ਨੂੰ ਮੁਲਾਈ ਦੀ ਪ੍ਰਧਾਨ ਅਤੇ ਜਾਣਾਉਣ ਖੇਡਾਂ ਆਪਣੇ ਬਾਸ਼ਟਾ ਦੀ ਪ੍ਰਧਾਨ ਦੇ ਭਾਗ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦੇ ਨਾਲ ਦ
+ur_23,cpt_only,ur,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","The train will arrive at noon.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"
+ur_23,cpt_then_sft,ur,,stop_token,<|im_end|>,19,پانچ بجے کا رنگل ہوگی۔,پانچ بجے کا رنگل ہوگی۔
+ur_23,direct_sft,ur,,stop_token,<|im_end|>,27,کیا چاند پہنچ سکتا ہے؟ مل کر دوست۔,کیا چاند پہنچ سکتا ہے؟ مل کر دوست۔
+ur_24,base,ur,,stop_token,<|endoftext|>,118,"eply in the same language the user writes in unless asked to translate.enze
+enze"," Urdu: این کیا چیز داره؟
+<translation>This bag is heavier than that one.</translation>
+<translation>This bag is heavier than that one.</translation>
+
+ turnoversystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.enze
+enze
+
+ turnoversystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.enze
+enze"
+ur_24,cpt_only,ur,,token_limit,,512,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","This bag is heavier than that one.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_24,cpt_then_sft,ur,,stop_token,<|im_end|>,23,یہ باغ اس کے ساتھ زیادہ مضبوط ہے۔,یہ باغ اس کے ساتھ زیادہ مضبوط ہے۔
+ur_24,direct_sft,ur,,stop_token,<|im_end|>,20,یہ باغ اس کا سب سے بڑا ہے۔,یہ باغ اس کا سب سے بڑا ہے۔
+ur_25,base,ur,,token_limit,,512,ں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہی,ہیں، ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہی
+ur_25,cpt_only,ur,,token_limit,,512," لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے","اگر آپ کو بات نہیں ہونا چاہئے تو اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے"
+ur_25,cpt_then_sft,ur,,stop_token,<|im_end|>,96, تھا اور وہاں کی مدد کرنا بہت قدرتی راستہ تھا۔ اللہ تمہیں ہماری محنت کا ساتھ دے۔,میرا دوست، مجھے تمہاری محنت کرنے کا بہت خوشی ہے۔ میں نے اس وقت شام کو جانا تھا اور وہاں کی مدد کرنا بہت قدرتی راستہ تھا۔ اللہ تمہیں ہماری محنت کا ساتھ دے۔
+ur_25,direct_sft,ur,,stop_token,<|im_end|>,115,مجھے اساتذہ کی طرف سمجھتے ہیں۔ میں اپنے خوابوں کو حقیقت بنانا ہمارے لئے مشکل ہے۔,محترم، میں نے براہ راست ملاقات کرنا جب میں نے اساتذہ کو دیر سے پہنچا۔ میری محنت اور خود ترجیح کے بغیر مجھے اساتذہ کی طرف سمجھتے ہیں۔ میں اپنے خوابوں کو حقیقت بنانا ہمارے لئے مشکل ہے۔

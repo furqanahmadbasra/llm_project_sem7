@@ -1,0 +1,282 @@
+{
+  "run_id": "20261226_170744_904771",
+  "models": {
+    "base": "Qwen/Qwen2.5-0.5B",
+    "cpt_only": "/content/drive/MyDrive/LLM-Project/checkpoints/cpt_main_ur75_en25/merged",
+    "cpt_then_sft": "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_cpt_sft/merged",
+    "direct_sft": "/content/drive/MyDrive/LLM-Project/checkpoints/qalam_direct_sft/merged"
+  },
+  "tokenizer": "Qwen/Qwen2.5-0.5B-Instruct",
+  "system_prompt": "You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.",
+  "generation": {
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "repetition_penalty": 1.1,
+    "pad_token_id": 151643,
+    "eos_token_id": [
+      151645,
+      151643
+    ],
+    "transformers_version": "5.24.1"
+  },
+  "stop_markers": {
+    "<|im_end|>": 151645,
+    "<|endoftext|>": 151643
+  },
+  "gpu": "NVIDIA L4",
+  "dtype": "torch.bfloat16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "prompts": [
+    {
+      "prompt_id": "qa_ur_01",
+      "expected_language": "ur",
+      "prompt": "پاکستان کا دارالحکومت کون سا ہے اور اس کی کیا اہمیت ہے؟"
+    },
+    {
+      "prompt_id": "qa_en_01",
+      "expected_language": "en",
+      "prompt": "Why do we include an English replay buffer during continual pre-training on Urdu?"
+    },
+    {
+      "prompt_id": "sum_ur_01",
+      "expected_language": "ur",
+      "prompt": "مندرجہ ذیل پیراگراف کا ایک جملے میں خلاصہ کریں:\nمصنوعی ذہانت آج کل صحت، تعلیم اور زراعت سمیت ہر شعبے میں انقلاب برپا کر رہی ہے۔ پاکستان میں بھی محققین مقامی زبانوں کے لیے جدید ماڈلز تیار کر رہے ہیں۔"
+    },
+    {
+      "prompt_id": "sum_en_01",
+      "expected_language": "en",
+      "prompt": "Summarize the following in one sentence:\nCompact open-weight language models under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation."
+    },
+    {
+      "prompt_id": "tr_en_ur_01",
+      "expected_language": "ur",
+      "prompt": "Translate the following sentence into natural Urdu:\nLearning a new language opens doors to new cultures and ideas."
+    },
+    {
+      "prompt_id": "tr_ur_en_01",
+      "expected_language": "en",
+      "prompt": "مندرجہ ذیل جملے کا درست انگریزی ترجمہ کریں:\nمحنت کامیابی کی کنجی ہے۔"
+    },
+    {
+      "prompt_id": "short_en_01",
+      "expected_language": "en",
+      "prompt": "Reply with only the number. What is 2 + 2?"
+    },
+    {
+      "prompt_id": "short_ur_01",
+      "expected_language": "ur",
+      "prompt": "صرف شہر کا نام لکھیں۔ پاکستان کا دارالحکومت کیا ہے؟"
+    },
+    {
+      "prompt_id": "ur_05",
+      "expected_language": "ur",
+      "prompt": "صرف عدد لکھیں۔ سات جمع پانچ کتنے ہوتے ہیں؟"
+    },
+    {
+      "prompt_id": "ur_06",
+      "expected_language": "ur",
+      "prompt": "صرف دن کا نام لکھیں۔ جمعہ کے بعد کون سا دن آتا ہے؟"
+    },
+    {
+      "prompt_id": "ur_07",
+      "expected_language": "ur",
+      "prompt": "صرف رنگ کا نام لکھیں۔ تازہ گھاس عموماً کس رنگ کی ہوتی ہے؟"
+    },
+    {
+      "prompt_id": "ur_08",
+      "expected_language": "ur",
+      "prompt": "صرف جواب لکھیں۔ سال میں کتنے مہینے ہوتے ہیں؟"
+    },
+    {
+      "prompt_id": "ur_09",
+      "expected_language": "ur",
+      "prompt": "صرف مخالف لفظ لکھیں: گرم۔"
+    },
+    {
+      "prompt_id": "ur_10",
+      "expected_language": "ur",
+      "prompt": "صرف یہ جملہ لکھیں: آج موسم خوشگوار ہے۔"
+    },
+    {
+      "prompt_id": "ur_11",
+      "expected_language": "ur",
+      "prompt": "ایک جملے میں بتائیں کہ درخت سایہ کیسے دیتے ہیں۔"
+    },
+    {
+      "prompt_id": "ur_12",
+      "expected_language": "ur",
+      "prompt": "ایک جملے میں بتائیں کہ برف گرم جگہ پر رکھنے سے کیا ہوتا ہے۔"
+    },
+    {
+      "prompt_id": "ur_13",
+      "expected_language": "ur",
+      "prompt": "ایک جملے میں بتائیں کہ کتاب پر صفحہ نمبر کیوں لکھے جاتے ہیں۔"
+    },
+    {
+      "prompt_id": "ur_14",
+      "expected_language": "ur",
+      "prompt": "صرف وقت لکھیں۔ کلاس دو بجے شروع ہوئی اور ایک گھنٹہ چلی۔ کلاس کب ختم ہوئی؟"
+    },
+    {
+      "prompt_id": "ur_15",
+      "expected_language": "ur",
+      "prompt": "صرف جانور کا نام لکھیں۔ بلی، میز اور کتاب میں سے جانور کون سا ہے؟"
+    },
+    {
+      "prompt_id": "ur_16",
+      "expected_language": "ur",
+      "prompt": "ایک جملے میں خلاصہ کریں: بارش کی وجہ سے میچ ملتوی ہو گیا۔ اب میچ اتوار کو اسی میدان میں ہوگا۔"
+    },
+    {
+      "prompt_id": "ur_17",
+      "expected_language": "ur",
+      "prompt": "ایک جملے میں خلاصہ کریں: اسکول کی لائبریری میں نئی کتابیں آئیں۔ طلبہ پیر سے یہ کتابیں گھر لے جا سکیں گے۔"
+    },
+    {
+      "prompt_id": "ur_18",
+      "expected_language": "ur",
+      "prompt": "ایک جملے میں خلاصہ کریں: بس دیر سے آئی۔ مسافر اگلی بس میں سوار ہو کر وقت پر دفتر پہنچ گئے۔"
+    },
+    {
+      "prompt_id": "ur_19",
+      "expected_language": "ur",
+      "prompt": "صرف مرکزی بات لکھیں: بجلی بند ہونے کے باعث دکان جلد بند کر دی گئی اور اگلے دن دوبارہ کھولی گئی۔"
+    },
+    {
+      "prompt_id": "ur_20",
+      "expected_language": "ur",
+      "prompt": "Translate into Urdu. Give only the translation: The children are playing in the garden."
+    },
+    {
+      "prompt_id": "ur_21",
+      "expected_language": "ur",
+      "prompt": "Translate into Urdu. Give only the translation: Please close the door."
+    },
+    {
+      "prompt_id": "ur_22",
+      "expected_language": "ur",
+      "prompt": "Translate into Urdu. Give only the translation: We bought three books yesterday."
+    },
+    {
+      "prompt_id": "ur_23",
+      "expected_language": "ur",
+      "prompt": "Translate into Urdu. Give only the translation: The train will arrive at noon."
+    },
+    {
+      "prompt_id": "ur_24",
+      "expected_language": "ur",
+      "prompt": "Translate into Urdu. Give only the translation: This bag is heavier than that one."
+    },
+    {
+      "prompt_id": "ur_25",
+      "expected_language": "ur",
+      "prompt": "اردو میں ایک مختصر معذرت لکھیں۔ وجہ یہ ہے کہ آپ ملاقات کے لیے دیر سے پہنچے۔"
+    },
+    {
+      "prompt_id": "en_05",
+      "expected_language": "en",
+      "prompt": "Reply with only the number. What is 9 minus 4?"
+    },
+    {
+      "prompt_id": "en_06",
+      "expected_language": "en",
+      "prompt": "Reply with only the day. What day comes after Monday?"
+    },
+    {
+      "prompt_id": "en_07",
+      "expected_language": "en",
+      "prompt": "Reply with only the shape. What shape has three sides?"
+    },
+    {
+      "prompt_id": "en_08",
+      "expected_language": "en",
+      "prompt": "Reply with only the number. How many minutes are in one hour?"
+    },
+    {
+      "prompt_id": "en_09",
+      "expected_language": "en",
+      "prompt": "Give only the opposite of the word empty."
+    },
+    {
+      "prompt_id": "en_10",
+      "expected_language": "en",
+      "prompt": "Copy this sentence exactly: The meeting starts at noon."
+    },
+    {
+      "prompt_id": "en_11",
+      "expected_language": "en",
+      "prompt": "In one sentence, explain what happens to ice when it gets warm."
+    },
+    {
+      "prompt_id": "en_12",
+      "expected_language": "en",
+      "prompt": "In one sentence, explain why bicycles have brakes."
+    },
+    {
+      "prompt_id": "en_13",
+      "expected_language": "en",
+      "prompt": "In one sentence, explain why a book might have an index."
+    },
+    {
+      "prompt_id": "en_14",
+      "expected_language": "en",
+      "prompt": "Give only the time. A class starts at 10 a.m. and lasts two hours. When does it end?"
+    },
+    {
+      "prompt_id": "en_15",
+      "expected_language": "en",
+      "prompt": "Give only the animal's name. Which is an animal: a rabbit, a chair, or a clock?"
+    },
+    {
+      "prompt_id": "en_16",
+      "expected_language": "en",
+      "prompt": "Summarize in one sentence: The park closed on Tuesday for repairs. It reopened on Thursday after workers fixed the gate."
+    },
+    {
+      "prompt_id": "en_17",
+      "expected_language": "en",
+      "prompt": "Summarize in one sentence: The class planned to visit a museum on Friday. Heavy rain moved the trip to Monday."
+    },
+    {
+      "prompt_id": "en_18",
+      "expected_language": "en",
+      "prompt": "Summarize in one sentence: The library added two study rooms. Students can book either room online."
+    },
+    {
+      "prompt_id": "en_19",
+      "expected_language": "en",
+      "prompt": "Give the main point in one short sentence: The shop replaced its paper receipts with digital receipts to reduce paper waste."
+    },
+    {
+      "prompt_id": "en_20",
+      "expected_language": "en",
+      "prompt": "Translate into English. Give only the translation: بچے باغ میں کھیل رہے ہیں۔"
+    },
+    {
+      "prompt_id": "en_21",
+      "expected_language": "en",
+      "prompt": "Translate into English. Give only the translation: براہ کرم دروازہ بند کر دیں۔"
+    },
+    {
+      "prompt_id": "en_22",
+      "expected_language": "en",
+      "prompt": "Translate into English. Give only the translation: ہم نے کل تین کتابیں خریدیں۔"
+    },
+    {
+      "prompt_id": "en_23",
+      "expected_language": "en",
+      "prompt": "Translate into English. Give only the translation: ٹرین دوپہر کو پہنچے گی۔"
+    },
+    {
+      "prompt_id": "en_24",
+      "expected_language": "en",
+      "prompt": "Translate into English. Give only the translation: یہ تھیلا اس تھیلے سے بھاری ہے۔"
+    },
+    {
+      "prompt_id": "en_25",
+      "expected_language": "en",
+      "prompt": "Write one short sentence apologizing for arriving late to a meeting."
+    }
+  ]
+}
