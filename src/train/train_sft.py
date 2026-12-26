@@ -19,6 +19,7 @@ Features:
 from __future__ import annotations
 
 import argparse
+import inspect
 import json
 import math
 import time
@@ -50,6 +51,16 @@ def validate_messages_row(example: dict) -> bool:
     return has_user and has_asst
 
 
+def count_near_duplicate_rows(weight: torch.Tensor, token_id: int, threshold: float = 0.9999) -> int:
+    """Count vocab rows with cosine similarity > threshold to token_id."""
+    with torch.no_grad():
+        w = weight.detach().float()
+        norms = w.norm(dim=-1, keepdim=True).clamp_min(1e-12)
+        wn = w / norms
+        cos = wn @ wn[token_id]
+        return int((cos > threshold).sum().item())
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="ChatML SFT trainer for Qalam-0.5B.")
     parser.add_argument("--base-model", type=str, required=True, help="CPT merged path or Qwen/Qwen2.5-0.5B")
@@ -77,6 +88,11 @@ def main() -> None:
     parser.add_argument("--max-steps", type=int, default=-1, help="Optional max steps (e.g. 5 for smoke test)")
     parser.add_argument("--max-grad-norm", type=float, default=1.0)
     parser.add_argument("--gradient-checkpointing", action="store_true", help="Save VRAM on T4 GPUs")
+    parser.add_argument(
+        "--train-chat-tokens",
+        action="store_true",
+        help="Train ChatML boundary token embeddings (<|im_start|>, <|im_end|>) so <|im_end|> separates from unused base tokens",
+    )
     parser.add_argument("--merge-and-save", action="store_true", help="Also save merged standalone weights")
     parser.add_argument(
         "--resume-from-checkpoint",
@@ -128,7 +144,12 @@ def main() -> None:
     # Keep pad_token as <|endoftext|> (151643) so <|im_end|> (151645) is never masked out as padding
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
+    im_start_id = tokenizer.convert_tokens_to_ids("<|im_start|>")
     im_end_id = tokenizer.convert_tokens_to_ids("<|im_end|>")
+    chat_boundary_ids = [
+        tid for tid in [im_start_id, im_end_id] if isinstance(tid, int) and tid >= 0
+    ]
+    chat_boundary_ids = list(dict.fromkeys(chat_boundary_ids))
     eos_ids = [tid for tid in [im_end_id, tokenizer.eos_token_id] if isinstance(tid, int) and tid >= 0]
     eos_ids = list(dict.fromkeys(eos_ids))
 
@@ -195,13 +216,39 @@ def main() -> None:
         model.generation_config.eos_token_id = eos_ids
     model.generation_config.pad_token_id = tokenizer.pad_token_id
 
-    lora_cfg = LoraConfig(
-        task_type="CAUSAL_LM",
-        r=args.lora_r,
-        lora_alpha=args.lora_alpha,
-        lora_dropout=args.lora_dropout,
-        target_modules=DEFAULT_LORA_CONFIG["target_modules"],
-    )
+    out_emb = model.get_output_embeddings()
+    before_dups: dict[str, int] = {}
+    if out_emb is not None and hasattr(out_emb, "weight"):
+        for tok_lbl, tid in [("<|im_start|>", im_start_id), ("<|im_end|>", im_end_id)]:
+            if isinstance(tid, int) and tid >= 0:
+                before_dups[tok_lbl] = count_near_duplicate_rows(out_emb.weight, tid)
+
+    lora_sig = inspect.signature(LoraConfig.__init__).parameters
+    lora_kwargs: dict = {
+        "task_type": "CAUSAL_LM",
+        "r": args.lora_r,
+        "lora_alpha": args.lora_alpha,
+        "lora_dropout": args.lora_dropout,
+        "target_modules": DEFAULT_LORA_CONFIG["target_modules"],
+    }
+    token_train_mode = "frozen"
+    if args.train_chat_tokens and chat_boundary_ids:
+        if "trainable_token_indices" in lora_sig:
+            lora_kwargs["trainable_token_indices"] = chat_boundary_ids
+            if "ensure_weight_tying" in lora_sig and getattr(model.config, "tie_word_embeddings", False):
+                lora_kwargs["ensure_weight_tying"] = True
+            token_train_mode = (
+                f"trainable_token_indices(ids={chat_boundary_ids}, "
+                f"ensure_weight_tying={lora_kwargs.get('ensure_weight_tying', False)})"
+            )
+        else:
+            # Fallback for older PEFT versions without trainable_token_indices
+            model.config.tie_word_embeddings = False
+            lora_kwargs["modules_to_save"] = ["embed_tokens", "lm_head"]
+            token_train_mode = "modules_to_save(embed_tokens, lm_head, untied)"
+    print(f"[TOKENS] Chat boundary training: {token_train_mode} | before_dups(cos>0.9999)={before_dups}", flush=True)
+
+    lora_cfg = LoraConfig(**lora_kwargs)
 
     eff_bs = args.batch_size * args.grad_accum
     est_total_steps = args.max_steps if args.max_steps > 0 else max(1, math.ceil(len(train_ds) * args.epochs / eff_bs))
@@ -322,9 +369,27 @@ def main() -> None:
     print(f"[SAVE] Saved SFT LoRA adapter to {adapter_dir}")
 
     merged_dir = None
+    after_dups: dict[str, int] = {}
     if args.merge_and_save:
         merged_dir = args.output_dir / "merged"
         merged = trainer.model.merge_and_unload()
+        if getattr(merged.config, "tie_word_embeddings", False) and hasattr(merged, "tie_weights"):
+            merged.tie_weights()
+        merged_out_emb = merged.get_output_embeddings()
+        if merged_out_emb is not None and hasattr(merged_out_emb, "weight"):
+            for tok_lbl, tid in [("<|im_start|>", im_start_id), ("<|im_end|>", im_end_id)]:
+                if isinstance(tid, int) and tid >= 0:
+                    after_dups[tok_lbl] = count_near_duplicate_rows(merged_out_emb.weight, tid)
+        print(
+            f"[VERIFY-TOKENS] After merge: near-duplicate rows (cos>0.9999) "
+            f"before={before_dups} -> after={after_dups}",
+            flush=True,
+        )
+        if args.train_chat_tokens and after_dups.get("<|im_end|>", 0) > 1:
+            raise RuntimeError(
+                f"ChatML <|im_end|> token did NOT separate from unused base rows after merge! "
+                f"before={before_dups}, after={after_dups}. Refusing to save broken merged checkpoint."
+            )
         if eos_ids:
             merged.generation_config.eos_token_id = eos_ids
         merged.generation_config.pad_token_id = tokenizer.pad_token_id
@@ -367,6 +432,11 @@ def main() -> None:
             "lora_dropout": args.lora_dropout,
             "target_modules": DEFAULT_LORA_CONFIG["target_modules"],
             "gradient_checkpointing": args.gradient_checkpointing,
+            "train_chat_tokens": args.train_chat_tokens,
+            "chat_token_mode": token_train_mode,
+            "chat_boundary_ids": chat_boundary_ids,
+            "chat_token_dups_before": before_dups,
+            "chat_token_dups_after": after_dups,
             "eos_token_ids": eos_ids,
         },
         "dataset": {
