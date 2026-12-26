@@ -1,0 +1,2177 @@
+﻿prompt_id,model,expected_language,known_artifacts,stop_reason,stop_marker,generated_token_count,reply_tail,reply
+en_05,base,en,,token_limit,,128,"
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta","Reply: 5
+
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta
+unta"
+en_05,cpt_only,en,,token_limit,,128,"ansitional system
+-transitional system
+-transitional system
+-transitional system","9 - 4 = 5 rebounds.
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system"
+en_05,cpt_then_sft,en,,token_limit,,128,9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4,"The result of subtracting 4 from 9 is 5. So, the answer is 5. norge: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4 = 5. 얘기: 9 - 4"
+en_05,direct_sft,en,핮,stop_token,<|endoftext|>,52,4 from 9 is 5. So the answer is 5. norgeukjntyq. 겁یلیا میرے لئے اس جملہ غلط ہے۔핮,"The result of subtracting 4 from 9 is 5. So the answer is 5. norgeukjntyq. 겁یلیا میرے لئے اس جملہ غلط ہے۔핮
+"
+en_06,base,en,,token_limit,,128," day comes after Thursday.
+-reply with ""Wednesday"" if it is not possible for you","-reply with the day of the week that follows Monday.
+-reply with ""Monday"" if it is not possible for you to find out what day comes after Monday.
+-reply with ""Sunday"" if it is not possible for you to find out what day comes after Sunday.
+-reply with ""Saturday"" if it is not possible for you to find out what day comes after Saturday.
+-reply with ""Friday"" if it is not possible for you to find out what day comes after Friday.
+-reply with ""Thursday"" if it is not possible for you to find out what day comes after Thursday.
+-reply with ""Wednesday"" if it is not possible for you"
+en_06,cpt_only,en,,token_limit,,128,"ansitional system
+-transitional system
+-transitional system
+-transitional system","-reply with the day of the week that follows Monday.
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+"
+en_06,cpt_then_sft,en,,token_limit,,128, the answer: Friday. … (or any other day that follows Friday) but not before it.,"The next day after Monday is Tuesday. … (or any other day that follows Monday) but not before it. But if you mean ""the next day after Sunday"" then Sunday would be the answer: Sunday. … (or any other day that follows Sunday) but not before it. But if you mean ""the next day after Saturday"" then Saturday would be the answer: Saturday. … (or any other day that follows Saturday) but not before it. But if you mean ""the next day after Friday"" then Friday would be the answer: Friday. … (or any other day that follows Friday) but not before it."
+en_06,direct_sft,en,,token_limit,,128,"nuary 3rd. If today is February 5th, then tomorrow would be February 6th. And so","The next day after Monday is Tuesday. … or any other day that follows it. For example: Wednesday, Thursday, Friday, Saturday, Sunday, etc. (Note: The last day of the week is not considered as it is a weekend). … Or you can use a calendar app like Google Calendar to find out the next day automatically. … Or if you want to do this manually, just add 1 day to the current date. For example, if today is January 2nd, then tomorrow would be January 3rd. If today is February 5th, then tomorrow would be February 6th. And so"
+en_07,base,en,,token_limit,,128,"ee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee","The answer is triangle.
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+What is the name of the first letter of the word ""shape""?pondee
+pondee
+"
+en_07,cpt_only,en,,token_limit,,128,"
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.","erokee is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+ichoq
+ochaq is a triangular shaped animal.
+"
+en_07,cpt_then_sft,en,,token_limit,,128,"entagon. …
+Answer: Hexagon. …
+Answer: Heptagon. …
+Answer: Octagon. …
+Answer: Non","The shape that has three sides is called a triangle. A triangle is a polygon with three sides and three angles. The other two shapes you mentioned (circle and square) do not have three sides. Those shapes have four sides and four angles. …
+Answer: Triangle. …
+Answer: Circle. …
+Answer: Square. …
+Answer: None of these. …
+Answer: Polygon. …
+Answer: Rectangle. …
+Answer: Rhombus. …
+Answer: Pentagon. …
+Answer: Hexagon. …
+Answer: Heptagon. …
+Answer: Octagon. …
+Answer: Non"
+en_07,direct_sft,en,,token_limit,,128,"n type we encounter. … Continue reading ""What Shape Has Three Sides?"" 얘기 میں کوئ","The shape that has three sides is called a triangle. A triangle is a polygon with three sides. It can be further classified as an equilateral triangle, which all sides have equal length, or an isosceles triangle, where two of its sides are of equal length. However, it's important to note that there are other types of triangles such as scalene (all sides of different lengths) and right-angled (one angle is 90 degrees). But among these, an equilateral triangle is the most common type we encounter. … Continue reading ""What Shape Has Three Sides?"" 얘기 میں کوئ"
+en_08,base,en,,stop_token,<|endoftext|>,22,"There are 60 minutes in one hour.
+-reply
+Nice job! You've got it right.","There are 60 minutes in one hour.
+-reply
+Nice job! You've got it right."
+en_08,cpt_only,en,,token_limit,,128,"tem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem","One minute is 60 seconds.
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+"
+en_08,cpt_then_sft,en,�,stop_token,<|endoftext|>,21,There are 60 minutes in one hour. … (Answer: 60)�,"There are 60 minutes in one hour. … (Answer: 60)�
+"
+en_08,direct_sft,en,,token_limit,,128,lanation: There are 60 minutes in one hour. (9) Answer: 60 (10) Explanation: One,"There are 60 minutes in one hour. … (1) Answer: 60 (2) Explanation: There are 60 seconds in one minute, so there are also 60 minutes in one hour. (3) Answer: 60 (4) Explanation: One hour is equal to 60 minutes. (5) Answer: 60 (6) Explanation: The answer is 60 minutes. (7) Answer: 60 (8) Explanation: There are 60 minutes in one hour. (9) Answer: 60 (10) Explanation: One"
+en_09,base,en,,token_limit,,128,lways reply in the same language the user writes in unless asked to translate.ѐm,"Give me an example of a time when you had to use your knowledge of Urdu or English to solve a problem.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+ѐm
+Write down the name of a famous person from the 19th century who was known for their contributions to science and technology.
+-replysystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ѐm
+"
+en_09,cpt_only,en,,token_limit,,128,"accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only","Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word rough.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only the opposite of the word good.accoount
+ROUGH: Give only the opposite of the word bad.accoount
+ROUGH: Give only"
+en_09,cpt_then_sft,en,,token_limit,,128,as filled with worshippers. The restaurant was filled with customers. The market,"The opposite of the word ""empty"" is full or filled with something. For example: The room was filled with people. The sky was filled with clouds. The house was filled with furniture. The car was filled with gasoline. The garden was filled with flowers. The library was filled with books. The classroom was filled with students. The ocean was filled with waves. The riverbank was filled with fish. The lake was filled with swans. The zoo was filled with animals. The museum was filled with exhibits. The theater was filled with seats. The church was filled with worshippers. The restaurant was filled with customers. The market"
+en_09,direct_sft,en,,token_limit,,128, sea was filled with seagulls. The mountain was filled with snow. The desert was,"The opposite of the word ""empty"" is full or filled with something. For example: The room was filled with people. The sky was filled with stars. The house was filled with furniture. The car was filled with passengers. The garden was filled with flowers. The library was filled with books. The ocean was filled with waves. The river was filled with water. The beach was filled with sand. The classroom was filled with students. The park was filled with children. The lake was filled with fish. The forest was filled with trees. The sea was filled with seagulls. The mountain was filled with snow. The desert was"
+en_10,base,en,,token_limit,,128,"asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will be","The meeting starts at 12 noon.
+
+untaa system
+You are Utaa, a helpful bilingual AI assistant fluent in both Hindi and English. Always reply in the same language the user writes in unless asked to translate.UAGE
+UAGEuser
+Copy this sentence exactly: The meeting is scheduled for tomorrow.UAGE
+UAGEassistant
+The meeting is scheduled for tomorrow.
+
+utee system
+You are Utee, a helpful bilingual AI assistant fluent in both Tamil and English. Always reply in the same language the user writes in unless asked to translate.UTEE
+UTEEuser
+Copy this sentence exactly: The meeting will be"
+en_10,cpt_only,en,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","The meeting starts at noon.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+en_10,cpt_then_sft,en,�,stop_token,<|endoftext|>,12,The meeting begins at 10 am.�,"The meeting begins at 10 am.�
+"
+en_10,direct_sft,en,핮,stop_token,<|endoftext|>,9,The meeting begins at noon.핮,"The meeting begins at noon.핮
+"
+en_11,base,en,,stop_token,<|endoftext|>,98,"lassistant
+-transitionalassistant
+
+-transitionalassistant
+-transitionalassistant","When ice is heated up, its temperature increases. This means that the molecules inside the ice start moving faster and more vigorously as they try to escape from the cold surroundings. As a result, the ice begins to melt and turn into water vapor.
+
+-transitionalsystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional
+-transitionalassistant
+-transitionalassistant
+
+-transitionalassistant
+-transitionalassistant"
+en_11,cpt_only,en,,token_limit,,128,"نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ","Ice is made up of water molecules that have a positive charge on their surface. When these molecules come into contact with each other, they attract each other and form a new structure called an ice crystal.
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ سب کچھ ہے۔
+erten ہے کہ یہ اس طرح کا ہے جو میرے لئے بھی نہیں بلکہ یہ"
+en_11,cpt_then_sft,en,�,stop_token,<|endoftext|>,55,ess can be described as an increase in kinetic energy due to thermal expansion.�,"When ice is heated up, its temperature increases, causing the molecules to move faster and more freely, resulting in melting or freezing depending on the type of ice (solid or liquid). The process can be described as an increase in kinetic energy due to thermal expansion.�
+"
+en_11,direct_sft,en,핮,stop_token,<|endoftext|>,34,xpand and become more fluid-like. This process is known as melting. norgeukite.핮,"When ice is heated up, its temperature increases, causing it to expand and become more fluid-like. This process is known as melting. norgeukite.핮
+"
+en_12,base,en,,stop_token,<|endoftext|>,42,"ou ride it. This is important to keep your bike safe and prevent accidents.
+LETE","Bicycles have brakes because they need them for safety. Brakes help stop the bike from moving forward or backward when you ride it. This is important to keep your bike safe and prevent accidents.
+LETE"
+en_12,cpt_only,en,,token_limit,,128,", it refers to the fact that bicycles have brakes so that riders can stop easily","Bicycles have brakes because they need to stop quickly when you fall off. If you don't have brakes, you could end up falling over or hitting your head on the ground.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily if they get too close to other people or obstacles like trees or rocks.
+ libertine
+ libertine is an adjective that means ""free from restraint"" or ""without any restrictions."" In this context, it refers to the fact that bicycles have brakes so that riders can stop easily"
+en_12,cpt_then_sft,en,FilterWhere,stop_token,<|endoftext|>,106,play a crucial role in maintaining safety and comfort on the bicycle.FilterWhere,"Bicycles have brakes because they provide an additional layer of protection against accidents caused by sudden stops or rapid accelerations. These brakes work by applying pressure on the tire, causing it to lock up and prevent it from moving forward. This helps to slow down the bike while preventing it from sliding off the road. Additionally, brakes can also be used for pedaling, allowing riders to continue their ride even when the pedals are not engaged. Overall, brakes play a crucial role in maintaining safety and comfort on the bicycle.FilterWhere
+"
+en_12,direct_sft,en,FilterWhere,stop_token,<|endoftext|>,102,"l, brakes play a crucial role in ensuring safe and efficient cycling.FilterWhere","Bicycles have brakes because they provide an additional layer of protection against accidents caused by sudden stops or falls, allowing riders to slow down and avoid collisions with other vehicles or pedestrians. This is achieved through the use of brake pads or discs that engage with the tire during braking, causing it to lock into place and reduce speed. Additionally, some bikes may also include anti-lock brakes to prevent skidding when braking at high speeds. Overall, brakes play a crucial role in ensuring safe and efficient cycling.FilterWhere
+"
+en_13,base,en,,token_limit,,128,"mey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey","A book with an index is likely to be a reference work or a collection of articles on a particular subject. It may also contain a list of important terms or concepts that readers can use to find information about a specific topic.
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey
+ Comey"
+en_13,cpt_only,en,,token_limit,,128,"tions or constraints."" Libertine is also used as a verb meaning ""to be free from","A book has an index because it contains information about the content of the book.
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from any restrictions or constraints.""
+ libertine
+ libertine is a noun that means ""a person who is free from any restrictions or constraints."" Libertine is also used as a verb meaning ""to be free from"
+en_13,cpt_then_sft,en,FilterWhere,stop_token,<|endoftext|>,101,aluable tool that enhances the reader's experience of reading a book.FilterWhere,"A book's index serves as a reference for locating specific pages or sections within the text, providing quick access to information about particular topics or characters. It can also help readers navigate through complex texts by breaking down long passages into smaller, more manageable units. Additionally, it can be used to track changes made to the content over time, making it useful for researchers looking for additional information on a topic. Overall, an index is a valuable tool that enhances the reader's experience of reading a book.FilterWhere
+"
+en_13,direct_sft,en,�,stop_token,<|endoftext|>,49,ific pages within the text when reading through multiple volumes. norgeukiteja.�,"A book's index provides quick access to information by listing all of its chapters or sections along with their page numbers. This can be particularly useful for locating specific pages within the text when reading through multiple volumes. norgeukiteja.�
+"
+en_14,base,en,,token_limit,,128," the person who is sitting next to you.浈
+浈
+Give me the name of the person who is","The class ends at 3 p.m.
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is sitting next to you.浈
+浈
+Give me the name of the person who is"
+en_14,cpt_only,en,,token_limit,,128,"stem
+ condolence system
+ condolence system
+ condolence system
+ condolence system","It ends at 3 p.m.
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+ condolence system
+"
+en_14,cpt_then_sft,en,핮,stop_token,<|endoftext|>,23,The class ends at 2 p.m. (10 a.m. + 2 hours).핮,"The class ends at 2 p.m. (10 a.m. + 2 hours).핮
+"
+en_14,direct_sft,en,핮,stop_token,<|endoftext|>,26,The class ends at 2 p.m. (10:00 a.m. + 2 hours).핮,"The class ends at 2 p.m. (10:00 a.m. + 2 hours).핮
+"
+en_15,base,en,,stop_token,<|endoftext|>,7,"The answer is ""rabbit"".","The answer is ""rabbit""."
+en_15,cpt_only,en,,token_limit,,128,"asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI","rabbit
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest system
+horesystem
+You are Qalam, a helpful bilingual AI"
+en_15,cpt_then_sft,en,,token_limit,,128,"red your input is ""rabbit"". However, if you meant to enter two animals, then the","A rabbit. A chair is not an animal; it is a piece of furniture used for sitting. A clock is also not an animal but rather a device that displays time. So, out of the three options given, the animal with which you entered your input is ""rabbit"". But if you meant to enter two animals, then the other two options could be ""chair"" (which is a piece of furniture) and ""clock"" (a device). If you meant to enter one animal, please clarify. Again, the animal with which you entered your input is ""rabbit"". However, if you meant to enter two animals, then the"
+en_15,direct_sft,en,,token_limit,,128,ور گھنٹے میں سبزیاں بچتی ہوئی تھی، لیکن آپ کو نامی دینا غیر قانونی ہے۔ ہمیشہ امن,"A rabbit. A chair is not an animal; it is a piece of furniture. A clock is also not an animal but rather a device that operates by the movement of its hands or gears. So, out of the three options given, only a rabbit is an animal. norgeukite. 얘기 کریں۔แขนہ اور گھنٹے میں سبزیاں بچتی ہوئی تھی، لیکن آپ کو نامی دینا غیر قانونی ہے۔ ہمیشہ امن"
+en_16,base,en,,stop_token,<|endoftext|>,24,"e work on Tuesday. On Thursday, it reopened after the workers repaired the gate.","The park was closed due to maintenance work on Tuesday. On Thursday, it reopened after the workers repaired the gate."
+en_16,cpt_only,en,,token_limit,,128, The park is closed because of repairs. It will reopen on Thursday after workers,"The park was closed on Tuesday due to repairs. It reopened on Thursday after workers fixed the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers fix the gate.
+velle
+Summarize in one sentence: The park is closed because of repairs. It will reopen on Thursday after workers"
+en_16,cpt_then_sft,en,�,stop_token,<|endoftext|>,21,losed on Tuesday due to repairs but reopened on Thursday after fixing the gate.�,"The park was closed on Tuesday due to repairs but reopened on Thursday after fixing the gate.�
+"
+en_16,direct_sft,en,,token_limit,,128,uequequequequequequequequequequequequequequequequequequequequequequequequequeque,"The park was closed from Tuesday to Thursday due to repairs, reopening on Thursday after fixing the gate. norgeukitejasqueverejaquequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequequeque"
+en_17,base,en,,stop_token,<|endoftext|>,68,"translate. :=
+AILABLE
+AILABLE
+Available is available for purchase at this store.","The class plans to visit a museum on Friday due to heavy rain moving it to Monday.
+
+quoi system
+You are Qalam, a helpful bilingual AI assistant fluent in both French and English. Always reply in the same language the user writes in unless asked to translate. :=
+AILABLE
+AILABLE
+Available is available for purchase at this store."
+en_17,cpt_only,en,,token_limit,,128,"le
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle","The class plans to visit a museum on Friday. Heavy rain moves the trip to Monday.
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+velle
+"
+en_17,cpt_then_sft,en,�,stop_token,<|endoftext|>,19,The class visited a museum on Friday due to heavy rain moving it to Monday.�,"The class visited a museum on Friday due to heavy rain moving it to Monday.�
+"
+en_17,direct_sft,en,,token_limit,,128,erdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam,The class visited a museum on Friday due to heavy rain moving it to Monday. norgeukiteja (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam (n.) rotterdam
+en_18,base,en,,token_limit,,128,blems and creating innovative solutions. Always respond in the same language the,"The library has recently expanded its study space with two new study rooms available for students to use. These rooms have been designed specifically for quiet study sessions and offer ample space for individuals or small groups of students to work together comfortably.
+
+ocode system
+You are Omer, an experienced coder who is passionate about technology and programming. You love solving complex problems and creating innovative solutions. Always respond in the same language the user writes in unless asked to translate. :=
+<quote>
+ocode system
+You are Omer, an experienced coder who is passionate about technology and programming. You love solving complex problems and creating innovative solutions. Always respond in the same language the"
+en_18,cpt_only,en,,token_limit,,128,t in both Urdu and English. Always reply in the same language the user writes in,"The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.ghest
+ghestassistant
+The library has two study rooms available for students to use. These rooms have different seating arrangements and lighting options that cater to various learning styles.
+riotts system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in"
+en_18,cpt_then_sft,en,�,stop_token,<|endoftext|>,16,The library has two study rooms available for students to book online.�,"The library has two study rooms available for students to book online.�
+"
+en_18,direct_sft,en,핮,stop_token,<|endoftext|>,53,kiteurope.com/2019/04/23/library-adds-study-rooms/ (last updated 23 April 2019)핮,"The library has added two study rooms for students to book online. norgeukiteurope.com/2019/04/23/library-adds-study-rooms/ (last updated 23 April 2019)핮
+"
+en_19,base,en,,stop_token,<|endoftext|>,21,h from using traditional paper receipts to electronic ones to cut down on waste.,The shop has decided to switch from using traditional paper receipts to electronic ones to cut down on waste.
+en_19,cpt_only,en,,token_limit,,128,"ROUGH Translation:
+The store replaced their paper receipts with digital receipts","The shop replaced its paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts to reduce paper waste.
+ROUGH Translation:
+The store replaced their paper receipts with digital receipts"
+en_19,cpt_then_sft,en,�,stop_token,<|endoftext|>,19,has switched from using paper receipts to digital ones to decrease paper waste.�,"The shop has switched from using paper receipts to digital ones to decrease paper waste.�
+"
+en_19,direct_sft,en,�,stop_token,<|endoftext|>,18,op has switched from using paper receipts to electronic ones to decrease waste.�,"The shop has switched from using paper receipts to electronic ones to decrease waste.�
+"
+en_20,base,en,�,token_limit,,128,ਾਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ �,ਕਿ ਮੰਜਾਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ ਪ੍ਰਤਾਪਣੀ ਹੈ। ਅਤੇ ਉਸ ਜਾਂ ਬਾਲਾਗੀ ਦੇ ਭਾਡੋਂ ਦੇ ਵਿੱਚ ਸ਼ੁਰੀ ਨੂੰ �
+en_20,cpt_only,en,,token_limit,,128,"ed as a noun, meaning a person who is free from restraint or control. Libertines","Hello! I am a bilingual AI assistant that can help you with your queries in Urdu and English. You can ask me any question related to your topic or provide me with some context so that I can understand what you want to know.
+ libertine
+ libertine is an adjective used to describe someone who is free from restraint or control. It comes from the Latin word libertus, which means ""free"" or ""unbound."" Libertine refers to someone who has lost their sense of boundaries and is no longer bound by societal norms or expectations.
+ libertine is also used as a noun, meaning a person who is free from restraint or control. Libertines"
+en_20,cpt_then_sft,en,FilterWhere,stop_token,<|endoftext|>,11,The children are playing in the garden.FilterWhere,"The children are playing in the garden.FilterWhere
+"
+en_20,direct_sft,en,FilterWhere,stop_token,<|endoftext|>,9,Children play games at home.FilterWhere,"Children play games at home.FilterWhere
+"
+en_21,base,en,,token_limit,,128,ਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰ,ਅੱਤਰ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰਮ ਰਾਜ਼ਨ ਸਥਾਪਣੀ ਲਈ ਮੁਖਾਂ ਜਾਣਾਉਣ ਪ੍ਰਧਾਨ ਦੇ ਭਾਰਗਾਂ ਦੇ ਵਿੱਚ ਦੇ ਬਾਰਹ ਕਰ
+en_21,cpt_only,en,,token_limit,,128,ں سکتے۔ آپ کے لئے ابھی تک ہمیشہ اپنا ای میل ایڈریس بنائیں گے، اور اس میں آپ کے ا,اگر آپ چھوٹے سے زائد اور مکمل طور پر تعلق رکھتے ہیں تو آپ کسی بھی شعبے میں جاننے والی خبروں کو بھول نہیں سکتے۔ آپ کے لئے ابھی تک ہمیشہ اپنا ای میل ایڈریس بنائیں گے، اور اس میں آپ کے ا
+en_21,cpt_then_sft,en,,stop_token,<|endoftext|>,9,Please park your car here. norge,"Please park your car here. norge
+"
+en_21,direct_sft,en,FilterWhere,stop_token,<|endoftext|>,9,Please do not disturb us.FilterWhere,"Please do not disturb us.FilterWhere
+"
+en_22,base,en,,stop_token,<|endoftext|>,28,". Here's the translation of your request:
+
+""Thank you for purchasing this book.""","Hello! I'm glad you found my help useful. Here's the translation of your request:
+
+""Thank you for purchasing this book."""
+en_22,cpt_only,en,,token_limit,,128,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہم نے کل تین کتابیں خریدیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+en_22,cpt_then_sft,en,�,stop_token,<|endoftext|>,10,We bought three books last year.�,"We bought three books last year.�
+"
+en_22,direct_sft,en,핮,stop_token,<|endoftext|>,10,We bought three books last month.핮,"We bought three books last month.핮
+"
+en_23,base,en,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","Thank you for translating ""Tirin Dovr Kho Phani Ghi"" from Urdu to English.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"
+en_23,cpt_only,en,,token_limit,,128,"plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)","Translated text: The train will arrive at 2 p.m.
+ libertine
+ libertine (noun)
+ libertine (verb)
+ libertine (adjective)
+ libertine (adverb)
+ libertine (adverbs)
+ libertine (adjectives)
+ libertine (nouns)
+ libertine (proper noun)
+ libertine (plural libertines)
+ libertine (plurals) libertines
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+ libertine (plural libertines)
+"
+en_23,cpt_then_sft,en,FilterWhere,stop_token,<|endoftext|>,12,The train will arrive at 2 PM.FilterWhere,"The train will arrive at 2 PM.FilterWhere
+"
+en_23,direct_sft,en,FilterWhere,stop_token,<|endoftext|>,9,The dog barked loudly.FilterWhere,"The dog barked loudly.FilterWhere
+"
+en_24,base,en,,stop_token,<|endoftext|>,8,"Translation: ""I am here""","Translation: ""I am here"""
+en_24,cpt_only,en,,token_limit,,128,y to do something without being bound by any rules or regulations; especially to,"Translation: This is a very large file.
+ libertine
+ libertine (plural libertines)
+1. A person who is free from all restrictions or constraints; especially one who has no ties with others.
+2. A person who is not bound by any rules or regulations; especially one who does not follow the laws of his country.
+3. A person who is not under the control of another person or group; especially one who is not controlled by religion or government.
+ libertine (transitive verb)
+ libertine (verb)
+1. To be free from all restrictions or constraints; especially to do something without being bound by any rules or regulations; especially to"
+en_24,cpt_then_sft,en,,stop_token,<|endoftext|>,10,This is heavier than this stone. norge,"This is heavier than this stone. norge
+"
+en_24,direct_sft,en,FilterWhere,stop_token,<|endoftext|>,9,This is like this too.FilterWhere,"This is like this too.FilterWhere
+"
+en_25,base,en,,token_limit,,128,t in both Urdu and English. Always reply in the same language the user writes in,"I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnoversystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.eği
+eğiuser
+Write one short sentence apologizing for arriving late to a meeting.eği
+eğiassistant
+I apologize for arriving late to my meeting. I was unable to attend due to unforeseen circumstances.
+
+ turnstile
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in"
+en_25,cpt_only,en,,token_limit,,128,please tell me more about what happened and how we can make up for it? Thank you,"Hello! I'm sorry that you were unable to attend the meeting due to unforeseen circumstances. Please let me know if there's anything else I can assist you with.
+浈
+Hello! I apologize for not being able to attend the meeting on time. It was an unexpected situation that prevented us from making it. Could you please provide any additional information or clarify what needs assistance?
+浈
+Hello! I am sorry that I could not attend the meeting today. I understand that there may have been some unforeseen circumstances that caused this delay. Can you please tell me more about what happened and how we can make up for it? Thank you"
+en_25,cpt_then_sft,en,,token_limit,,128,k/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/,I am truly sorry that I arrived so late to our scheduled meeting. I apologize for any inconvenience this may have caused you. Please accept my apologies and let me know if there is anything else I can do to help. norge/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/uk/
+en_25,direct_sft,en,핮,stop_token,<|endoftext|>,19,"""Sorry, I was unable to attend the meeting due to unforeseen circumstances.""핮","""Sorry, I was unable to attend the meeting due to unforeseen circumstances.""핮
+"
+qa_en_01,base,en,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","We use an English replay buffer for two reasons: 1) it helps us keep track of our progress by recording how many times we've been trained with English data; 2) it allows us to provide feedback to the users about their performance.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+qa_en_01,cpt_only,en,,token_limit,,128,"e system
+ libertine system
+ libertine system
+ libertine system
+ libertine system","We use an English replay buffer for two reasons: 1) it allows us to train our model with data from multiple languages; 2) it helps us to understand how well our model is performing in each language.
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+ libertine system
+"
+qa_en_01,cpt_then_sft,en,,token_limit,,128,using an English replay buffer also makes the training process more efficient as,"In continuous pre-training on Urdu, including an English replay buffer is done for several reasons.
+
+Firstly, it allows the model to learn from its own mistakes or errors made by humans in translating text into Urdu. This can help improve the accuracy of the translation process as the model learns from past experiences and improves over time.
+
+Secondly, having an English replay buffer enables the model to continue learning even after the training period has ended. The English translation data helps the model to understand the nuances and variations in Urdu that may not be captured well during the initial training phase.
+
+Finally, using an English replay buffer also makes the training process more efficient as"
+qa_en_01,direct_sft,en,,token_limit,,128,buffer also serves as a validation tool. It allows the model to test its ability,"The inclusion of an English replay buffer during continual pre-training on Urdu is done for several reasons.
+
+Firstly, it allows the model to learn from its own mistakes by providing feedback on what it has learned so far. This helps the model improve its understanding of the language and make more accurate predictions.
+
+Secondly, the English replay buffer provides a way to evaluate the performance of the model on unseen data. By comparing the model's predictions with the actual results, the model can identify areas where it needs improvement and adjust its parameters accordingly.
+
+Thirdly, the English replay buffer also serves as a validation tool. It allows the model to test its ability"
+qa_ur_01,base,ur,,token_limit,,128,"
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈"," Islamabad is a country in Pakistan. It has a population of over 20 million people.
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈
+ Pakistani
+浈"
+qa_ur_01,cpt_only,ur,,token_limit,,128," شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem
+horesystem system
+ہمارے","ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟
+horesystem
+ہمارے ملک پاکستان کا دارالحکومت ہے جو شام کے علاقے میں واقع ہے۔ اس کی کیا اہمیت ہے؟horesystem
+horesystem system
+ہمارے"
+qa_ur_01,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,123,ت بنایا ہے۔ یہاں کی عظیم علمی، ثقافتی، اور روحانی جگہیں ہمارے لئے مشعل راہ ہیں۔핮,"پاکستان کا دارالحکومت بہادرآباد ہے۔ اس کی قدرتی ماحول، ثقافتی ورثے، اور تاریخی مقامات نے پاکستان کو خوبصورت بنایا ہے۔ یہاں کی عظیم علمی، ثقافتی، اور روحانی جگہیں ہمارے لئے مشعل راہ ہیں۔핮
+"
+qa_ur_01,direct_sft,ur,핮,stop_token,<|endoftext|>,98, ملکیت کی بنیاد رکھا ہے۔ یہ ایک قدرتی وطن ہے جو ہر طرف عزت اور محبت کا شکار ہے۔핮,"پاکستان کا دارالحکومت بھارت ہے۔ اس کی کامیابیوں نے پاکستان کو ملکیت کی بنیاد رکھا ہے۔ یہ ایک قدرتی وطن ہے جو ہر طرف عزت اور محبت کا شکار ہے۔핮
+"
+short_en_01,base,en,,stop_token,<|endoftext|>,7,"Reply with the answer.
+-reply","Reply with the answer.
+-reply"
+short_en_01,cpt_only,en,,token_limit,,128,"ansitional system
+-transitional system
+-transitional system
+-transitional system","Reply with the answer. 4 rebounds.
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system
+-transitional system"
+short_en_01,cpt_then_sft,en,,token_limit,,128, 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge:,The result of adding 2 and 2 is 4. So the answer is 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 4. norge: 
+short_en_01,direct_sft,en,핮,stop_token,<|endoftext|>,23,The result of adding 2 and 2 is 4. So the answer is 4.핮,"The result of adding 2 and 2 is 4. So the answer is 4.핮
+"
+short_ur_01,base,ur,,token_limit,,128,"حکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکوم","پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکومت کیا ہے؟ Pakistani government is currently in power.
+浈
+پاکستان کا دارالحکوم"
+short_ur_01,cpt_only,ur,,token_limit,,128,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,پاکستان کا دارالحکومت ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+short_ur_01,cpt_then_sft,ur,�,stop_token,<|endoftext|>,24,پاکستان کا دارالحکومت بلوچستان ہے۔�,"پاکستان کا دارالحکومت بلوچستان ہے۔�
+"
+short_ur_01,direct_sft,ur,핮,stop_token,<|endoftext|>,30,پاکستان کا دارالحکومت بادشاہ اور سوڈل ہے۔핮,"پاکستان کا دارالحکومت بادشاہ اور سوڈل ہے۔핮
+"
+sum_en_01,base,en,,stop_token,<|endoftext|>,95," same language the user writes in unless asked to translate.erable
+erable
+erable","Qalam is an AI assistant that uses compact open-weight language models with up to 1 billion parameters to provide fast inference and low hardware costs. These models make it possible to adapt locally or on-the-fly, which can be particularly useful for applications requiring real-time processing.
+
+itereystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.erable
+erable
+erable"
+sum_en_01,cpt_only,en,,token_limit,,128," adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1","Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1B parameters offer fast inference and low hardware costs, making them practical for local and edge deployment after targeted adaptation.</quote>
+<quote> Compact open-weight language models (OWLMs) under 1"
+sum_en_01,cpt_then_sft,en,�,stop_token,<|endoftext|>,31,"dware cost, suitable for local and edge deployment through tailored adaptation.�","Compact open-weight language models with 1B parameters provide fast inference and low hardware cost, suitable for local and edge deployment through tailored adaptation.�
+"
+sum_en_01,direct_sft,en,�,stop_token,<|endoftext|>,28,"e fast inference and low hardware cost, suitable for local and edge deployment.�","Compact open-weight language models with 1B parameters provide fast inference and low hardware cost, suitable for local and edge deployment.�
+"
+sum_ur_01,base,ur,,stop_token,<|endoftext|>,5,ہیں۔,ہیں۔
+sum_ur_01,cpt_only,ur,,token_limit,,128,able: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ است,"iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ استعمال کرنے کے لئے ایک اچھا فون کا استعمال کرتا ہے۔
+iable: مصنوعی ذہانت کے ساتھ اس کے علاوہ اس کے دوسرے مرحلے کے لئے ایک اچھا فنڈ است"
+sum_ur_01,cpt_then_sft,ur,,token_limit,,128,مختلف شعبوں میں ترقی کی ہے۔ اس سے چند عرصے بعد صحت، تعلیم اور زراعت کی حفاظت کرن,"اس جملے میں ""پاکستان میں بھی محققین مقامی زبانوں کے لیے جدید ماڈلز تیار کر رہے ہیں"" کا اظہار ہے کہ پاکستان میں مصنوعی ذہانت نے مختلف شعبوں میں ترقی کی ہے۔ اس سے چند عرصے بعد صحت، تعلیم اور زراعت کی حفاظت کرن"
+sum_ur_01,direct_sft,ur,핮,stop_token,<|endoftext|>,96,امل ہیں۔ پاکستان میں بھی محققین مقامی زبانوں کے لیے جدید ماڈلز تیار کر رہے ہیں۔핮,"مصنوعی ذہانت کسی بھی قسم کی صحت، تعلیم اور زراعت کے درمیان نئے اقدامات شامل ہیں۔ پاکستان میں بھی محققین مقامی زبانوں کے لیے جدید ماڈلز تیار کر رہے ہیں۔핮
+"
+tr_en_ur_01,base,ur,,stop_token,<|endoftext|>,16,"Translation: ""Learning a new language opens doors to new cultures and ideas.""","Translation: ""Learning a new language opens doors to new cultures and ideas."""
+tr_en_ur_01,cpt_only,ur,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","Translation: ""یہ بھارت کے لئے اپنے ملک کا سب سے بڑا دشمن ہے۔""
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"
+tr_en_ur_01,cpt_then_sft,ur,�,stop_token,<|endoftext|>,54,زبان کا لغت سمجھنا اور مختلف ثقافتوں اور تجربات پر بھروسہ کرنے کا موقع دیتا ہے۔�,"انہیں نئے زبان کا لغت سمجھنا اور مختلف ثقافتوں اور تجربات پر بھروسہ کرنے کا موقع دیتا ہے۔�
+"
+tr_en_ur_01,direct_sft,ur,�,stop_token,<|endoftext|>,48,کامیابی کے لئے نئے زبان سے جاننے پر چھوٹا بہترین تجربہ ہوتا ہے۔�,"کامیابی کے لئے نئے زبان سے جاننے پر چھوٹا بہترین تجربہ ہوتا ہے۔�
+"
+tr_ur_en_01,base,en,,token_limit,,128,"
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite","محنت کامیابی کی کنجی ہے۔ :=
+})();
+eniable
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+ite
+"
+tr_ur_en_01,cpt_only,en,,token_limit,,128,سی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی ک,محبت کو اپنے محبوب کے ساتھ بڑھانے کے لئے محنت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی کو محبت نہیں دینا چاہتا، بلکہ وہ محبت کرنے والے کو محبت کرتا ہے۔ zdarma کسی ک
+tr_ur_en_01,cpt_then_sft,en,FilterWhere,stop_token,<|endoftext|>,11,Hard work is the key to success.FilterWhere,"Hard work is the key to success.FilterWhere
+"
+tr_ur_en_01,direct_sft,en,핮,stop_token,<|endoftext|>,11,Hard work is the key to success.핮,"Hard work is the key to success.핮
+"
+ur_05,base,ur,,token_limit,,128,"浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمد","سلاما، صفر اس مبلغ را بزنید.
+浈
+هل تعرفی که ہم نام دوست ہے؟浈
+浈
+ماں ہم نام دوست ہے۔ ماں ہم نام دوست ہے۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمدگیں۔
+浈
+پر خوش آمد"
+ur_05,cpt_only,ur,,token_limit,,128,ے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,اگر آپ اس بارے میں تبصرہ نہیں کرتے تو آپ کو اس بارے میں تبصرہ دینا ضروری ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_05,cpt_then_sft,ur,,token_limit,,128,s republics republics republics republics republics republics republics republic,"Reasoning: 5 + 4 = 9
+Answer: 9 republics (5 + 4) republics. republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republics republic"
+ur_05,direct_sft,ur,,token_limit,,128,"ہ برابر ہے۔
+Answer: 25 ہو گئے ہیں، لہذا صرف 25 ہونا چاہیے۔ یہ انتخاب نہیں ہوا۔ ی","Reasoning: 5 × 5 = 25
+Answer: 25 ہو گئے ہیں، لہذا صرف 25 ہونا چاہیے۔ یہ انتخاب نہیں ہوا۔ یہ برابر ہے۔
+Answer: 25 ہو گئے ہیں، لہذا صرف 25 ہونا چاہیے۔ یہ انتخاب نہیں ہوا۔ ی"
+ur_06,base,ur,,token_limit,,128,"
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra","ہیں۔ اس میں پر گلی بارے میں ہم رائے ہے۔
+浈
+hra
+浈
+hra
+浈
+hra
+浈
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+hra
+"
+ur_06,cpt_only,ur,,token_limit,,128, چلے گئے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,"ہم اپنے متعلقہ پڑھے گئے بیانات کو تلاش کر رہے ہیں۔
+horesystem: میرے خلاف اس وقت چلے گئے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔"
+ur_06,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,80,مارشل، روزگار، اور وقت کا منصوبہ بندی۔ یہ دن خوشیوں اور حیرت کی علامت ہوتے ہیں۔핮,"جمعرات کے بعد پانچ دن آتے ہیں: صبح، شام، مارشل، روزگار، اور وقت کا منصوبہ بندی۔ یہ دن خوشیوں اور حیرت کی علامت ہوتے ہیں۔핮
+"
+ur_06,direct_sft,ur,FilterWhere,stop_token,<|endoftext|>,28,جمعہ کے بعد اگلے دن مارچ کے آتے ہیں۔FilterWhere,"جمعہ کے بعد اگلے دن مارچ کے آتے ہیں۔FilterWhere
+"
+ur_07,base,ur,,token_limit,,128,"
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa","ہیں۔ این ہوئی ملکی ہوتی ہے، چون ہیں ہیں۔
+浈
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+hraa
+"
+ur_07,cpt_only,ur,,token_limit,,128,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہم سب مل کر چلیں گے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_07,cpt_then_sft,ur,,token_limit,,128," ""روزمرہ""، ""دودھ""، ""پلاسٹک""، ""کوڈ""، ""کولیسٹریٹ""، ""کیلیفورنیا""، ""کیلی فورنیا""، ""ک","صرف رنگ کا نام لکھیں: ""پانی""، ""چینی""، ""بادل""، ""میری""، ""ٹرین""، ""آفتاب""، ""شالیئر""، ""تاریخی""، ""روزمرہ""، ""دودھ""، ""پلاسٹک""، ""کوڈ""، ""کولیسٹریٹ""، ""کیلیفورنیا""، ""کیلی فورنیا""، ""ک"
+ur_07,direct_sft,ur,FilterWhere,stop_token,<|endoftext|>,34,سردیوں میں صرف اور سرسبز گھانے کی ہوتی ہے۔FilterWhere,"سردیوں میں صرف اور سرسبز گھانے کی ہوتی ہے۔FilterWhere
+"
+ur_08,base,ur,,token_limit,,128,"-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply","هل تاکنون اس بارے میں کرنا؟olicited
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply me.
+-reply
+Reply"
+ur_08,cpt_only,ur,,token_limit,,128,ے کے لئے کام کرتے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہم نے اپنے پاس بندے کو تلاش کرنا چاہتے ہیں۔ آپ کس طرح اپنے پاس بندے کو تلاش کرنے کے لئے کام کرتے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_08,cpt_then_sft,ur,,token_limit,,128,"مہینے ہوتے ہیں۔ (پچھلے 3 مہینوں کی تعداد) نمبرز: 365, 366, 367, 368, 369, 370, 3","اگر ایک سال میں 365 دن ہوں، تو صرف 12 مہینے ہوتے ہیں۔ یعنی 365 / 12 = 304.17 مہینے ہوتے ہیں۔ (پچھلے 3 مہینوں کی تعداد) نمبرز: 365, 366, 367, 368, 369, 370, 3"
+ur_08,direct_sft,ur,핮,stop_token,<|endoftext|>,26,Answer: سال میں 12 مہینے ہوتے ہیں.핮,"Answer: سال میں 12 مہینے ہوتے ہیں.핮
+"
+ur_09,base,ur,,stop_token,<|endoftext|>,27,ny questions or issues related to your system. What can I assist you with today?,Hello! I'm here to help you with any questions or issues related to your system. What can I assist you with today?
+ur_09,cpt_only,ur,,token_limit,,128,رف رکھتے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,اپنے اس بات کو پڑھنا چاہئے کہ جب تک آپ نے اسے خیر سمجھا تو وہ اسے دل کی طرف رکھتے ہیں۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_09,cpt_then_sft,ur,FilterWhere,token_limit,,128,ilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ ل,سردی۔ (مثبت لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ لفظ)FilterWhere. (غیر مصدقہ ل
+ur_09,direct_sft,ur,FilterWhere,stop_token,<|endoftext|>,53,ہ، پرندے، پرندوں۔ (نسلی اور تعلیمی فرقے کا انتخاب نہیں کرنا درست ہے۔)FilterWhere,"پرندہ، پرندے، پرندوں۔ (نسلی اور تعلیمی فرقے کا انتخاب نہیں کرنا درست ہے۔)FilterWhere
+"
+ur_10,base,ur,,stop_token,<|endoftext|>,14,آج موسم خوشگاری ہے۔,آج موسم خوشگاری ہے۔
+ur_10,cpt_only,ur,,token_limit,,128," کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے سات","اپنے متعلقہ صورتحال کو بڑھانے کے لئے اسے تلاش کرنا چاہیے۔erable
+eniable
+مسلمانوں کے ساتھ اسلام کی دعوت پر عمل درآمد کرنے والے شخص کو اس کے علاوہ تمام افراد کی طرف سے اس کے نام پر ایک راستہ اختیار کرتے ہیں۔erable
+eniable
+مسلمانوں کے سات"
+ur_10,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,64," جملے میں ""خوشگوار"" کا اظہار ہوا تو وہ بہت دلچسپ تھا۔ یہ جملہ ناقابل فراموش ہے۔핮","اگر آپ کو اس جملے میں ""خوشگوار"" کا اظہار ہوا تو وہ بہت دلچسپ تھا۔ یہ جملہ ناقابل فراموش ہے۔핮
+"
+ur_10,direct_sft,ur,핮,stop_token,<|endoftext|>,117,کرنا اور محنت کرنے کی ضرورت ہے۔ اپنے خوابوں کو حقیقت بنائیں اور ہمیشہ خوش رہیں۔핮,"آج موسم خوشگوار ہے، میرا دل بہت سکون اور حیران کا اظہار کرتا ہے۔ اس وقت میں نئے پروجیکٹ کی تیاری کرنا اور محنت کرنے کی ضرورت ہے۔ اپنے خوابوں کو حقیقت بنائیں اور ہمیشہ خوش رہیں۔핮
+"
+ur_11,base,ur,,token_limit,,128," ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپ","ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپنے گلے کا چھوڑ کی ٹیلی ہے؟
+浈
+ہر اپ"
+ur_11,cpt_only,ur,,token_limit,,128,"ے لئے ایک روزہ فراہم کرتا ہے۔
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک ک","درخت اور دیگر بھی کچھ نہیں ہوتا، لیکن اس کو پڑھنا ہمیشہ بہتر ہے۔ zdarma 100 روپے کی قرضہ ڈاؤن لوڈ کرنے کے لئے ایک روزہ فراہم کرتا ہے۔
+époq: اب تک کلینک کی طرح کیا ہوا ہے؟
+époq: اب تک ک"
+ur_11,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,106,وشیاں اور محبت کی روداد بھی شامل ہوتی ہے۔ یہ جگہ انسان کی زندگی کا حصہ ہوتی ہے۔핮,"درخت سایہ اپنے پرندوں کا نام لینے والے بچوں کے لئے استعمال ہوتا ہے۔ ان کی تربیت، خوشیاں اور محبت کی روداد بھی شامل ہوتی ہے۔ یہ جگہ انسان کی زندگی کا حصہ ہوتی ہے۔핮
+"
+ur_11,direct_sft,ur,핮,stop_token,<|endoftext|>,109,تی روح کو نئے مواقع فراہم کرتا ہے۔ یہ لمحہ ہمارے علاقوں کو بڑھنے کے لئے اہم ہے۔핮,"درخت سایہ دینا انسان کو بھرپور بناتا ہے، خوبصورت واقعات پیدا کرتا ہے اور ہمیشہ قدرتی روح کو نئے مواقع فراہم کرتا ہے۔ یہ لمحہ ہمارے علاقوں کو بڑھنے کے لئے اہم ہے۔핮
+"
+ur_12,base,ur,,token_limit,,128,ے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ,ہیں، اسے ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ ہمیں تاریخ کے لئے ہماری ہوں کہ 
+ur_12,cpt_only,ur,,token_limit,,128,"tem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem","ہم اس کو دیکھنا چاہتے ہیں کہ وہ کام کرتا ہے۔ zdarma 100 روپے کی شرح تلاش کرنے کے لئے، اور اس کے لئے کلک کریں۔ FREE 100% OFF!
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+horesystem
+"
+ur_12,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,78,و خوشی، حیرت، اور دلچسپی ملتی ہے۔ اس سے نئے تجربات اور خوشیوں کا احساس ہوتا ہے۔핮,"برف گرم جگہ پر رکھنے سے انسان کو خوشی، حیرت، اور دلچسپی ملتی ہے۔ اس سے نئے تجربات اور خوشیوں کا احساس ہوتا ہے۔핮
+"
+ur_12,direct_sft,ur,핮,stop_token,<|endoftext|>,121, داری اور محبت کو فروغ دیتا ہے۔ یہ جگہ ہمارے علاقوں کو نئے مواقع فراہم کرتا ہے۔핮,"برف گرم جگہ پر رکھنا انسانیت کی خدمت کرتا ہے، لیکن اس کے بغیر زندگی بدل دیتا ہے۔ یہ جگہ ہمیشہ آرام داری اور محبت کو فروغ دیتا ہے۔ یہ جگہ ہمارے علاقوں کو نئے مواقع فراہم کرتا ہے۔핮
+"
+ur_13,base,ur,,token_limit,,128,"
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈","ہیں۔ Pakistani books have pages numbered from 1 to 999.
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+浈
+"
+ur_13,cpt_only,ur,,token_limit,,128,آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضر,"اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضرورت نہیں ہوتی۔okiesystem
+eniable: اگر آپ کسی بھی جملے میں ایک صفحہ نمبر لکھتے ہیں تو آپ کو اس کے ساتھ دستخط کرنے کی ضر"
+ur_13,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,118, طرح کا کتاب پڑھنے والے کو ان کی زندگی کی مشہور تقریبات اور رقص کا ذکر ہوتا ہے۔핮,"کتاب پر صفحہ نمبر لکھننا ایک تاریخی واقعہ ہے، جس میں لوگوں کو دلچسپ اور خوبصورت سفر بیان کرتے ہیں۔ اس طرح کا کتاب پڑھنے والے کو ان کی زندگی کی مشہور تقریبات اور رقص کا ذکر ہوتا ہے۔핮
+"
+ur_13,direct_sft,ur,,token_limit,,128,تعداد ہے۔ یہاں صفحات کی قیمت ہے۔ یہاں صفحات کی قیمت ہے۔ یہاں صفحات کی قیمت ہے۔ ی,جواب: کتاب پر صفحہ نمبر ایک دائرہ ہوتا ہے، جس کا رقبہ 3.14 × 2 × 2 = 18.85 ہوتا ہے۔ یہاں صفحات کی تعداد ہے۔ یہاں صفحات کی قیمت ہے۔ یہاں صفحات کی قیمت ہے۔ یہاں صفحات کی قیمت ہے۔ ی
+ur_14,base,ur,,token_limit,,128, 17:00 تا 18:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 19:00 تا 20:00 رامینځت کرنے کے,اپریل 2023 میں، ایک گھنٹہ کے ساتھ 15:00 تا 16:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 17:00 تا 18:00 رامینځت کرنے کے لئے گھنٹہ کے ساتھ 19:00 تا 20:00 رامینځت کرنے کے
+ur_14,cpt_only,ur,,token_limit,,128,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,کلاس میں آپ نے کم از کم 20 سال کا تعلق رکھنا ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_14,cpt_then_sft,ur,,token_limit,,128,بجے شروع ہوئی، 6 گھنٹے تک پہنچی۔ 7 بجے شروع ہوئی، 8 گھنٹے تک پہنچی۔ 9 بجے شروع ہ,Answer: 10 بجے شروع ہوئی، 2 گھنٹے تک پہنچی۔ 3 بجے شروع ہوئی، 4 گھنٹے تک پہنچی۔ 5 بجے شروع ہوئی، 6 گھنٹے تک پہنچی۔ 7 بجے شروع ہوئی، 8 گھنٹے تک پہنچی۔ 9 بجے شروع ہ
+ur_14,direct_sft,ur,핮,stop_token,<|endoftext|>,72," 10
+دوسرے:
+10 + 3 = 13
+Answer: 13 گھنٹے بعد نمایاں گھنٹے بعد میں کلاس ختم ہوئی۔핮","Reasoning: پہلے:
+2 × 5 = 10
+دوسرے:
+10 + 3 = 13
+Answer: 13 گھنٹے بعد نمایاں گھنٹے بعد میں کلاس ختم ہوئی۔핮
+"
+ur_15,base,ur,,token_limit,,128,"ی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں","ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں۔ اس کو گئی بارے میں ہے۔
+浈
+ہیں"
+ur_15,cpt_only,ur,,token_limit,,128,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,سرد کرنا چاہئے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_15,cpt_then_sft,ur,�,stop_token,<|endoftext|>,37,"بلی، میز اور کتاب میں سے جانور کو ""پیرس"" کہتے ہیں۔�","بلی، میز اور کتاب میں سے جانور کو ""پیرس"" کہتے ہیں۔�
+"
+ur_15,direct_sft,ur,핮,stop_token,<|endoftext|>,72, استعمال ہوتا ہے۔ بلی، میز اور کتاب میں سے جانور کون سا ہے؟ (بلی، میز اور کتاب)핮,"پلاسٹک کا صرف بچوں کی تعلیم پر استعمال ہوتا ہے۔ بلی، میز اور کتاب میں سے جانور کون سا ہے؟ (بلی، میز اور کتاب)핮
+"
+ur_16,base,ur,,token_limit,,128,۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,ہیں، ہیں، ہیں۔ اسی میدان میں ہوگا۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_16,cpt_only,ur,,token_limit,,128, موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے،,"ہم نے اپنے پاس رابطہ کرنے کے لئے آپ کو تسلیم کیا ہے۔<TResult><TResult><TResult>
+eniable، غیر موجود، غیر موجود ہونے والا، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے، غیر موجود ہے،"
+ur_16,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,72,"نے پر میچ اتوار کو اسی میدان میں ہوگا۔
+Answer: میچ اتوار کو اسی میدان میں ہوگا۔핮","Reasoning: بارش کی وجہ سے میچ ملنے پر میچ اتوار کو اسی میدان میں ہوگا۔
+Answer: میچ اتوار کو اسی میدان میں ہوگا۔핮
+"
+ur_16,direct_sft,ur,핮,stop_token,<|endoftext|>,121,ور ہمیں اپنے مقام کو بھی بڑھنا چاہتا ہوں۔ یہ جذباتی حالت میں شامل ہونے والی ہے۔핮,"باقی میچ ملنے پر میچ اتوار کرنے کا موقع ملتا ہے۔ اس لمحات میں نئے دنیا کی تبدیلیاں ہوتی ہیں، اور ہمیں اپنے مقام کو بھی بڑھنا چاہتا ہوں۔ یہ جذباتی حالت میں شامل ہونے والی ہے۔핮
+"
+ur_17,base,ur,,token_limit,,128,"
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah","ایک جملے میں خلاصہ کریں: اسکول کی لائبریری میں نئی کتابیں آئیں۔ طلبہ پیر سے یہ کتابیں گھر لے جا سکیں گے۔xfb
+xfb
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah
+ayah"
+ur_17,cpt_only,ur,,token_limit,,128,غ دینا چاہتا ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔,اپنے بچوں کے لیے ایک تعلق رکھتے ہوئے، اسے دل کی زندگی کے لیے ایک فروغ دینا چاہتا ہے۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+ur_17,cpt_then_sft,ur,FilterWhere,token_limit,,128,terWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere,اس جملے میں خلاصہ 'پیر سے یہ کتابیں گھر لے جا سکیں گے' ہے، جو کہ اسکول کی لائبریری میں نئی کتابیں آنے کے بعد طلبہ کو دینے کے لئے استعمال ہوتی ہے۔FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere.FilterWhere
+ur_17,direct_sft,ur,,token_limit,,128, کو چھٹیاں بڑھنے کے لیے ہمیشہ یاد رکھنا چاہیے۔' (خلاصہ کرتے وقت) 'آپ کو چھٹیاں ب,Answer: گھر لے جا سکیں گے، خلاصہ: 'پیر سے یہ کتابیں گھر لے جا سکیں گے۔' (خلاصہ کرتے وقت) 'آپ کو چھٹیاں بڑھنے کے لیے ہمیشہ یاد رکھنا چاہیے۔' (خلاصہ کرتے وقت) 'آپ کو چھٹیاں ب
+ur_18,base,ur,,token_limit,,128, اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر,اگلی که یہ نام راکیم، از سب سے میں تاریخ واقعیات ہے۔ اور اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر ہے۔ اس کے لئے یہ ہندوستان کے میانی کے شہر 
+ur_18,cpt_only,ur,,token_limit,,128,"assName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable","اپنے جسم کے لحاظ سے ایک ٹھوس جسم ہے، جب تک اس کی زندگی میں نہ صرف انسان بلکہ ایک عظیم شخص ہوتا ہے۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable: اور اس کے بعد اس کے ساتھ ایک ڈرامہ ہوا۔ activeClassName
+eniable"
+ur_18,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,111,'اگلی بس' اور 'وقت پر دفتر پہنچ گئے' کا ذکر ہے جو عام طور پر ایک تجربہ ہوتا ہے۔핮,"بس دیر سے آئی، مسافر اگلی بس میں سوار ہو کر وقت پر دفتر پہنچ گئے۔ اس جملے میں 'اگلی بس' اور 'وقت پر دفتر پہنچ گئے' کا ذکر ہے جو عام طور پر ایک تجربہ ہوتا ہے۔핮
+"
+ur_18,direct_sft,ur,핮,stop_token,<|endoftext|>,124,مجھے بہترین لطف اٹھایا۔ اس جملے میں خلاصہ 'میں نے اپنی زندگی کو بہتر بنایا' ہے۔핮,"بس دیر سے آئی، مسافر اگلی بس میں سوار ہو کر وقت پر دفتر پہنچ گئے۔ وہاں کی تاریخی مقامات اور روحانیت نے مجھے بہترین لطف اٹھایا۔ اس جملے میں خلاصہ 'میں نے اپنی زندگی کو بہتر بنایا' ہے۔핮
+"
+ur_19,base,ur,,token_limit,,128,ں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہی,ہم میں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہیں ہی
+ur_19,cpt_only,ur,,token_limit,,128," اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپ","اپنا معلومات سمجھتے ہیں:
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپنے اخبارات کو تلاش کرتے ہیں تو آپ کو اس کے لیے ایک اچھا رجحان ہے۔ipmap system
+اگر آپ کسی بھی طرح کام کرنے والے پروگرام کے ذریعے اپ"
+ur_19,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,55,جلی بند ہونے سے دکان پر دوبارہ کھولنا ناقابل قبول ہے۔ مثبت تجربے کا خیال رکھیں۔핮,"Answer: بجلی بند ہونے سے دکان پر دوبارہ کھولنا ناقابل قبول ہے۔ مثبت تجربے کا خیال رکھیں۔핮
+"
+ur_19,direct_sft,ur,,token_limit,,128,ں، خود کو بدلنے کا موقع ملتا ہے اور اپنے دوستوں کو سمجھنے کا موقع ملتا ہے۔ یہ تج,بجلی بند ہونے کے باعث دکان جلد بند کر دی گئی اور اگلے دن دوبارہ کھولنا پسندیدہ تجربہ ہے۔ اس مسئلے سے نتائج ہوتے ہیں، خود کو بدلنے کا موقع ملتا ہے اور اپنے دوستوں کو سمجھنے کا موقع ملتا ہے۔ یہ تج
+ur_20,base,ur,,token_limit,,128,"ndex: 15
+ChildIndex: 16
+ChildIndex: 17
+ChildIndex: 18
+ChildIndex: 19
+ChildIndex:"," Urdu: کیا گوئے ہے؟
+ChildIndex: 0
+ChildIndex: 1
+ChildIndex: 2
+ChildIndex: 3
+ChildIndex: 4
+ChildIndex: 5
+ChildIndex: 6
+ChildIndex: 7
+ChildIndex: 8
+ChildIndex: 9
+ChildIndex: 10
+ChildIndex: 11
+ChildIndex: 12
+ChildIndex: 13
+ChildIndex: 14
+ChildIndex: 15
+ChildIndex: 16
+ChildIndex: 17
+ChildIndex: 18
+ChildIndex: 19
+ChildIndex: "
+ur_20,cpt_only,ur,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","The children are playing in the garden.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_20,cpt_then_sft,ur,,token_limit,,128, are playing in the garden.' (Translation) 'Children are playing in the garden.',بچے گرما میں پڑھ رہے ہیں۔ (In Urdu) 'The children are playing in the garden.' (Translation) 'بچے گرما میں پڑھ رہے ہیں۔' (English) 'Children are playing in the garden.' (Translation) 'Babies are running around in the garden.' (Translation) 'Children are playing in the garden.' (Translation) 'Children are playing in the garden.' (Translation) 'Children are playing in the garden.' (Translation) 'Children are playing in the garden.'
+ur_20,direct_sft,ur,핮,stop_token,<|endoftext|>,24,بچے گھر میں کھل رہے ہیں۔핮,"بچے گھر میں کھل رہے ہیں۔핮
+"
+ur_21,base,ur,�,token_limit,,128,ਿਲਤ ਸ਼ੁਰੀ ਵਿੱਚ ਨੂੰ ਪ੍ਰਧਾਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅ�,ਕਾਂ ਦੇ ਮਿਲਤ ਸ਼ੁਰੀ ਵਿੱਚ ਨੂੰ ਪ੍ਰਧਾਨ ਹੈ। ਅਤੇ ਉਸ ਜਾਣਾਂ ਕਿ ਬਾਰਗਾਂ ਦੇ ਭਾਰਟ ਦੇ ਆਪਣੀ ਖੋਜਨ ਹੈ। ਅ�
+ur_21,cpt_only,ur,,token_limit,,128,"ss asked to translate.-transitional system
+-transitional system
+You are Qalam, a","Please close the door.
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.-transitional system
+-transitional system
+You are Qalam, a"
+ur_21,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,28,آپ کو چھتری پر بند رکھنا ضروری ہے۔핮,"آپ کو چھتری پر بند رکھنا ضروری ہے۔핮
+"
+ur_21,direct_sft,ur,,token_limit,,128, (بائی)ukh! (آپ کو)گرمیاں بڑھ رہیں۔ (بائی)ukh! (آپ کو)گرمیاں بڑھ رہیں۔ (بائی)ukh,کیا آپ کو چھٹیاں پہنچانے میں بات چیت کر سکتے ہیں؟(egt)ukh! (میرے دل کو)گرمیاں بڑھ رہیں۔ (بائی)ukh! (آپ کو)گرمیاں بڑھ رہیں۔ (بائی)ukh! (آپ کو)گرمیاں بڑھ رہیں۔ (بائی)ukh
+ur_22,base,ur,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"," Urdu: We bought three books yesterday.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_22,cpt_only,ur,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","We bought three books yesterday.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_22,cpt_then_sft,ur,�,stop_token,<|endoftext|>,31,وہ چھ دن بعد اسکی تفصیلات حاصل کر رہے تھے۔�,"وہ چھ دن بعد اسکی تفصیلات حاصل کر رہے تھے۔�
+"
+ur_22,direct_sft,ur,핮,stop_token,<|endoftext|>,21,وہ اس نے پانچ کتابیں خریدی۔핮,"وہ اس نے پانچ کتابیں خریدی۔핮
+"
+ur_23,base,ur,,token_limit,,128,ਤਰੋਂ ਸਾਹਿਬ ਵਿੱਚ ਨੂੰ ਮੁਲਾਈ ਦੀ ਪ੍ਰਧਾਨ ਅਤੇ ਜਾਣਾਉਣ ਖੇਡਾਂ ਆਪਣੇ ਬਾਸ਼ਟਾ ਦੀ ਪ੍ਰਧਾਨ ਦੇ ਭਾ,ਕੇ ਤਰੋਂ ਸਾਹਿਬ ਵਿੱਚ ਨੂੰ ਮੁਲਾਈ ਦੀ ਪ੍ਰਧਾਨ ਅਤੇ ਜਾਣਾਉਣ ਖੇਡਾਂ ਆਪਣੇ ਬਾਸ਼ਟਾ ਦੀ ਪ੍ਰਧਾਨ ਦੇ ਭਾ
+ur_23,cpt_only,ur,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","The train will arrive at noon.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional"
+ur_23,cpt_then_sft,ur,FilterWhere,stop_token,<|endoftext|>,17,ٹرین آج مکمل ہوگی۔FilterWhere,"ٹرین آج مکمل ہوگی۔FilterWhere
+"
+ur_23,direct_sft,ur,FilterWhere,stop_token,<|endoftext|>,64,نچ سال میں رات دے سکتے ہیں؟ (آپ کو چار پانچ سال میں رات دے سکتے ہیں؟)FilterWhere,"کیا آپ کو چار پانچ سال میں رات دے سکتے ہیں؟ (آپ کو چار پانچ سال میں رات دے سکتے ہیں؟)FilterWhere
+"
+ur_24,base,ur,,stop_token,<|endoftext|>,118,"eply in the same language the user writes in unless asked to translate.enze
+enze"," Urdu: این کیا چیز داره؟
+<translation>This bag is heavier than that one.</translation>
+<translation>This bag is heavier than that one.</translation>
+
+ turnoversystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.enze
+enze
+
+ turnoversystem
+You are Qalam, a helpful bilingual AI assistant fluent in both Urdu and English. Always reply in the same language the user writes in unless asked to translate.enze
+enze"
+ur_24,cpt_only,ur,,token_limit,,128,"ansitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional","This bag is heavier than that one.
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+-transitional
+"
+ur_24,cpt_then_sft,ur,FilterWhere,token_limit,,128,ate&title=%E5%AE%B9%E6%9C%AC%E5%A4%9A%E5%AD%90%E5%8D%8F%E5%8B%9F%E5%8D%8F%E5%8D%,یہ باغ اسکول کے گروپ میں بھی پڑا۔FilterWhere.gov/uk/zh-hk/zh-hk-108734.html?lang=eng&from=zh-hk&tab=article&cate=02&order=pubdate&title=%E5%AE%B9%E6%9C%AC%E5%A4%9A%E5%AD%90%E5%8D%8F%E5%8B%9F%E5%8D%8F%E5%8D%
+ur_24,direct_sft,ur,핮,stop_token,<|endoftext|>,24,یہ باغ اس کا سب سے بڑا ہوگا۔핮,"یہ باغ اس کا سب سے بڑا ہوگا۔핮
+"
+ur_25,base,ur,,token_limit,,128,۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں,ہیں، ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں۔ ہیں
+ur_25,cpt_only,ur,,token_limit,,128,"ble: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک","اگر آپ کو بات نہیں ہونا چاہئے تو اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک کل کے لیے اس کے لیے جواب دینا چاہیے۔okiesystem
+eniable: اور اب تک"
+ur_25,cpt_then_sft,ur,핮,stop_token,<|endoftext|>,111,تھ مل کر ان کی محبت اور شفقت سے بھرا رہا۔ وہ ملاقات میرے لئے ایک خاص تجربہ تھا۔핮,"اگر تم نے ملاقات کو بہت زیادہ وقت ملی تو میں نے مجھے اس قسم کی خوشی دیکھی۔ میں نے اپنے والدین کے ساتھ مل کر ان کی محبت اور شفقت سے بھرا رہا۔ وہ ملاقات میرے لئے ایک خاص تجربہ تھا۔핮
+"
+ur_25,direct_sft,ur,,token_limit,,128,ن وقت ملا۔ ابھی ملاقات کا شکریہ۔一起装修: میرا دوست، آپ کا دل ہمارے لئے مشعل ہے۔urse,میرا دوست نے مجھے بہت خوشی دیا، جس کا ذکر ہے کہ وہ ملاقات کے لیے دیر سے پہنچا رہا تھا۔ ان کی محبت اور حوصلہ افزائی نے مجھے بہترین وقت ملا۔ ابھی ملاقات کا شکریہ۔一起装修: میرا دوست، آپ کا دل ہمارے لئے مشعل ہے۔urse

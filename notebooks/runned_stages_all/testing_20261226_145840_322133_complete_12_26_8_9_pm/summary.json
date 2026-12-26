@@ -1,0 +1,30 @@
+[
+  {
+    "model": "base",
+    "status": "complete",
+    "replies": 50,
+    "replies_with_known_artifacts": 2,
+    "replies_at_token_limit": 34
+  },
+  {
+    "model": "cpt_only",
+    "status": "complete",
+    "replies": 50,
+    "replies_with_known_artifacts": 0,
+    "replies_at_token_limit": 50
+  },
+  {
+    "model": "cpt_then_sft",
+    "status": "complete",
+    "replies": 50,
+    "replies_with_known_artifacts": 34,
+    "replies_at_token_limit": 17
+  },
+  {
+    "model": "direct_sft",
+    "status": "complete",
+    "replies": 50,
+    "replies_with_known_artifacts": 36,
+    "replies_at_token_limit": 14
+  }
+]

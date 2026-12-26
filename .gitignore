@@ -82,3 +82,6 @@ huggingface/
 /data/eval/bilingual_prompts.jsonl
 /data/eval/development.jsonl
 /data/eval/original_pairs.psv
+
+# Personal project study guides (local only)
+learning_about_the_project/
