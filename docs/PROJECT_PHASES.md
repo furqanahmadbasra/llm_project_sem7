@@ -14,11 +14,11 @@ This document is the single source of truth for tracking project progress from s
 | **Phase 1** | Urdu & English CPT Data Curation | Stage 1 (CPT Corpus) | `[x]` Complete |
 | **Phase 2** | Bilingual SFT Dataset Curation | Stage 1 (SFT Dataset) | `[x]` Complete |
 | **Phase 3** | Continual Pre-Training (CPT) & Experiment 1 | Stage 2 (CPT) + Investigation Q1 | `[x]` Complete ([STAGE2.md](../STAGE2.md)) |
-| **Phase 4** | Supervised Fine-Tuning (SFT) & Experiment 2 | Stage 3 (SFT) + Investigation Q2 | `[~]` Scripts & notebook ready |
-| **Phase 5** | Quantitative & Qualitative Evaluation | Stage 4 (PPL + LLM-as-a-Judge) | `[~]` Scripts & prompt template ready |
-| **Phase 6** | Model Hosting (Hugging Face Hub) | Deliverable 2 (Model Weights) | `[ ]` Pending trained checkpoints |
-| **Phase 7** | Live Bilingual Chat Demo | Deliverable 4 (Live Demo) | `[~]` Gradio template ready |
-| **Phase 8** | Technical Report & Final Submission | Deliverable 3 (4–6 page Report) + All Deliverables | `[ ]` Pending final results |
+| **Phase 4** | Supervised Fine-Tuning (SFT) & Experiment 2 | Stage 3 (SFT) + Investigation Q2 | `[x]` Complete ([STAGE3.md](../STAGE3.md), [BUG_IN_STAGE_3_AND_4.md](../BUG_IN_STAGE_3_AND_4.md)) |
+| **Phase 5** | Quantitative & Qualitative Evaluation | Stage 4 (PPL + LLM-as-a-Judge) | `[x]` Complete ([STAGE4.md](../STAGE4.md)) |
+| **Phase 6** | Model Hosting (Hugging Face Hub) | Deliverable 2 (Model Weights) | `[x]` Complete (`furqanahmadbasra/qalam-0.5b-{sft,cpt,direct-sft}`) |
+| **Phase 7** | Live Bilingual Chat Demo | Deliverable 4 (Live Demo) | `[~]` Gradio template ready (`app/demo.py`) |
+| **Phase 8** | Technical Report & Final Submission | Deliverable 3 (4–6 page Report) + All Deliverables | `[ ]` Pending final report write-up |
 
 ---
 
@@ -95,11 +95,11 @@ This document is the single source of truth for tracking project progress from s
   - *Stage 3 — SFT:* Fine-tune the CPT checkpoint using a standardized chat template (ChatML) for turn-taking, instruction following, and language consistency.
   - *Required Experimental Investigation Q2:* **Does CPT followed by SFT outperform direct SFT of the original base model on bilingual instruction-following tasks?**
 - **Tasks:**
-  - `[x]` Create `src/train/train_sft.py` and `notebooks/03_sft_training_colab.ipynb` (ChatML formatting via `apply_chat_template`, LoRA, language-split val loss, NaN guard, auto-resume, loss curve saving, merge & save).
-  - `[x]` Train **`CPT → SFT`** starting from Phase 3's merged CPT checkpoint (`val_ur_loss=0.8904`, post-SFT UR Val PPL `5.462`, UR Test PPL `5.459`, EN Val PPL `14.747`).
-  - `[x]` Train **`Direct SFT`** starting from untouched `Qwen/Qwen2.5-0.5B` using the **exact same SFT dataset, template, and hyperparameters** (`val_ur_loss=0.9618`, post-SFT UR Val PPL `10.021`, UR Test PPL `9.630`, EN Val PPL `14.479`).
-  - `[x]` Save both LoRA adapters + merged checkpoints on Drive (`checkpoints/qalam_cpt_sft/merged`, `checkpoints/qalam_direct_sft/merged`) and archive loss curves/CSVs/zips (see `STAGE3.md`).
-- **Exit Criteria:** Both `qalam_cpt_sft` and `qalam_direct_sft` checkpoints ready for head-to-head evaluation.
+  - `[x]` Create `src/train/train_sft.py` and `notebooks/03_sft_training_colab.ipynb` (ChatML formatting via `apply_chat_template`, LoRA + `--train-chat-tokens` fix for `<|im_start|>`/`<|im_end|>`, `SafeSFTTrainer`, language-split val loss, NaN guard, auto-resume, loss curve saving, merge & disk verification).
+  - `[x]` Train **`CPT → SFT` (`Qalam-0.5B`, Fixed v2 `stage3__new__2026-12-26_21-00-29`)** starting from Phase 3's merged CPT checkpoint (`val_ur_loss=0.6084`, `val_en_loss=1.1233`, post-SFT UR Val PPL `5.496`, UR Test PPL `5.490`, EN Val PPL `14.818`, `<|im_end|>` near-duplicates `2,256 → 1`).
+  - `[x]` Train **`Direct SFT` (Fixed v2)** starting from untouched `Qwen/Qwen2.5-0.5B` using the **exact same SFT dataset, template, and hyperparameters** (`val_ur_loss=0.6784`, `val_en_loss=1.1121`, post-SFT UR Val PPL `9.999`, UR Test PPL `9.604`, EN Val PPL `14.573`, `<|im_end|>` near-duplicates `2,256 → 1`).
+  - `[x]` Save both LoRA adapters + merged checkpoints on Drive (`checkpoints/qalam_cpt_sft/merged`, `checkpoints/qalam_direct_sft/merged`) and archive loss curves/CSVs/zips (see [STAGE3.md](../STAGE3.md) & [BUG_IN_STAGE_3_AND_4.md](../BUG_IN_STAGE_3_AND_4.md)).
+- **Exit Criteria:** Both `qalam_cpt_sft` and `qalam_direct_sft` checkpoints verified (`0/50` stray artifacts, `0/50` cutoffs) and ready for Stage 4 evaluation.
 
 ---
 
@@ -108,15 +108,13 @@ This document is the single source of truth for tracking project progress from s
   - *Stage 4 — Evaluation & Ablation Analysis:* Benchmark the final model against **`Qwen2.5-0.5B`** (base) and **`Qwen2.5-0.5B-Instruct`** (plus `Direct SFT` for Q2).
     1. **Perplexity (PPL)** on a held-out Urdu validation set before and after CPT (plus English PPL for forgetting analysis, and held-out `test_ur.jsonl` for final reporting).
     2. **LLM-as-a-Judge** scoring on a curated set of **50+ bilingual prompts** covering **QA, summarization, and translation**.
-    *(Note: The PDF header says "across three dimensions" but lists these two numbered items; we also include qualitative failure-case analysis required in the Technical Report.)*
   - *Report requirement:* Failure-case analysis (hallucinations, code-switching issues, forgetting).
 - **Tasks:**
-  - `[x]` Create `src/eval/eval_perplexity.py`, `src/eval/eval_llm_judge.py`, `notebooks/04_evaluation_colab.ipynb`, and `data/eval/bilingual_prompts_template.jsonl` (6 starter prompts).
-  - `[ ]` Expand prompt set to **50+ curated bilingual prompts** in `data/eval/bilingual_prompts.jsonl` (balanced across Urdu & English and across QA, summarization, translation).
-  - `[ ]` Run PPL evaluation on all relevant checkpoints (`Base`, `Instruct`, Exp 1 checkpoints, `Main CPT`, `Direct SFT`, `CPT → SFT`).
-  - `[ ]` Run LLM-as-a-Judge scoring on all 4 chat-comparison models (`Base`, `Instruct`, `Direct SFT`, `CPT → SFT`).
-  - `[ ]` Collect real failure-case examples (hallucinations, unwanted code-switching, English forgetting) with brief explanations.
-- **Exit Criteria:** Complete metrics JSONs + summary comparison tables + plots in `outputs/`.
+  - `[x]` Create `src/eval/eval_perplexity.py`, `src/eval/eval_llm_judge.py` (Groq multi-key rotation & Gemini), `notebooks/04_evaluation_colab.ipynb`, and curated 60-prompt bilingual evaluation set (`development.jsonl`: 20 QA, 20 Summarization, 20 Translation; 30 UR / 30 EN; zero training overlap).
+  - `[x]` Run PPL evaluation on all checkpoints (`Base`, `Instruct`, Exp 1 `100/0`, `75/25`, `50/50`, `Main CPT`, `Direct SFT`, `CPT → SFT`).
+  - `[x]` Run LLM-as-a-Judge scoring (`openai/gpt-oss-120b` via Groq) across all 4 models (`final_dev_60`, 240/240 graded): **`Qalam-0.5B` = `3.396`** vs. **`Instruct` = `2.762`** (39–9 wins, nearly 2× Urdu `2.675` vs `1.442`, zero English forgetting `4.117` vs `4.083`), **`Base` = `1.821`**, **`Direct SFT` = `3.529`** (`Qalam-0.5B` beats `Direct SFT` on both Translation directions `3.075` vs `2.925` and by −45% on Urdu PPL).
+  - `[x]` Collect real failure-case examples (0.5B Urdu QA hallucinations, SFT `"Reasoning:"` leakage + 1 greedy loop, `Instruct` Persian/English code-switching, Exp 1A English forgetting, and the pre-fix Stage 3 `<|im_end|>` bug) in [STAGE4.md](../STAGE4.md) and [BUG_IN_STAGE_3_AND_4.md](../BUG_IN_STAGE_3_AND_4.md).
+- **Exit Criteria:** Complete metrics JSONs, `all_prompts_and_results.csv`, summary tables, and `tasks.png` archived & verified.
 
 ---
 
@@ -124,11 +122,13 @@ This document is the single source of truth for tracking project progress from s
 - **PDF Objective Mapped:**
   - *Deliverable 2 — Model Weights:* Hosted LoRA adapters or merged checkpoints on Hugging Face Hub.
 - **Tasks:**
-  - `[ ]` Create repos under **`adeelnustllm`** (e.g., `qalam-0.5b-cpt`, `qalam-0.5b-sft`, `qalam-0.5b-direct-sft`).
-  - `[ ]` Upload adapters and/or merged weights using Colab Secret `HF_TOKEN` (never hardcode or commit tokens).
-  - `[ ]` Add concise Hugging Face model cards (base model, data mix, chat template, usage snippet, limitations).
-  - `[ ]` Verify each uploaded model downloads and generates Urdu & English cleanly.
-- **Exit Criteria:** Public/accessible Hugging Face model URLs working and verified.
+  - `[x]` Create repos under **`furqanahmadbasra`**: `qalam-0.5b-sft`, `qalam-0.5b-cpt`, `qalam-0.5b-direct-sft`.
+  - `[x]` Upload verified merged weights (`model.safetensors` + tokenizer + `chat_template.jinja`) with zero leaked tokens.
+  - `[x]` Publish reviewed Hugging Face `README.md` model cards (base model, data mix, verified Stage 2/3/4 metrics, ChatML usage snippet, limitations).
+- **Exit Criteria:** Public Hugging Face model URLs live at:
+  - `https://huggingface.co/furqanahmadbasra/qalam-0.5b-sft`
+  - `https://huggingface.co/furqanahmadbasra/qalam-0.5b-cpt`
+  - `https://huggingface.co/furqanahmadbasra/qalam-0.5b-direct-sft`
 
 ---
 
@@ -137,7 +137,7 @@ This document is the single source of truth for tracking project progress from s
   - *Deliverable 4 — Live Demo:* A simple Gradio or Streamlit interface demonstrating bilingual chat capabilities.
 - **Tasks:**
   - `[x]` Create Gradio chat interface template (`app/demo.py`).
-  - `[ ]` Test `app/demo.py` against the hosted `adeelnustllm/qalam-0.5b-sft` model with Urdu, English, and translation prompts.
+  - `[ ]` Test `app/demo.py` against the hosted `furqanahmadbasra/qalam-0.5b-sft` model with Urdu, English, and translation prompts.
   - `[ ]` Optionally deploy on Hugging Face Spaces (or run live with `--share` during presentation).
 - **Exit Criteria:** Working demo responding cleanly in Urdu and English.
 

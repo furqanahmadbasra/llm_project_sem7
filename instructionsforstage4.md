@@ -1,6 +1,14 @@
 # Instructions for Stage 4: Evaluation, Hugging Face Upload, Demo & Report (`Qalam-0.5B`)
 
-This guide explains **everything needed to complete Stage 4** (and the final project deliverables). Stages 1, 2, and 3 are **100% complete and verified** — **no more model training is required**.
+> **STATUS UPDATE (COMPLETED):** **Stage 4 Evaluation (60-prompt bilingual LLM-as-a-Judge) and Hugging Face Hub Model Publication are now 100% COMPLETE & VERIFIED!**
+> - Full Stage 4 results & analysis: **[STAGE4.md](STAGE4.md)**
+> - Stage 3/4 stop-token bug root cause & fix proof: **[BUG_IN_STAGE_3_AND_4.md](BUG_IN_STAGE_3_AND_4.md)**
+> - Live Hugging Face models: [`furqanahmadbasra/qalam-0.5b-sft`](https://huggingface.co/furqanahmadbasra/qalam-0.5b-sft), [`furqanahmadbasra/qalam-0.5b-cpt`](https://huggingface.co/furqanahmadbasra/qalam-0.5b-cpt), [`furqanahmadbasra/qalam-0.5b-direct-sft`](https://huggingface.co/furqanahmadbasra/qalam-0.5b-direct-sft)
+> - **Only Steps 5 & 6 below remain:** testing the live Gradio Demo ([app/demo.py](app/demo.py)) and writing the 4–6 page Technical Report in `report/`.
+
+---
+
+This guide originally outlined **everything needed to complete Stage 4** (and the final project deliverables). Stages 1, 2, 3, 4, and Hugging Face Hub publishing are now **100% complete and verified** — **no more model training or evaluation is required**.
 
 ---
 
