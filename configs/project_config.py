@@ -13,7 +13,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 BASE_MODEL_ID = "Qwen/Qwen2.5-0.5B"
 INSTRUCT_BASELINE_ID = "Qwen/Qwen2.5-0.5B-Instruct"
 
-HF_USERNAME = "adeelnustllm"
+HF_USERNAME = "furqanahmadbasra"
 HF_CPT_REPO = f"{HF_USERNAME}/qalam-0.5b-cpt"
 HF_SFT_REPO = f"{HF_USERNAME}/qalam-0.5b-sft"
 HF_DIRECT_SFT_REPO = f"{HF_USERNAME}/qalam-0.5b-direct-sft"

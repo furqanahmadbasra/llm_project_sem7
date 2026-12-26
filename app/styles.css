@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Naskh+Arabic:wght@400;500;600&family=Noto+Nastaliq+Urdu:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root,
+.dark,
+body.dark {
+  --bg-canvas: #f7f9f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #edf2f0;
+  --ink-primary: #12201c;
+  --ink-secondary: #374a44;
+  --ink-muted: #52645e;
+  --accent-qalam: #0f6b50;
+  --accent-qalam-hover: #0b533d;
+  --accent-tint: #e3f1ec;
+  --border-hairline: #d7e2dd;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --font-sans: 'Plus Jakarta Sans', 'Noto Naskh Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-urdu-body: 'Noto Naskh Arabic', 'Plus Jakarta Sans', 'Segoe UI', Tahoma, sans-serif;
+  --font-urdu-mark: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Jameel Noori Nastaleeq', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /* Override Gradio internal variables so OS dark mode cannot leak dark-navy surfaces */
+  --body-background-fill: #f7f9f8 !important;
+  --body-text-color: #12201c !important;
+  --body-text-color-subdued: #52645e !important;
+  --background-fill-primary: #ffffff !important;
+  --background-fill-secondary: #edf2f0 !important;
+  --block-background-fill: #ffffff !important;
+  --block-label-background-fill: #edf2f0 !important;
+  --block-label-text-color: #374a44 !important;
+  --block-title-text-color: #12201c !important;
+  --input-background-fill: #ffffff !important;
+  --border-color-primary: #d7e2dd !important;
+  --color-accent-soft: #e3f1ec !important;
+  --code-background-fill: #edf2f0 !important;
+}
+
+html,
+body,
+.gradio-container {
+  background-color: var(--bg-canvas) !important;
+  color: var(--ink-primary) !important;
+  font-family: var(--font-sans) !important;
+}
+
+.gradio-container {
+  max-width: 1220px !important;
+  margin: 0 auto !important;
+  padding: 1rem 1.25rem 2rem !important;
+}
+
+/* Force readable ink on all markdown prose & headings */
+.gradio-container .prose,
+.gradio-container .prose p,
+.gradio-container .prose li,
+.gradio-container .prose h1,
+.gradio-container .prose h2,
+.gradio-container .prose h3,
+.gradio-container .prose strong,
+.gradio-container .prose td,
+.gradio-container .prose th {
+  color: var(--ink-primary) !important;
+}
+
+.gradio-container .prose code {
+  background: var(--bg-subtle) !important;
+  color: var(--ink-primary) !important;
+  border: 1px solid var(--border-hairline);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  font-family: var(--font-mono) !important;
+  font-size: 0.82rem !important;
+}
+
+/* Compact editorial header — single signature calligraphy mark beside title */
+.qalam-header {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0 0.875rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.qalam-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  min-width: 0;
+}
+
+.qalam-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-urdu-mark);
+  font-size: 1.6rem;
+  line-height: 1.75;
+  min-height: 3.1rem;
+  color: var(--accent-qalam);
+  background: var(--accent-tint);
+  border: 1px solid #c5dfd6;
+  border-radius: var(--radius-md);
+  padding: 0.2rem 0.95rem 0.45rem;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.qalam-title-group h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink-primary);
+  line-height: 1.25;
+}
+
+.qalam-title-group p {
+  margin: 0.15rem 0 0;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+}
+
+.qalam-links {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.qalam-link {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  padding: 0.375rem 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--ink-secondary) !important;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  text-decoration: none !important;
+  transition: border-color 140ms ease, color 140ms ease, background-color 140ms ease;
+}
+
+.qalam-link:hover,
+.qalam-link:focus-visible {
+  border-color: var(--accent-qalam);
+  color: var(--accent-qalam) !important;
+  background: var(--accent-tint);
+  outline: none;
+}
+
+.qalam-link-primary {
+  background: var(--accent-qalam);
+  border-color: var(--accent-qalam);
+  color: #ffffff !important;
+}
+
+.qalam-link-primary:hover,
+.qalam-link-primary:focus-visible {
+  background: var(--accent-qalam-hover);
+  border-color: var(--accent-qalam-hover);
+  color: #ffffff !important;
+}
+
+/* Tabs bar — high-contrast unselected + active states */
+.tabs > .tab-nav {
+  border-bottom: 1px solid var(--border-hairline) !important;
+  margin-bottom: 1rem !important;
+  gap: 0.25rem !important;
+  background: transparent !important;
+}
+
+.tabs > .tab-nav button {
+  font-size: 0.9rem !important;
+  font-weight: 500 !important;
+  color: var(--ink-secondary) !important;
+  border: none !important;
+  border-bottom: 2px solid transparent !important;
+  border-radius: 0 !important;
+  padding: 0.625rem 1rem !important;
+  background: transparent !important;
+}
+
+.tabs > .tab-nav button:hover {
+  color: var(--ink-primary) !important;
+}
+
+.tabs > .tab-nav button.selected {
+  color: var(--accent-qalam) !important;
+  border-bottom-color: var(--accent-qalam) !important;
+  font-weight: 600 !important;
+}
+
+/* Chat surface and RTL-friendly Urdu typography */
+.qalam-chat-box,
+.qalam-chat-box .bubble-wrap,
+.qalam-chat-box .placeholder-content {
+  background: var(--bg-surface) !important;
+  color: var(--ink-muted) !important;
+}
+
+.qalam-chat-box {
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: none !important;
+}
+
+.qalam-chat-box .message,
+.qalam-chat-box .message p,
+.qalam-compare-out textarea,
+.qalam-input textarea {
+  font-family: var(--font-urdu-body) !important;
+  line-height: 1.85 !important;
+  font-size: 0.975rem !important;
+  color: var(--ink-primary) !important;
+  background: var(--bg-surface) !important;
+  unicode-bidi: plaintext !important;
+  text-align: start !important;
+}
+
+.qalam-chat-box .message.user {
+  background: var(--bg-subtle) !important;
+  color: var(--ink-primary) !important;
+  border: 1px solid var(--border-hairline) !important;
+}
+
+.qalam-chat-box .message.bot {
+  background: var(--bg-surface) !important;
+  color: var(--ink-primary) !important;
+  border: 1px solid var(--border-hairline) !important;
+}
+
+/* Right control rail */
+.qalam-rail {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 1rem !important;
+}
+
+.qalam-rail h3 {
+  font-size: 0.9rem !important;
+  font-weight: 600 !important;
+  color: var(--ink-primary) !important;
+  margin: 0.25rem 0 0.5rem !important;
+}
+
+/* Starter prompt pills */
+.qalam-starters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+}
+
+.qalam-starter-btn {
+  font-size: 0.8125rem !important;
+  font-weight: 500 !important;
+  color: var(--ink-secondary) !important;
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 0.4rem 0.75rem !important;
+  box-shadow: none !important;
+}
+
+.qalam-starter-btn:hover,
+.qalam-starter-btn:focus-visible {
+  border-color: var(--accent-qalam) !important;
+  color: var(--accent-qalam) !important;
+  background: var(--accent-tint) !important;
+}
+
+/* Primary & Secondary buttons */
+button.primary {
+  background: var(--accent-qalam) !important;
+  border: 1px solid var(--accent-qalam) !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  border-radius: var(--radius-sm) !important;
+  box-shadow: none !important;
+}
+
+button.primary:hover {
+  background: var(--accent-qalam-hover) !important;
+  border-color: var(--accent-qalam-hover) !important;
+}
+
+button.secondary {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-hairline) !important;
+  color: var(--ink-primary) !important;
+  border-radius: var(--radius-sm) !important;
+  box-shadow: none !important;
+}
+
+button.secondary:hover {
+  border-color: var(--accent-qalam) !important;
+  background: var(--accent-tint) !important;
+}
+
+button:focus-visible,
+textarea:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent-qalam) !important;
+  outline-offset: 1px !important;
+}
+
+/* Telemetry status bar */
+.qalam-telemetry,
+.qalam-telemetry p {
+  font-family: var(--font-mono) !important;
+  font-size: 0.76rem !important;
+  color: var(--ink-secondary) !important;
+  margin: 0 !important;
+}
+
+.qalam-telemetry {
+  background: var(--bg-subtle) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-sm) !important;
+  padding: 0.5rem 0.75rem !important;
+}
+
+/* Benchmark panel & crisp non-wrapping table headers */
+.qalam-bench-panel {
+  background: var(--bg-surface) !important;
+  border: 1px solid var(--border-hairline) !important;
+  border-radius: var(--radius-md) !important;
+  padding: 1.25rem 1.5rem !important;
+  overflow-x: auto;
+}
+
+.qalam-bench-panel table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.qalam-bench-panel th,
+.qalam-bench-panel td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid var(--border-hairline);
+  text-align: left;
+  color: var(--ink-primary) !important;
+}
+
+.qalam-bench-panel th {
+  font-weight: 600;
+  color: var(--ink-secondary) !important;
+  background: var(--bg-subtle) !important;
+  white-space: nowrap;
+}
+
+footer {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+  .qalam-header {
+    flex-wrap: wrap;
+  }
+  .qalam-links {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .gradio-container {
+    padding: 0.75rem !important;
+  }
+}
